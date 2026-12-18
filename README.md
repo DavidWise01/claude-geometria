@@ -184,3 +184,15 @@ We followed each whirlpool tube like following one string through a tangle. Two 
   squeezes into a tube; flux 2π exactly, vortex number exactly 1, energy 0.995 × 2π at the Bogomolny point.
 - Not claimed: QCD confinement (needs a Wilson-loop area law on the SU(2) lattice).
 - Tombstones 76–79.
+
+## v0+8 — the QCD rung, and the ring that splits
+
+- `yang-mills/wilson_su2.py` (lamp `ym-wilson`): SU(2) heat-bath Monte Carlo on a 6⁴ torus. Strong-coupling
+  check (β = 1: plaquette = I₂/I₁ to 0.01, Creutz ratio = −ln u), confinement at β = 2.3 (χ(3,3) > 0 at 13σ),
+  and heating the box (time 2 sites) frees it: Polyakov loop 0.046 → 0.62. Receipt prints only checked bounds;
+  measured values in `offline/wilson_su2_measured_6x4.txt`.
+- `quantum/t3_ring_split.py` (lamp `q-ring-split`): the ring pinches at its waist, splits into two equal rings at
+  t = 47.0 and rejoins at 53.0. Same at 128³ (`offline/ring_split_128.txt`).
+- `offline/filament_lia.py`: the ring as a bare filament (local induction). Matching the GP half-cycle needs a
+  core size 0.47–0.80; the GP healing length is 0.71. AMBER: the log's radius is a choice for an elongated ring.
+- Tombstone 80.

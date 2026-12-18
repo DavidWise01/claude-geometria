@@ -1,0 +1,1 @@
+{'assertions': 16, 'lattice': '6^4', 'beta1_u': '0.2402', 'beta1_W11_within': '0.01', 'beta1_chi22_within': '3 sigma of 1.426', 'beta2.3_chi22_positive': '>5 sigma', 'beta2.3_chi33_positive': '>3 sigma', 'chi_ordering': 'chi33<chi22<chi11', 'cold_known_bad': 'chi=0', 'deconfine': '|P| hot > 4x |P| cold'}

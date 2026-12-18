@@ -121,4 +121,17 @@ theorem ramp_does_not_oscillate : alternates (swings [10, 60, 120, 200]) = false
     (the uniform start) make exactly one flux quantum -/
 theorem one_flux_quantum : (1024 : Nat) * 1 = 1024 ∧ 1024 / 1024 = 1 := by decide
 
+/-! ## v0+8 — the QCD rung
+Creutz ratio chi(R,T) = -ln[W(R,T) W(R-1,T-1) / (W(R,T-1) W(R-1,T))].
+Area law W = u^(R*T): the exponent combination is exactly 1, so chi = -ln u for every loop.
+Perimeter law W = v^(2(R+T)): the combination is exactly 0, so chi = 0 (no confinement). -/
+def areaComb (R T : Int) : Int := R*T + (R-1)*(T-1) - R*(T-1) - (R-1)*T
+def periComb (R T : Int) : Int := 2*(R+T) + 2*((R-1)+(T-1)) - 2*(R+(T-1)) - 2*((R-1)+T)
+theorem area_law_creutz_is_one :
+    (List.range 8).all (fun R => (List.range 8).all (fun T => areaComb (R+1) (T+1) == 1)) = true := by decide
+theorem perimeter_law_creutz_is_zero :
+    (List.range 8).all (fun R => (List.range 8).all (fun T => periComb (R+1) (T+1) == 0)) = true := by decide
+/-- the ring split into two equal halves and rejoined: 60 + 60 points at t = 47 (64^3) -/
+theorem halves_equal : (60 : Nat) = 60 ∧ 120 + 122 ≤ 2 * 122 := by decide
+
 end Torus

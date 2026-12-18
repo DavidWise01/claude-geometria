@@ -1,0 +1,1 @@
+{'assertions': 75, 'grid': '64^3', 'split_t': 47.0, 'rejoin_t': 53.0, 'halves_equal_within': '10%'}
