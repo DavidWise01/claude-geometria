@@ -6,9 +6,12 @@ const {w,errs}=load(html);const T=id=>w.document.getElementById(id).textContent;
 ok(errs.length===0,'page scripts load with no errors '+(errs[0]||''));
 ok(w.verdict()===false&&/REFUSED/.test(T('o-cc')),'verdict REFUSED before any seat has run');
 ['kun','gen','xun','qian','dui','li','kan'].forEach(s=>w['run_'+s]());
-w.document.getElementById('zb').value='1.0';w.run_zhen();
-setTimeout(()=>{
-  ok(/sweep 60 \/ 60/.test(T('o-zhen'))&&/closest formula: strong/.test(T('o-zhen')),'ZHEN ran 60 sweeps live at β=1 and landed on strong coupling');
+function strike(beta){return new Promise(res=>{w.document.getElementById('zb').value=String(beta);w.run_zhen();const t0=Date.now();
+  (function poll(){const s=T('o-zhen');if(/closest formula/.test(s)||Date.now()-t0>60000)res(s);else setTimeout(poll,50);})();});}
+(async()=>{
+  // test where the two formulas are far apart: at beta=1 they differ by only 0.010 and a 4^4 run's noise can flip "nearest" (tombstone 83)
+  const s05=await strike(0.5); ok(/sweep 60 \/ 60/.test(s05)&&/closest formula: strong/.test(s05),'ZHEN β=0.5: 60 sweeps live, lands on strong coupling');
+  const s30=await strike(3.0); ok(/sweep 60 \/ 60/.test(s30)&&/closest formula: weak/.test(s30),'ZHEN β=3.0: 60 sweeps live, lands on weak coupling');
   ok(/MATCH  LIT/.test(T('o-kun')),'KUN recomputed the data hash: MATCH');
   ok(/HOLDS  LIT/.test(T('o-gen'))&&/INVARIANT  LIT/.test(T('o-gen')),'GEN: r₀ holds across windows; gauge transform invariant');
   ok(/null LOSES/.test(T('o-xun'))&&/77\.19/.test(T('o-xun')),'XUN: Coulomb-only null loses (χ² 77.19)');
@@ -33,4 +36,4 @@ setTimeout(()=>{
   const b3=load(html.replace(/const BINS=\[\[\[0\.(\d)/,(m,d)=>'const BINS=[[[0.'+((+d+1)%10))).w;b3.run_kun();
   ok(/MISMATCH  DEAD/.test(b3.document.getElementById('o-kun').textContent),'KNOWN-BAD 3: one tampered digit in the rows → hash MISMATCH');
   console.log(fails?`HEADLESS: ${fails} FAILED`:'HEADLESS: all checks pass');process.exit(fails?1:0);
-},3000);
+})();

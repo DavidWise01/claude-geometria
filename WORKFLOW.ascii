@@ -107,5 +107,6 @@ TRACK disagree    Creutz chi(3,3) 0.184 vs fit 0.126: 3.3 sigma, kept on the boa
 TRACK ocho        shell -> 8 seats live -> gate v1 FAILED on code text (82) -> gate fixed to parse HTML
                   ~~> gate 10 false-passed the bare shell (82) -> fixed ~~> 12/12 ~~> headless 20/20, 3 known-bads
 TRACK own number  "3.4 sigma" from my head DEAD (81) <- caught by the headless control
-SCOREBOARD v0+9   caught by a control: 81 (headless), 82 x2 (gate run on its own shell)  · by a person: none
+TRACK own test    ZHEN checked at a near-tie (beta=1), passed locally by luck, red in CI DEAD (83) -> separated betas
+SCOREBOARD v0+9   caught by a control: 81 (headless), 82 x2 (gate run on its own shell), 83 (CI)  · by a person: none
 CANNOT SEE        whether r0 = 0.5 fm means anything for SU(2); a continuum limit (one beta only)

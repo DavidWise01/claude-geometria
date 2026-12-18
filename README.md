@@ -205,4 +205,4 @@ We followed each whirlpool tube like following one string through a tangle. Two 
 - `offline/sommer_su2.py`: static potential on 8⁴ at β 2.3 → σa² = 0.126 ± 0.016, r₀/a = 3.30 ± 0.17,
   √σ = 463 ± 38 MeV with r₀ := 0.5 fm (a convention). Lüscher B = 1.04 × π/12. Coulomb-only null χ² 77.
 - `offline/filament_lia.py 120`: full period 57.5 at β = 1 → β* = 1.211 → core 0.758 vs GP healing length 0.707.
-- Tombstones 81–82.
+- Tombstones 81–83.
