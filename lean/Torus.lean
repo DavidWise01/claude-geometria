@@ -172,4 +172,18 @@ theorem one_eighth : (8 : Nat) * 1 = 8 := by decide
 /-- lamps: 26 + 1 new (riemann-numvar-exact) -/
 theorem lamps_now : 26 + 1 = 27 := by decide
 
+/-! ## v0+12 — four rules compete on a torus
+4 quads x 3 sectors x 2 states x 1 law: the arrangements of four rules in four quadrants. -/
+theorem arrangements : 4 * 3 * 2 * 1 = 24 := by decide
+/-- on a 2x2 quad torus each quad shares edges with two and only a corner with one: the arrangements split by
+    which pair is diagonal. The ways to pair up four things: 3 (the double factorial 3!! = 3 * 1). -/
+def pairings : List (List (Nat × Nat)) := [[(1,2),(3,4)], [(1,3),(2,4)], [(1,4),(2,3)]]
+theorem pairings_count : pairings.length = 3 ∧ 3 * 1 = 3 := by decide
+/-- the same-rule null: wins 109, 115, 121, 135 around 120; chi^2 numerator 372 over 120 = 3.1 < 7.81 -/
+theorem null_fair : 11*11 + 5*5 + 1*1 + 15*15 = 372 ∧ 372 * 100 < 781 * 120 := by decide
+/-- Life 291 vs HighLife 166: z^2 = (291 - 166)^2 / (291 + 166) > 25, i.e. z > 5 -/
+theorem life_beats_highlife : (291 - 166) * (291 - 166) > 25 * (291 + 166) := by decide
+/-- lamps: 27 + ca-compete -/
+theorem lamps_v0_12 : 27 + 1 = 28 := by decide
+
 end Torus

@@ -134,3 +134,15 @@ TRACK ocho        rev24: QIAN carried a hand-typed 1.1864 -> +0.69% vs receipt +
                   ~~> a known-bad that altered nothing <- headless; fixed
 SCOREBOARD v0+11  caught by a control: 85, 86, 88, headless x2 · caught by a person (me, investigating): 87, 89
 CANNOT SEE        finite-volume effects at beta 2.5; whether the wobble gap is core physics or filament numerics
+
+==== v0+12 · 2026-12-18 · four rules compete on a torus ==========================================
+TRACK brief       "4 quads, 3 sectors, 2 cells, 1 automata" ~~> read as 4*3*2*1 = 24 arrangements  AMBER (my reading)
+TRACK arena       one shared law ~~> shift/mirror/transpose/relabel commute bitwise LIT ~~> biased tie rule caught (known-bad) LIT
+                  ~~> same-rule null 109/115/121/135, chi2 3.1 FAIR LIT
+TRACK result      Life 291 · HighLife 166 · Day&Night 21 · Morley 0 of 480 LIT ~~> Life > HighLife at 5.8 sigma LIT
+                  ~~> mechanism (why the extra birth rule hurts) AMBER, unmeasured ~~> sole survivor: 0 of 960 OPEN
+TRACK replay      JS engine vs Python, 61 checkpoints over 600 steps: identical LIT
+TRACK ocho        hand-typed chi2 "3.1" in the verdict caught on my own reread before commit; now computed
+TRACK lean        duplicate `lamps_now` (v0+11 and v0+12) <- lean lamp, PR blocked; renamed + name guard DEAD (90)
+SCOREBOARD v0+12  caught by a control: 90 (lean lamp) · caught by a person (me, rereading): the typed 3.1, before it shipped
+CANNOT SEE        other board sizes, longer games, other neighbourhoods; whether 600 steps is "the end"

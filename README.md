@@ -225,3 +225,12 @@ We followed each whirlpool tube like following one string through a tangle. Two 
 - `offline/filament_bs.py`: full Biot–Savart; unfiltered it blows up (tombstone 88); filtered (AMBER): period 51 vs GP 47.5
   with no fitted clock, wobble 3.75–3.97 vs 2.6.
 - Tombstones 85–89. The ocho: `docs/rev24-1218.html` (`tools/build_rev24.py`, `tools/headless_rev24.js`).
+
+## v0+12 — four rules compete on a torus (rev25-1218)
+
+- `automata/engine.py`: one shared law. Survival by each rule's S on the TOTAL live neighbours; birth only to a strict
+  plurality species, if its B allows; ties stay empty. `automata/tournament.py`: 4! = 24 arrangements × 20 seeds × 600 steps
+  on 96²: Life 291, HighLife 166, Day&Night 21, Morley 0 (2 ties); same-rule null 109/115/121/135 (χ² 3.1, fair).
+- Lamp `ca-compete` (`automata/compete.py`): bitwise symmetry (shift, mirror, transpose, relabel), a known-bad tie rule that
+  must break relabelling, a small deterministic tournament and its null. `tools/ca_core.js` replays the Python game bit for bit.
+- Open: no sole survivor in 960 games; HighLife (B36 ⊃ B3) loses to Life at 5.8σ, mechanism unmeasured.

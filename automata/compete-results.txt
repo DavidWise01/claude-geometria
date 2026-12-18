@@ -1,0 +1,1 @@
+{'assertions': 9, 'wins_small': {'none': 1, 'Life': 27, 'HighLife': 16, 'DayNight': 4, 'Morley': 0}, 'wins_null_small': {'none': 0, 'L1': 11, 'L2': 10, 'L3': 13, 'L4': 14}}
