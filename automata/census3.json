@@ -1,0 +1,1 @@
+{"by_class": {"Life": {"dies": [2190, 217], "still": [2423, 1267], "oscillator": [839, 377], "active": [5855, 407], "ship": [212, 5]}, "HighLife": {"dies": [4172, 273], "oscillator": [333, 105], "active": [8918, 523], "still": [1331, 635], "ship": [125, 3]}}, "totals": {"Life": [11519, 2273], "HighLife": [14879, 1539]}, "control_matches_census2": true, "seconds": 73.2}

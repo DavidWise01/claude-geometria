@@ -267,3 +267,14 @@ Lamp `ca-sweep` (automata/sweep.py): matched 2D rules = the originals; seam-join
 | 1 | fix persistence | time to extinction vs three Day&Night quadrants, cap 1000: known-bad B/S scores 1, the mutants spread from 256.75 (S2) to the cap. But Life and 10 mutants tie at the cap, so 3 lineages × 25 generations never moved off Life. | AMBER |
 
 Lamp `ca-match` (automata/match_lamp.py): glider period 64 found with window 1000, missed with window 12 (known-bad); blinker period 2; B/S scores 1; count and tuned schemes check exactly.
+
+## v0+16 — survival owns 3D, the mix of shapes, a persistence that ranks (rev29-1218)
+
+| # | asked | found | stamp |
+|---|---|---|---|
+| 1 | break the persistence tie at the cap | score = extinction step, or 1000 + cells held at the cap: B/S scores 1, one rule at the top (Life + flip S4, 3076.9), 18 distinct of 19. Evolution under it adds survival AND birth digits (all three lineages end holding S0, S5, S6, S7): it floods again, through survival. | LIT / AMBER (cells held is area) |
+| 2 | why Day&Night owns 3D | not solo strength: alone, Morley holds more of the 3-torus and Day&Night fills the 4-torus, the wrong winner twice (tombstone 98). The cut: with Life's survival set Day&Night wins 0 of 48; with Life's birth set, 48 of 48. It wins 3D by surviving the crowd. | LIT |
+| 3 | split the retention gap by shape class | per-class keeping is close (still lifes 52.3% vs 47.7%); HighLife's own rates on Life's mix of shapes give 16.6% against its 10.3% and Life's 19.7%: two-thirds of the gap is the mix it builds | LIT |
+| 4 | one record | [AUTOMATA.md](AUTOMATA.md): v0+12 to v0+16, every result stamped, every tombstone cited (the lamp checks the citations exist) | LIT |
+
+Lamp `ca-record` (automata/record_lamp.py): AUTOMATA.md cites only tombstones that exist (a fake citation is caught); B/S scores 1; B0 scores exactly Life's score; the 3D cut digit for digit.

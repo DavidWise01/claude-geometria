@@ -1,0 +1,10 @@
+WHAT IT WAS   the first explanation to try for "Day&Night owns the 3-torus under every matching": it is simply the
+              strongest rule there, so alone it holds the most of the board.
+KILLED BY     automata/solo.py: each rule alone from a soup. On the 3-torus Morley holds 0.52 and Day&Night 0.49 (and
+              Day&Night dies out from a 0.25 soup). On the 4-torus Day&Night fills the board (1.0) and Morley holds
+              0.56, yet Morley wins 4D 48 of 48. Solo strength names the wrong winner in both dimensions.
+CAUSE         The tournament is decided by interaction: survival counts ALL live neighbours, whatever their rule.
+REPLACED BY   automata/dn3d.py: give Day&Night Life's 3D survival set and it wins 0 of 48 (Morley left alone in all
+              48); give it Life's birth set and it still wins 48 of 48. It owns 3D through its survival set: it
+              survives the high total counts a crowded mixed board produces.
+WHY IT'S KEPT A rule's strength alone is not its strength in company.
