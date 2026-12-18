@@ -39,6 +39,33 @@ A random local gauge transformation changes S by less than 10⁻¹⁰. Known-bad
 <code>pairs 4 = 6</code>, <code>pairs 4 · 3⁴ = 486</code>, <code>∀ L, pairs 4 · L⁴ = 6 L⁴</code>, the TG exponent rule, the count 29 as a stated constant.<br>
 <span class="amber">AMBER until the CI Lean job is green</span>: Lean could not be installed in the build workspace.</div>
 </div>
+<section style="padding:0 32px 10px"><h2 style="font-size:18px;margin:10px 0 4px">v0+2 · in a vacuum: Casimir, cosmic radiation, Kelvin</h2>
+<div class="sub">The Riemann zeta function computes the vacuum: ζ(−1) = −1/12 around a circle, ζ(−3) = 1/120 between plates, ζ(3) and ζ(4) for the cosmic background.</div></section>
+<canvas id="kelvin" style="display:block;width:100%;height:46vh;max-height:460px"></canvas>
+<div style="padding:0 32px 6px;font-size:14px">ν (viscosity) <input id="nu" type="range" min="0" max="0.5" step="0.01" value="0.15" style="width:220px;vertical-align:middle"> <span id="nuv">0.15</span> · circulation Γ(t) = 8·e<sup>−2νt</sup> = <b id="gam">8.000</b> <span class="dim">(drag ν to 0: Kelvin, Γ never changes)</span></div>
+<section class="eli5"><b>Explain it like I'm 5 · the vacuum.</b><br>
+Empty space isn't quite empty: it hums very faintly. Put two metal plates very close and the hum between them gets squeezed, so the plates get pushed together, about 1.3 thousandths of a pascal when they're a thousandth of a millimetre apart. The number that says how hard is the same number from the famous prime-number puzzle. Space is also full of very old, very cold light from the start of everything, about 411 tiny bits in every thimble, and at a gap of about half a millimetre the plates' squeeze and that light's push are equal. The glowing ring on the doughnut is a whirlpool's edge. With nothing rubbing on it, it spins forever; with rubbing, it fades at an exact rate.</section>
+<div class="row">
+<div class="card"><h2>Casimir · plates and a circle</h2>Cutoff sums with the divergent part removed give exactly −1/12 and +1/120, the same as ζ(−1) and ζ(−3).<br>Plates 1 µm apart: P = <b>−1.3001 mPa</b>. A 1 µm circle: E = −1.655×10⁻²⁰ J.<br>Known-bad: the raw sum, with nothing removed, diverges. <span class="lit">LIT · 8</span></div>
+<div class="card"><h2>Cosmic background · T = 2.7255 K</h2>∫x³/(eˣ−1) = 6ζ(4) = π⁴/15 and ∫x²/(eˣ−1) = 2ζ(3), both by numerical integration.<br><b>410.7 photons/cm³</b> · 4.175×10⁻¹⁴ J/m³ · Casimir = radiation pressure at <b>553 µm</b>, inside the 0.840 mm thermal length.<br><span class="lit">LIT · 7</span> <span class="amber">T is a measured input</span></div>
+<div class="card"><h2>Kelvin on T²</h2>A Taylor–Green cell is bounded by streamlines, so its edge moves with the fluid. Circulation = enclosed vorticity = <b>8·e<sup>−2νt</sup></b>: constant at ν = 0, decaying at exactly 2ν otherwise.<br><span class="lit">LIT · 7</span> · the check caught my −8 (tombstone 69)</div>
+<div class="card"><h2>Flags</h2>Navier–Stokes needs a fluid; a vacuum has none, so Kelvin is what carries over.<br>Ice IX needs ~0.2–0.4 GPa; at zero pressure the ordered ice is ice XI. <span class="amber">AMBER</span><br>Cosmic rays (mostly H nuclei) not modelled yet.</div>
+</div>
+<script>
+(()=>{const cv=document.getElementById('kelvin'),g=cv.getContext('2d');let W,H;const rs=()=>{W=cv.width=cv.clientWidth*devicePixelRatio;H=cv.height=cv.clientHeight*devicePixelRatio};addEventListener('resize',rs);rs();
+const R=1,r=0.42,T=Math.PI*2,P=(a,b)=>[(R+r*Math.cos(b))*Math.cos(a),(R+r*Math.cos(b))*Math.sin(a),r*Math.sin(b)];
+let ya=Math.random()*T,tilt=0.95,t=0;const nuI=document.getElementById('nu'),nuV=document.getElementById('nuv'),gm=document.getElementById('gam');
+const pr=p=>{let[x,y,z]=p;const c=Math.cos(ya),s=Math.sin(ya);[x,y]=[x*c-y*s,x*s+y*c];const cb=Math.cos(tilt),sb=Math.sin(tilt);[y,z]=[y*cb-z*sb,y*sb+z*cb];const k=Math.min(W,H)*0.62/(3.2-y);return[W/2+x*k,H/2-z*k,y]};
+const loop=[];const N=120;for(let i=0;i<N;i++){const q=i/N*4;let x,y;if(q<1){x=q*Math.PI;y=0}else if(q<2){x=Math.PI;y=(q-1)*Math.PI}else if(q<3){x=(3-q)*Math.PI;y=Math.PI}else{x=0;y=(4-q)*Math.PI}loop.push([x,y])}
+const sparks=[];for(let i=0;i<90;i++)sparks.push({k:Math.random()*N,sp:0.3+Math.random()*0.9,j:(Math.random()-0.5)*0.06});
+function fr(){t+=0.016;ya+=0.003;const nu=+nuI.value;nuV.textContent=nu.toFixed(2);const tt=t%8;const G=8*Math.exp(-2*nu*tt);gm.textContent=G.toFixed(3);
+ g.fillStyle='rgba(11,14,22,0.5)';g.fillRect(0,0,W,H);
+ for(let i=0;i<40;i++){g.beginPath();for(let j=0;j<=40;j++){const p=pr(P(i/40*T,j/40*T));j?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])}g.strokeStyle='rgba(120,140,190,0.10)';g.stroke()}
+ for(let j=0;j<16;j++){g.beginPath();for(let i=0;i<=60;i++){const p=pr(P(i/60*T,j/16*T));i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])}g.strokeStyle='rgba(120,140,190,0.08)';g.stroke()}
+ const a=G/8;g.globalCompositeOperation='lighter';g.lineWidth=(2+5*a)*devicePixelRatio;g.beginPath();loop.forEach((q,i)=>{const p=pr(P(q[0],q[1]));i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])});g.closePath();g.strokeStyle=`rgba(255,170,70,${0.15+0.8*a})`;g.stroke();
+ for(const s of sparks){s.k=(s.k+s.sp*a*0.6)%N;const q=loop[Math.floor(s.k)];const p=pr(P(q[0]+s.j,q[1]+s.j));g.fillStyle=`rgba(255,220,150,${0.2+0.7*a})`;g.beginPath();g.arc(p[0],p[1],(1.5+2*a)*devicePixelRatio,0,T);g.fill()}
+ g.globalCompositeOperation='source-over';requestAnimationFrame(fr)}fr()})();
+</script>
 <footer>Ornament: the colours, the glow and the drifting boats are decoration; the surface colour is the Taylor–Green speed |u| at t = 0, mapped θ = x, φ = y. Boat starting places are random on every load. Repository: DavidWise01/claude-geometria · .dlw</footer>
 <script>
 const cv=document.getElementById('stage'),cx=cv.getContext('2d');

@@ -66,3 +66,28 @@ Live page: https://davidwise01.github.io/claude-geometria/
 Three famous puzzles, all on a doughnut-shaped world. Nobody can finish them. What we can do is check the pieces that are definitely true, every single time anything changes, and keep a broken copy of each piece next to it, so we know the checker would notice if something went wrong.
 
 .dlw
+
+---
+
+## v0+2 · 2026-12-18 · in a vacuum: Casimir, cosmic radiation, Kelvin
+
+The owner's frame: the three problems **in a vacuum**, with the Casimir effect, cosmic radiation, and Kelvin + H + ice IX + O + N.
+
+The thread that ties it together, computed rather than asserted: **the Riemann zeta function computes the vacuum.**
+
+| Lamp | Script | What it computes |
+|---|---|---|
+| `vac-casimir` | `vacuum/casimir_zeta.py` | ζ(−1) = −1/12 and ζ(−3) = 1/120, each confirmed by a separate cutoff calculation; plates 1 µm apart pull at **−1.3001 mPa**; a 1 µm circle (a 1-torus) has vacuum energy −1.655×10⁻²⁰ J |
+| `vac-cmb` | `vacuum/cmb_zeta.py` | the background photon gas: energy from 6ζ(4), photons from 2ζ(3): **410.7 photons/cm³**, 4.175×10⁻¹⁴ J/m³; Casimir pull equals the background's radiation pressure at a **553 µm** gap, inside the 0.840 mm thermal length |
+| `ns-kelvin` | `vacuum/kelvin_circulation.py` | Kelvin's circulation theorem on T²: around a Taylor–Green cell the circulation is 8·e^(−2νt), constant when ν = 0, decaying at exactly 2ν otherwise |
+
+Flags (STOP · FLAG · INFORM):
+- **Navier–Stokes in a vacuum.** Navier–Stokes needs a continuous fluid (a small Knudsen number); a vacuum has none. What carries over is Kelvin's circulation theorem, which is why the `ns-kelvin` lamp exists.
+- **Ice IX** is the proton-ordered form of ice III and needs about 0.2–0.4 GPa. At zero pressure and low temperature the ordered ice is **ice XI**. (AMBER: stated, not computed here.)
+- **Cosmic radiation** is read here as the microwave background, a photon gas at T = 2.7255 K (a measured input, AMBER). Cosmic *rays* are mostly hydrogen nuclei, a separate thing not modelled yet.
+
+### Explain it like I'm 5
+
+Empty space isn't quite empty. It hums very faintly. Put two metal plates very close together and the hum between them gets squeezed, so the plates get pushed together. The number that tells you how hard is the same number from the famous prime-number puzzle. Space is also full of very old, very cold light left over from the start of everything, about 411 tiny bits of it in every thimble. And a whirlpool keeps spinning forever if nothing rubs on it, but slows down at an exact rate when something does.
+
+.dlw

@@ -29,3 +29,11 @@ v0+1 · 2026-12-18 · the three problems
  lean ~~> core Lean facts ~~> could not install locally (blocked) ~~> CI lean-action ~~> AMBER until green
  purpose [person] ~~> repo misread as bench ~~> owner corrected ~~> tombstone 68
 What this board cannot see: anything about blow-up, zeros above t = 100, or a mass gap.
+
+v0+2 · 2026-12-18 · in a vacuum
+ vac-casimir ~~> zeta(-1), zeta(-3) ~~> cutoff finite parts agree ~~> [C] raw sum diverges, refused ~~> 1 um plates -1.3001 mPa ~~> LIT 8
+ vac-cmb ~~> 6 zeta(4), 2 zeta(3) ~~> 410.7 photons/cm3 ~~> Casimir = radiation at 553 um ~~> [C] zeta(3)-for-energy refused ~~> LIT 7 (T input AMBER)
+ ns-kelvin ~~> TG cell is a material loop ~~> circulation = enclosed vorticity ~~> [C] my -8 caught, really +8 ~~> Kelvin at nu=0 ~~> LIT 7
+ flags [nobody asked] ~~> NS needs a fluid ~~> ice IX needs GPa (ice XI at zero pressure) ~~> cosmic rays not yet modelled
+SCOREBOARD +1 by a control: tombstone 69 (my sign).
+What this board cannot see: cosmic rays, real ice phase boundaries, anything at finite temperature beyond the thermal-length comparison.
