@@ -136,3 +136,21 @@ A liquid with no stickiness, on a doughnut. Two little whirlpools spinning oppos
 .dlw
 
 **Measured (riemann-numvar, 2,000 zeros):** spacing variance 0.1444 (zeros 1–1000) → 0.1515 (1001–2000), moving toward the GUE value 0.178 as the height rises. Number variance Σ²(L) = 0.268, 0.307, 0.350, 0.347, 0.288 at L = 0.5, 1, 2, 4, 8: far below random points (≈ L) at every L, close to GUE for small L, then it **saturates** while GUE keeps growing like log L. At this height the zeros are more rigid than random-matrix theory. Printed as measured.
+
+---
+
+## v0+5 · 2026-12-18 · the 3-torus, and H·O·N on the density
+
+| Lamp | Script | What it checks |
+|---|---|---|
+| `q-t3-reconnect` | `quantum/gp_reconnect_t3.py` | Gross–Pitaevskii on T³, 64³, 1500 steps: two antiparallel vortex lines **reconnect** (first empty z-slice at t = 2.0; 49 of 64 empty at t = 30); particle number to **4.6×10⁻¹⁴**, energy to **1.6×10⁻⁴**; total winding 0 in every slice; all **six** component fields of {{x,y:z}}² live (rms 0.010–0.046), xy/xz/yz box means exactly 0 by mirror symmetry; known-bad: forward Euler |
+
+**H378's three bands on the density** at the end of the T³ run: hydrogen / infrared (ρ < 0.5, the cores) **0.49%**, oxygen / chrome (the bulk) **93.6%**, nitrogen / ultraviolet (ρ > 1.05, compression ridges) **5.91%**. The page shows them in H378's own colours.
+
+`q-gp-dipole`, `riemann-numvar` and `q-t3-reconnect` are required checks from this version on.
+
+### Explain it like I'm 5
+
+The doughnut world now wraps in three directions, like a box where every wall is a door to the opposite wall. Two whirlpool tubes run through it, touch, snip and swap ends, turning into loops, and no liquid is lost. Red is where the liquid is thinnest, grey-blue almost everywhere, purple where it's squeezed.
+
+.dlw

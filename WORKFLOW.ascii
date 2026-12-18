@@ -55,3 +55,11 @@ v0+4 · 2026-12-18 · superfluid moves · pinwheel 360 + 6
  pinwheel [owner] ~~> H378 366 = 3x122 = 356+10 ~~> now 360 + 6, {{x,y:z}}^2 = symmetric 3x3 tensor
 SCOREBOARD this turn: control 1 (71) · person 2 (70, 72)
 What this board cannot see: whether the browser run matches the Python run frame for frame (different grids); T^3, where the other three tensor entries live.
+
+v0+5 · 2026-12-18 · the 3-torus · H·O·N on the density
+ q-t3-reconnect ~~> 64^3 split-step ~~> two antiparallel lines ~~> touch, cut, rejoin at t = 2.0 ~~> 49/64 slices empty at t = 30
+   ~~> dN 4.6e-14, dE 1.6e-4 ~~> [C] my "non-zero means" refused by symmetry (tombstone 73) ~~> field rms: all six live ~~> LIT 23
+ bands ~~> H 0.49% · O 93.6% · N 5.91% on the density ~~> page bar in H378 colours
+ page ~~> T^3 box, faces glued, before/after ~~> every script checked by identity (5/5)
+SCOREBOARD this turn: control 1 (73)
+What this board cannot see: whether the emptied slices are reconnection alone or rings shrinking afterwards; any run larger than 64^3.
