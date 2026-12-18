@@ -1,0 +1,2 @@
+length drift (LIA conserves length): 9e-05
+axes meet (a-b<1) first at t = [31.5]  h2 peaks at t = [np.float64(28.75)]  h2 max 4.3

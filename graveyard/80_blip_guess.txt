@@ -1,0 +1,8 @@
+WHAT IT WAS   v0+7 reply: "the t = 50 two-ring blip — best guess: the saddle touching itself across
+              the box's edge."
+KILLED BY     t3_ring_split.py + the 128^3 rerun: the ring is TWO equal halves from t = 47.0 to 53.0
+              (not a blip at one sample), at both resolutions, at the same times.
+CAUSE         Guessed a mechanism from one summary row instead of looking at the objects.
+REPLACED BY   A waist pinch: the long flat ring (16 x 6.5) narrows in the middle, reconnects with itself
+              into two side-by-side rings of equal size, which reconnect back into one at t = 53.
+WHY IT'S KEPT A "blip" is an event you haven't looked at yet.
