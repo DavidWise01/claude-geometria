@@ -113,3 +113,26 @@ Yang–Mills: the SU(2) lattice is already the quantum theory, discretized; v0 c
 In the tiny world everything is a wave, and a wave going round a doughnut has to meet itself when it comes back, so it can only go round a whole number of times. That's why a quantum whirlpool can't slowly fade: it can only jump. And the gaps between the special prime-number numbers look like the gaps between energy levels in a jiggly quantum box.
 
 .dlw
+
+---
+
+## v0+4 · 2026-12-18 · a superfluid that moves, and the 366 pinwheel
+
+| Lamp | Script | What it checks |
+|---|---|---|
+| `q-gp-dipole` | `quantum/gp_dipole_torus.py` | Gross–Pitaevskii on T², 128², 3000 steps: particle number to **2×10⁻¹³**, energy to **3.7×10⁻⁴**; exactly one +1 and one −1 vortex throughout; the pair **travels** 4.5 healing lengths perpendicular to itself, 0 along, separation 7.75 of 8; known-bad: forward Euler blows up |
+| `riemann-numvar` | `riemann/number_variance.py` | 2,000 cached zeros (every 200th recomputed; mpmath counts exactly 2,000 below the cut); number variance Σ²(L) against GUE (log L) and Poisson (L); spacing variance for zeros 1–1000 vs 1001–2000 |
+
+**The 366 pinwheel.** In the owner's H378: 366 = 3 × 122 = 356 + 10, bands hydrogen (infrared, +), oxygen (chrome, ±), nitrogen (ultraviolet, −). The owner's update here: **366 = 360 + 6, {{x,y:z}}²** — read as 360 phase hues plus the 6 entries of a symmetric 3×3 tensor (x², y², z², xy, yz, zx). For a fluid that tensor is the momentum flux / stress. On T² three entries are live (xx, yy, xy); zz, xz, yz need T³. The live page paints the superfluid's phase on a 360-step wheel and shows the 6 entries as swatches.
+
+**Correction to my own recommendation:** a +1/−1 pair does not orbit; it travels. Tombstones 70–72 record that and two broken checks of mine.
+
+All six recommended lamps (`vac-*`, `ns-kelvin`, `q-*`, `riemann-gue`) are now **required**: 17 required checks.
+
+### Explain it like I'm 5
+
+A liquid with no stickiness, on a doughnut. Two little whirlpools spinning opposite ways hold hands and walk in a straight line, round and round the doughnut, and not a drop of liquid is ever lost. The colours are the 360 directions a tiny arrow can point, plus 6 boxes for how the liquid pushes.
+
+.dlw
+
+**Measured (riemann-numvar, 2,000 zeros):** spacing variance 0.1444 (zeros 1–1000) → 0.1515 (1001–2000), moving toward the GUE value 0.178 as the height rises. Number variance Σ²(L) = 0.268, 0.307, 0.350, 0.347, 0.288 at L = 0.5, 1, 2, 4, 8: far below random points (≈ L) at every L, close to GUE for small L, then it **saturates** while GUE keeps growing like log L. At this height the zeros are more rigid than random-matrix theory. Printed as measured.

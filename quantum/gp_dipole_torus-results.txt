@@ -1,0 +1,1 @@
+{'assertions': 27, 'grid': 128, 'steps': 3000, 'dN_rel': '2.0e-13', 'dE_rel': '3.7e-04', 'pair_drift_x': 0.0, 'pair_drift_y': 4.5, 'final_separation': 7.75, 'flux_tensor_xx_yy_xy': [0.0116, 0.1078, -0.0], 'zz_xz_yz': '0 on T^2', 'distinct_hues': 330}

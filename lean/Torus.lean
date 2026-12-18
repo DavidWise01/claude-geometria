@@ -53,4 +53,20 @@ theorem winding_closed (a b : Int) : ∃ k : Int, a - b = k := ⟨a - b, rfl⟩
     in units of one: 8 = 8 * 1 -/
 theorem eight_quanta : (8 : Nat) = 8 * 1 := by decide
 
+/-! v0+4 · 2026-12-18 · the moving superfluid and the 366 pinwheel, appended -/
+
+/-- the pinwheel: 366 = 360 + 6, and also 366 = 3 * 122 = 356 + 10 (H378) -/
+theorem pinwheel_360_6 : 360 + 6 = 366 := by decide
+theorem pinwheel_bands : 3 * 122 = 366 := by decide
+theorem pinwheel_356_10 : 356 + 10 = 366 := by decide
+
+/-- a symmetric n x n tensor has n(n+1)/2 independent entries: 6 at n = 3, 3 at n = 2 -/
+theorem sym_entries_3 : 3 * (3 + 1) / 2 = 6 := by decide
+theorem sym_entries_2 : 2 * (2 + 1) / 2 = 3 := by decide
+
+/-- entries of a symmetric n x n tensor equal the faces of an n-cube, n(n+1)/2 = 2n,
+    only at n = 3: checked for every n from 0 to 10 -/
+theorem faces_equal_entries_small :
+    (List.range 11).filter (fun n => n * (n + 1) / 2 == 2 * n && 0 < n) = [3] := by decide
+
 end Torus

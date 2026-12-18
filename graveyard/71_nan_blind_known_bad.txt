@@ -1,0 +1,6 @@
+TOMBSTONE 71 · 2026-12-18
+WHAT IT WAS   Known-bad in gp_dipole_torus.py: "forward Euler leaks particle number", tested as leak > 1e-6.
+KILLED BY     Its own first run (control): forward Euler blew up to NaN, and NaN > 1e-6 is False, so a disaster read as "no leak".
+CAUSE         A comparison that silently fails on NaN.
+REPLACED BY   (not finite) or leak > 1e-6.
+WHY IT'S KEPT A known-bad must be able to fail loudly, including by exploding.

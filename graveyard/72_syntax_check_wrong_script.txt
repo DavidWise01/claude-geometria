@@ -1,0 +1,6 @@
+TOMBSTONE 72 · 2026-12-18
+WHAT IT WAS   The page check "node --check the LAST <script>" used in v0+2, v0+3 and v0+4.
+KILLED BY     A person (Claude), while debugging an unrelated Node test: the new sections are inserted ABOVE the original script, so "last" was always the original torus.
+CAUSE         Checking by position, not by identity. The new scripts were never syntax-checked.
+REPLACED BY   Every <script> on the page checked individually (all four pass).
+WHY IT'S KEPT Two turns shipped unchecked code behind a green "js ok". Luck, not the check, kept them correct.
