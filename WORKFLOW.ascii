@@ -143,5 +143,6 @@ TRACK result      Life 291 · HighLife 166 · Day&Night 21 · Morley 0 of 480 LI
                   ~~> mechanism (why the extra birth rule hurts) AMBER, unmeasured ~~> sole survivor: 0 of 960 OPEN
 TRACK replay      JS engine vs Python, 61 checkpoints over 600 steps: identical LIT
 TRACK ocho        hand-typed chi2 "3.1" in the verdict caught on my own reread before commit; now computed
-SCOREBOARD v0+12  caught by a control: none shipped · caught by a person (me, rereading): the typed 3.1, before it shipped
+TRACK lean        duplicate `lamps_now` (v0+11 and v0+12) <- lean lamp, PR blocked; renamed + name guard DEAD (90)
+SCOREBOARD v0+12  caught by a control: 90 (lean lamp) · caught by a person (me, rereading): the typed 3.1, before it shipped
 CANNOT SEE        other board sizes, longer games, other neighbourhoods; whether 600 steps is "the end"

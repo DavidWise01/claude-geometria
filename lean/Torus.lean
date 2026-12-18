@@ -184,6 +184,6 @@ theorem null_fair : 11*11 + 5*5 + 1*1 + 15*15 = 372 ∧ 372 * 100 < 781 * 120 :=
 /-- Life 291 vs HighLife 166: z^2 = (291 - 166)^2 / (291 + 166) > 25, i.e. z > 5 -/
 theorem life_beats_highlife : (291 - 166) * (291 - 166) > 25 * (291 + 166) := by decide
 /-- lamps: 27 + ca-compete -/
-theorem lamps_now : 27 + 1 = 28 := by decide
+theorem lamps_v0_12 : 27 + 1 = 28 := by decide
 
 end Torus

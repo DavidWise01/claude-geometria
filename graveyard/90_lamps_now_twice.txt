@@ -1,0 +1,5 @@
+WHAT IT WAS   lean/Torus.lean v0+12: `theorem lamps_now : 27 + 1 = 28`.
+KILLED BY     the lean lamp in CI (PR #16 blocked): `lamps_now` was already declared in v0+11.
+CAUSE         An append-only Lean file accumulates names; I reused one without checking.
+REPLACED BY   `lamps_v0_12`, and tools/lean_names.py, which fails CI on any duplicate declaration before Lean runs.
+WHY IT'S KEPT Append-only files need a guard on what they append into, not just on what they append.
