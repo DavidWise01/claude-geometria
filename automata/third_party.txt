@@ -1,0 +1,6 @@
+DayNight {'tie_life_high': [0, 77, 43], 'third_party_cells_mean': 53.3} 42.0 s
+Morley {'tie_life_high': [0, 76, 44], 'third_party_cells_mean': 12.0} 84.3 s
+Life {'tie_life_high': [0, 53, 67], 'third_party_cells_mean': 213.1} 127.2 s
+DayNight-no6 {'tie_life_high': [0, 87, 33], 'third_party_cells_mean': 12.1} 42.2 s
+Morley-no6 {'tie_life_high': [1, 86, 33], 'third_party_cells_mean': 8.1} 85.5 s
+EMPTY {'tie_life_high': [1, 80, 39], 'third_party_cells_mean': 0.0} 41.7 s
