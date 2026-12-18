@@ -1,0 +1,6 @@
+name = "torus"
+defaultTargets = ["Torus"]
+
+[[lean_lib]]
+name = "Torus"
+srcDir = "lean"

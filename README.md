@@ -41,3 +41,28 @@ Every change arrives as a pull request and merges only when every lamp is green.
 Every toy in this box has a note taped to it saying exactly what it does. A robot plays with every toy each time anything changes, and checks the note. If a toy ever does something different, a red light comes on. We also keep two broken toys on purpose, and every Monday the robot must say "this one's broken." If it ever says "fine," the robot itself needs fixing.
 
 .dlw
+
+---
+
+## v0+1 · 2026-12-18 · what this repository is for
+
+Correction from the owner: this repository is the home for **Navier–Stokes, Riemann and Yang–Mills, worked on the torus**. The GEOMETRIA bench above stays as the v0 foundation (append-only); the three problems start here.
+
+What is here is instruments, not solutions. Each one checks exact facts on the torus where its problem lives, and carries a known-bad input that must fail.
+
+| Lamp | Script | Torus | What it checks |
+|---|---|---|---|
+| `ns-torus` | `navier-stokes/ns_torus.py` | T², T³ | Taylor–Green and ABC flows solve Navier–Stokes exactly; energy π²e^(−4νt); known-bad decay rate refused |
+| `riemann-turing` | `riemann/turing_count.py` | (critical line) | 29 zeros with 0 < t < 100 found on the line = 29 in the whole strip; known-bad off-line point refused |
+| `ym-lattice` | `yang-mills/lattice_su2.py` | T⁴ lattice | SU(2) links; Wilson action gauge-invariant to 10⁻¹⁰; 486 = 6·3⁴ plaquettes; known-bad (no dagger) refused |
+| `lean` | `lean/Torus.lean` | – | core Lean 4: plaquette counts, the Taylor–Green exponent rule |
+
+None of these touches the hard part: blow-up for Navier–Stokes, zeros above the checked height for Riemann, the mass gap for Yang–Mills. They are the floor everything later has to stand on.
+
+Live page: https://davidwise01.github.io/claude-geometria/
+
+### Explain it like I'm 5
+
+Three famous puzzles, all on a doughnut-shaped world. Nobody can finish them. What we can do is check the pieces that are definitely true, every single time anything changes, and keep a broken copy of each piece next to it, so we know the checker would notice if something went wrong.
+
+.dlw
