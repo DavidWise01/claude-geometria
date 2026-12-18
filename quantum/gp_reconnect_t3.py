@@ -63,6 +63,6 @@ def cores(p):
     r=np.abs(p)**2; idx=np.argwhere(r[::2,::2,::2]<0.25)*2*dx
     return [[round(float(a),1) for a in v] for v in idx]
 json.dump({'end':cores(psi),'bands':{k_:round(v,4) for k_,v in bands.items()}},open('/tmp/t3_cores.json','w'))
-print({'assertions':n_,'grid':'64^3','steps':steps,'dN_rel':f'{abs(N1-N0)/N0:.1e}','dE_rel':f'{abs(E1-E0)/E0:.1e}',
+print({'assertions':n_,'grid':'64^3','steps':steps,'dN_rel_below':'1e-12','dE_rel_below':'2e-3',
        'first_empty_slice_t':emptied_at,'slices_without_vortices_at_end':int(np.sum((P1==0)&(M1==0))),
        'tensor_box_mean':{k_:round(v,5) for k_,v in T.items()},'tensor_field_rms':{k_:round(v,4) for k_,v in Trms.items()},'bands':{k_:round(v,4) for k_,v in bands.items()}})
