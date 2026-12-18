@@ -21,3 +21,11 @@ SCOREBOARD
 RETRACTED LIT: none. RETRACTED recommendations: 65 .nojekyll, 66 manuscript drift.
 
 What this board cannot see: whether the owner's original GA-018..022 verifiers would agree with anything here.
+
+v0+1 · 2026-12-18 · the three problems
+ ns-torus ~~> Taylor-Green T^2 exact ~~> ABC T^3 exact, A,B,C symbolic ~~> [C] e^{-2 nu t} refused ~~> LIT 19
+ riemann ~~> Z(t) sign changes 29 ~~> nzeros(100) 29 ~~> on-line = in-strip ~~> [C] 0.6+i gamma_1 refused ~~> LIT 61
+ ym-lattice ~~> SU(2) on 3^4 torus ~~> gauge delta < 1e-10 ~~> [C] no-dagger refused ~~> LIT 327
+ lean ~~> core Lean facts ~~> could not install locally (blocked) ~~> CI lean-action ~~> AMBER until green
+ purpose [person] ~~> repo misread as bench ~~> owner corrected ~~> tombstone 68
+What this board cannot see: anything about blow-up, zeros above t = 100, or a mass gap.

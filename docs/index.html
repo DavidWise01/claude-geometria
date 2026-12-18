@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three problems on the torus</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+:root{--ink:#e8e2d0;--dim:#8f8a7c;--water:#3a7bd5;--fire:#e0663a;--wood:#3fb68b;--earth:#c9a45c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 30%,#1a2236 0%,#0b0e16 70%);color:var(--ink);font:16px/1.6 'JetBrains Mono',monospace}
+header{padding:28px 32px 8px}h1{margin:0;font-size:28px;letter-spacing:1px}h1 span{color:var(--earth)}
+.sub{color:var(--dim);font-size:13px}
+#stage{display:block;width:100%;height:62vh;max-height:620px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;padding:8px 32px 24px}
+.card{background:#121827cc;border:1px solid #2a3350;border-radius:10px;padding:16px}
+.card h2{margin:0 0 6px;font-size:15px}.lit{color:var(--wood);font-weight:700}.amber{color:var(--earth);font-weight:700}
+.eli5{margin:0 32px 24px;padding:20px 22px;border-left:6px solid var(--earth);background:#1b1a14;font-size:17px;line-height:1.7}
+.eli5 b{font-size:20px;color:var(--earth)}
+footer{color:var(--dim);font-size:12px;padding:0 32px 30px}
+code{color:#bcd}
+</style></head><body>
+<header><h1>Three problems <span>on the torus</span></h1>
+<div class="sub">Navier–Stokes on T³ · Riemann zeta zeros up to t = 100 · SU(2) lattice gauge theory on T⁴ · every number below is rerun on every change</div></header>
+<canvas id="stage"></canvas>
+<section class="eli5"><b>Explain it like I'm 5.</b><br>
+A torus is a doughnut. If you walk off the right edge of a doughnut-shaped world you come back on the left, and off the top you come back at the bottom. Water swirling on that doughnut is the first problem: does it always stay smooth, or can it ever tear? We can't answer that. What we <i>can</i> do is take swirls that are known to be perfect and check them exactly, number by number, every time anything changes. The dots you see are little boats riding one of those perfect swirls. The second problem is about a special list of numbers that all seem to sit on one straight line; we count the first 29 two different ways and both counts agree. The third is about a magnet-like field on a four-dimensional doughnut; we twist every point at random and check that nothing real changes. And each check has a broken twin that must fail, so we know the checker is awake.</section>
+<div class="row">
+<div class="card"><h2>Navier–Stokes · T² and T³</h2>
+Taylor–Green on T²: divergence-free, exact NS residual 0, energy <code>π² e<sup>−4νt</sup></code> with <code>dE/dt = −ν·enstrophy</code>.<br>
+ABC flow on T³, amplitudes A, B, C symbolic: Beltrami (curl u = u), exact NS solution decaying as <code>e<sup>−νt</sup></code>.<br>
+Known-bad: ABC with <code>e<sup>−2νt</sup></code> leaves a residual. <span class="lit">LIT · 19 assertions</span><br>
+<span class="dim">These are smooth global solutions: the easy side. Blow-up is untouched.</span></div>
+<div class="card"><h2>Riemann · 0 &lt; t &lt; 100</h2>
+Sign changes of Z(t) on the line: <b>29</b>. All zeros in the strip (mpmath <code>nzeros</code>): <b>29</b>. Equal, so every zero up to 100 is on Re s = ½.<br>
+γ₁ = 14.1347251417347. Known-bad: |ζ(0.6 + iγ₁)| = 0.0762, not a zero. <span class="lit">LIT · 61 assertions</span><br>
+<span class="dim">A count up to a height, not the hypothesis.</span></div>
+<div class="card"><h2>Yang–Mills · SU(2) on T⁴</h2>
+3⁴ lattice, 486 plaquettes (= 6L⁴), random SU(2) links, Wilson action S = 470.831094695.<br>
+A random local gauge transformation changes S by less than 10⁻¹⁰. Known-bad: drop the dagger and S moves by 5.81. <span class="lit">LIT · 327 assertions</span><br>
+<span class="dim">The exact symmetry, not the mass gap.</span></div>
+<div class="card"><h2>Lean · core, no Mathlib</h2>
+<code>pairs 4 = 6</code>, <code>pairs 4 · 3⁴ = 486</code>, <code>∀ L, pairs 4 · L⁴ = 6 L⁴</code>, the TG exponent rule, the count 29 as a stated constant.<br>
+<span class="amber">AMBER until the CI Lean job is green</span>: Lean could not be installed in the build workspace.</div>
+</div>
+<footer>Ornament: the colours, the glow and the drifting boats are decoration; the surface colour is the Taylor–Green speed |u| at t = 0, mapped θ = x, φ = y. Boat starting places are random on every load. Repository: DavidWise01/claude-geometria · .dlw</footer>
+<script>
+const cv=document.getElementById('stage'),cx=cv.getContext('2d');
+let W,H;function rs(){W=cv.width=cv.clientWidth*devicePixelRatio;H=cv.height=cv.clientHeight*devicePixelRatio}addEventListener('resize',rs);rs();
+const R=1.0,r=0.42,TAU=Math.PI*2;
+// Taylor-Green on T^2: u=(sin x cos y, -cos x sin y); x -> theta (around the ring), y -> phi (around the tube)
+const vel=(x,y)=>[Math.sin(x)*Math.cos(y),-Math.cos(x)*Math.sin(y)];
+const P=(th,ph)=>[(R+r*Math.cos(ph))*Math.cos(th),(R+r*Math.cos(ph))*Math.sin(th),r*Math.sin(ph)];
+let boats=[];for(let i=0;i<420;i++)boats.push({x:Math.random()*TAU,y:Math.random()*TAU,trail:[]});
+let a=0.0,b=0.9,auto=true,drag=null;
+cv.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY,a,b];auto=false});
+addEventListener('pointerup',()=>{drag=null});
+addEventListener('pointermove',e=>{if(drag){a=drag[2]+(e.clientX-drag[0])*0.01;b=Math.max(-1.4,Math.min(1.4,drag[3]+(e.clientY-drag[1])*0.01))}});
+function proj(p){let[x,y,z]=p;const ca=Math.cos(a),sa=Math.sin(a);[x,y]=[x*ca-y*sa,x*sa+y*ca];const cb=Math.cos(b),sb=Math.sin(b);[y,z]=[y*cb-z*sb,y*sb+z*cb];
+ const d=3.2,s=Math.min(W,H)*0.62/(d-y);return[W/2+x*s,H/2-z*s,y]}
+function col(sp,al){const h=220-sp*200;return`hsla(${h},80%,${45+sp*20}%,${al})`}
+let t=0;
+function frame(){t+=1;if(auto)a+=0.0035;
+ cx.fillStyle='rgba(11,14,22,0.35)';cx.fillRect(0,0,W,H);
+ const N=44,M=22,quads=[];
+ for(let i=0;i<N;i++)for(let j=0;j<M;j++){const x0=i/N*TAU,x1=(i+1)/N*TAU,y0=j/M*TAU,y1=(j+1)/M*TAU;
+  const ps=[P(x0,y0),P(x1,y0),P(x1,y1),P(x0,y1)].map(proj);const depth=ps.reduce((s,p)=>s+p[2],0)/4;
+  const [u,v]=vel((x0+x1)/2,(y0+y1)/2);quads.push([depth,ps,Math.hypot(u,v)])}
+ quads.sort((p,q)=>q[0]-p[0]);
+ for(const[d,ps,sp]of quads){cx.beginPath();cx.moveTo(ps[0][0],ps[0][1]);for(const p of ps.slice(1))cx.lineTo(p[0],p[1]);cx.closePath();
+  cx.fillStyle=col(sp,0.16+0.10*(1-(d+1.5)/3));cx.fill();cx.strokeStyle='rgba(200,190,160,0.07)';cx.stroke()}
+ cx.globalCompositeOperation='lighter';
+ for(const bt of boats){const[u,v]=vel(bt.x,bt.y);bt.x=(bt.x+u*0.02+TAU)%TAU;bt.y=(bt.y+v*0.02+TAU)%TAU;
+  const p=proj(P(bt.x,bt.y));bt.trail.push(p);if(bt.trail.length>14)bt.trail.shift();
+  cx.beginPath();bt.trail.forEach((q,k)=>k?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1]));
+  cx.strokeStyle=col(Math.hypot(u,v),0.55);cx.lineWidth=1.4*devicePixelRatio;cx.stroke()}
+ cx.globalCompositeOperation='source-over';
+ if(Math.random()<0.004){const k=Math.floor(Math.random()*boats.length);boats[k]={x:Math.random()*TAU,y:Math.random()*TAU,trail:[]}}
+ requestAnimationFrame(frame)}
+frame();
+</script>
+</body></html>

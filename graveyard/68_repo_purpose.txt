@@ -1,0 +1,6 @@
+TOMBSTONE 68 · 2026-12-18
+WHAT IT WAS   Reading "this is your new repo" as: a verification bench for GEOMETRIA.
+KILLED BY     The owner: "no this is a fresh repo for you to start navier stokes, reinhamm and mill yang, torrodial".
+CAUSE         The message named a repo, not a purpose; I filled the purpose from the thread I was in.
+REPLACED BY   v0+1: Navier-Stokes on T^2/T^3, Riemann zeros counted to t = 100, SU(2) lattice on T^4, core Lean facts.
+WHY IT'S KEPT The bench still runs and stays as the floor. A best guess should be labelled a guess in the first line, which it was.

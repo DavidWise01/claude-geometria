@@ -1,0 +1,1 @@
+{'assertions': 61, 'T': 100, 'zeros_on_line': 29, 'zeros_in_strip': 29, 'gamma_1': '14.1347251417347', 'off_line_abs': '0.0761883'}
