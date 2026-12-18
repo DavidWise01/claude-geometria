@@ -1,0 +1,7 @@
+WHAT IT WAS   the obvious guess for how a rule takes empty space: it sends gliders and other ships into it.
+KILLED BY     the shape census (automata/census.py): ships are 31 of 4473 Life shapes and 17 of 2866 HighLife
+              shapes left in the empty quadrants at step 600, by a classifier that does call a glider a ship.
+CAUSE         The classic picture of Life is gliders; the territory is held by blocks, beehives and blinkers.
+REPLACED BY   Life keeps what it invades (still lifes 1911, oscillators 960); HighLife's invasion peaks
+              (78.8 cells, step 200) and recedes to 50.4.
+WHY IT'S KEPT The picture everyone has of a rule is not a measurement of it.

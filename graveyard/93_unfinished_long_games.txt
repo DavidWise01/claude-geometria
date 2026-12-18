@@ -1,0 +1,11 @@
+WHAT IT WAS   v0+13's reading of the long games: "41 of 120 were still changing at step 5000", so the 2D sole-survivor rate
+              (1 of 120) was a lower bound, and running to 50 000 steps would settle it.
+KILLED BY     automata/long_period.js: the same 41 replayed with a period window of 1000. All 41 repeat: 38 with
+              period 16, 3 with period 384 (a ship circling the 96-wide torus: 4 x 96). The 50 000-step run before it
+              found nothing because there was nothing left to find.
+CAUSE         The detector only looked for periods up to 12. Its silence meant "not in my window", and I read it as
+              "still evolving".
+REPLACED BY   the long-period replay; v0+13's numbers stand as measured, its interpretation does not: 120 of 120
+              long games end, 1 with a sole survivor.
+WHY IT'S KEPT A detector's window is part of its claim. The 50 000-step run (530 s) is the cost of not asking
+              what the detector could see before running it longer.

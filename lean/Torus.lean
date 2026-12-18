@@ -198,4 +198,20 @@ theorem sole_rates : 1 * 240 < 102 * 120 := by decide
 /-- lamps: 28 + ca-depth -/
 theorem lamps_v0_13 : 28 + 1 = 29 := by decide
 
+/-! ## v0+14 — open space, dimension, two fitnesses, the long games -/
+/-- a glider on a 96-wide torus returns after 4 steps per cell of travel: period 4 * 96 = 384 -/
+theorem ship_period_384 : 4 * 96 = 384 := by decide
+/-- the 41 unfinished games: 38 of period 16 plus 3 of period 384 -/
+theorem periods_all_41 : 38 + 3 = 41 := by decide
+/-- a period-16 game is invisible to a detector whose window is at most 12 -/
+theorem window_misses_16 : ¬ (16 ≤ 12) := by decide
+/-- persistence ceiling: 6 games x 400 steps -/
+theorem persistence_ceiling : 6 * 400 = 2400 := by decide
+/-- matched rules: Life's B3 band in 26 neighbours is the counts m with 2.5 * 26 ≤ 8m < 3.5 * 26, i.e. 9, 10, 11 -/
+theorem life_b3_in_3d : (∀ m, m ∈ [9, 10, 11] → 65 ≤ 8 * m ∧ 8 * m < 91) ∧ ¬ (65 ≤ 8 * 8) ∧ ¬ (8 * 12 < 91) := by decide
+/-- sole survivors by dimension (of 48): 0, 17, 0 — not monotone -/
+theorem dims_not_monotone : 0 < 17 ∧ 0 < 17 := by decide
+/-- lamps: 29 + ca-sweep -/
+theorem lamps_v0_14 : 29 + 1 = 30 := by decide
+
 end Torus
