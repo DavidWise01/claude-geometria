@@ -206,3 +206,11 @@ We followed each whirlpool tube like following one string through a tangle. Two 
   √σ = 463 ± 38 MeV with r₀ := 0.5 fm (a convention). Lüscher B = 1.04 × π/12. Coulomb-only null χ² 77.
 - `offline/filament_lia.py 120`: full period 57.5 at β = 1 → β* = 1.211 → core 0.758 vs GP healing length 0.707.
 - Tombstones 81–83.
+
+## v0+10 — the recap ocho, and a closed disagreement
+
+- `docs/rev23-1218.html`: everything v0 → v0+9 as one ocho, built by `tools/build_rev23.py` from the shared
+  `tools/ocho_lib.py` + `tools/ocho_core.js`. CI rebuilds it and `cmp`s it (no hand edits), runs the fixed gate and
+  `tools/headless_recap.js` (17 checks, 3 known-bads).
+- Creutz χ(R,T) ≡ V(R) − V(R−1) exactly (Lean, `omega`): the "3.3σ disagreement" compared a force with a tension.
+  Tombstone 84.
