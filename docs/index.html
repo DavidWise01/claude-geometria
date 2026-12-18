@@ -230,7 +230,7 @@ function frame(){if(on){for(let k=0;k<3;k++){kin();pot();kin();t+=dt}ya+=0.003;
 frame()})();
 </script>
 <section style="padding:0 32px 10px"><h2 style="font-size:18px;margin:10px 0 4px">v0+7 · { space [ box T³ ( toroid | fluid ) ] } · the ring's Kelvin wave · a QED flux tube</h2>
-<p style="margin:2px 0 8px;opacity:.85;font-size:13px">The brace is space, the box is the periodic T³ we can compute in, and inside it lives either a toroid (the vortex ring) or the fluid it is made of. Bands from here on: <b style="color:#c62828">infrared</b> · <b style="color:#e0c068">visible</b> · <b style="color:#7e57c2">ultraviolet</b> (the v0+6 "chrome" band is now called visible).</p>
+<p style="margin:2px 0 8px;opacity:.85;font-size:13px">The brace is space, the box is the periodic T³ we can compute in, and inside it lives either a toroid (the vortex ring) or the fluid it is made of. Bands from here on: <b style="color:#c62828">infrared</b> · <b style="color:#e0c068">visible</b> · <b style="color:#7e57c2">ultraviolet</b> (the v0+6 "chrome" band is now called visible). Correction to v0+6 above, which stays frozen: "the ring shrinks and never vanishes" holds for t ≤ 30 only; run longer, its height comes back (tombstone 76).</p>
 <div style="display:flex;gap:14px;flex-wrap:wrap">
 <div style="flex:1 1 420px;min-width:320px"><canvas id="v7ring" width="560" height="420" style="width:100%;background:#05070d;border-radius:8px"></canvas>
 <div style="font-size:12px;opacity:.85">Superfluid ring on T³, t = <span id="v7t">0.7</span>. Measured each time: long semi-axis a, short semi-axis b, out-of-plane mode-2 amplitude h₂ (64³, t ≤ 120). The ring drawn is rebuilt from those three numbers; which way the saddle faces is not measured (<i>ornament</i>), and so is the colour (band by height above or below the ring's plane). Lower strip: h₂(t), measured.</div></div>
@@ -264,7 +264,7 @@ new IntersectionObserver(e=>{run=e[0].isIntersecting},{threshold:0.1}).observe(c
 function P(x,y,z){const ca=Math.cos(ang),sa=Math.sin(ang);let X=x*ca-y*sa,Y=x*sa+y*ca;const ct=Math.cos(1.0),st=Math.sin(1.0);let Yp=Y*ct-z*st,Z=Y*st+z*ct;const s=420/(Z+60);return [280+X*s*1.5,230+Yp*s*1.5-0,Z]}
 function col(p){return p<0.5?[198,40,40]:(p<0.95?[224,192,104]:[126,87,194])}
 function frame(){if(run){g.fillStyle='#05070d';g.fillRect(0,0,560,420);const q=[];
- for(let x=0;x<L-1;x++)for(let y=0;y<L-1;y++){const h=v=>-(v/bm)*14;const pts=[[x,y],[x+1,y],[x+1,y+1],[x,y+1]].map(([a,b])=>P(a-16,b-16,h(B[a][b])));q.push([pts,(pts[0][2]+pts[2][2])/2,F[x][y],B[x][y]])}
+ for(let x=0;x<L-1;x++)for(let y=0;y<L-1;y++){const h=v=>(v/bm)*14;const pts=[[x,y],[x+1,y],[x+1,y+1],[x,y+1]].map(([a,b])=>P(a-16,b-16,h(B[a][b])));q.push([pts,(pts[0][2]+pts[2][2])/2,F[x][y],B[x][y]])}
  q.sort((u,v)=>v[1]-u[1]);for(const [pts,z,p,b] of q){const cc=col(p),lum=0.45+0.55*b/bm;g.fillStyle='rgb('+cc.map(k=>Math.round(k*lum)).join(',')+')';g.beginPath();pts.forEach((p2,j)=>j?g.lineTo(p2[0],p2[1]):g.moveTo(p2[0],p2[1]));g.closePath();g.fill();g.strokeStyle='rgba(0,0,0,0.25)';g.stroke()}
  g.fillStyle='#9fb0d0';g.font='11px monospace';g.fillText('flux = 2π exactly · n = 1 · E = 0.995 × 2π',14,20);ang+=0.004}requestAnimationFrame(frame)}frame()})();
 </script>
