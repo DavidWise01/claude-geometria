@@ -146,4 +146,15 @@ theorem beta_star_bracket : 121 * 950 ≤ 1150 * 100 ∧ 1150 * 100 < 122 * 950 
 /-- the ocho's switchboard: 8 seats, each reaching the other 7 -/
 theorem ocho_edges : 8 * (8 - 1) = 56 := by decide
 
+/-! ## v0+10 — the recap, and the disagreement that was never one
+With a = ln W(R,T), b = ln W(R-1,T), c = ln W(R,T-1), d = ln W(R-1,T-1):
+the Creutz ratio  chi = -a - d + c + b  equals  V(R) - V(R-1)  where  V(R) = c - a,  V(R-1) = d - b.
+Linear in the logs, so it holds for ALL integers (and for the reals the logs live in), proved by omega. -/
+theorem creutz_is_force_difference (a b c d : Int) : -a - d + c + b = (c - a) - (d - b) := by omega
+/-- the record: lamps added per version, and the running total reaches 26 -/
+def lampsAdded : List Nat := [7, 4, 3, 3, 2, 1, 1, 2, 2, 1]
+theorem lamps_total : lampsAdded.foldl (· + ·) 0 = 26 := by decide
+/-- tombstones 64 through 84 -/
+theorem tombstone_count : 84 - 64 + 1 = 21 := by decide
+
 end Torus

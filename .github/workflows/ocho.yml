@@ -16,3 +16,9 @@ jobs:
         run: |
           npm install --no-save --no-audit --no-fund jsdom@25.0.1
           node tools/headless_ocho.js docs/rev22-1218.html
+          node tools/headless_recap.js docs/rev23-1218.html
+      - name: the page in the repo is the page the generator builds (no hand edits)
+        run: |
+          cp docs/rev23-1218.html /tmp/committed.html
+          python tools/build_rev23.py
+          cmp docs/rev23-1218.html /tmp/committed.html

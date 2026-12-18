@@ -110,3 +110,12 @@ TRACK own number  "3.4 sigma" from my head DEAD (81) <- caught by the headless c
 TRACK own test    ZHEN checked at a near-tie (beta=1), passed locally by luck, red in CI DEAD (83) -> separated betas
 SCOREBOARD v0+9   caught by a control: 81 (headless), 82 x2 (gate run on its own shell), 83 (CI)  · by a person: none
 CANNOT SEE        whether r0 = 0.5 fm means anything for SU(2); a continuum limit (one beta only)
+
+==== v0+10 · 2026-12-18 · the recap ocho ===========================================================
+TRACK recap       git history + graveyard + branch protection ~~> one ocho, every table computed in the page
+                  ~~> lamps 7>11>14>17>19>20>21>23>25>26, never fell LIT ~~> 21 tombstones LIT
+TRACK board-1     Creutz vs fit "3.3 sigma" ~~> V(3)-V(2) at T=2 == chi(3,3) to every digit ~~> identity, Lean omega LIT
+                  ~~> misfiled, DEAD as a disagreement (84) ~~> fit force at 2.5: 0.170 vs F 0.178+-0.011 LIT
+TRACK library     ocho_lib.py + ocho_core.js shared; generator rebuilt and cmp'd in CI  [nobody asked]
+SCOREBOARD v0+10  caught by a control: none new · caught by a person: 84 (me, reading my own board)
+CANNOT SEE        calls before v0+6 were never itemised; the cost seat says so rather than guessing

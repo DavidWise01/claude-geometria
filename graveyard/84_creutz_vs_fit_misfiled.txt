@@ -1,0 +1,7 @@
+WHAT IT WAS   v0+8/v0+9 disagreement board, item 1: "Creutz chi(3,3) = 0.184 vs Cornell sigma = 0.126, 3.3 sigma apart, kept."
+KILLED BY     the recap: V(3) - V(2) at T = 2 equals chi(3,3) to every digit (0.1842 both).
+CAUSE         chi(R,T) = V(R) - V(R-1) identically (log algebra; Lean: creutz_is_force_difference, by omega).
+              A Creutz ratio is a finite-difference FORCE, at R ~ 2.5 here; sigma is a TENSION. The fit's own force
+              there, sigma + B/R^2 = 0.170, agrees with F(2.5) = 0.178 +- 0.011. Two quantities compared as one.
+REPLACED BY   Board item 1 marked RESOLVED-MISFILED, recomputed live on rev23-1218.
+WHY IT'S KEPT A disagreement board can hold category errors too. Before keeping a disagreement, check the two sides measure the same thing.
