@@ -1,0 +1,7 @@
+WHAT IT WAS   the halved-grid completeness check: "h = 0.025 finds 1999 zeros, h = 0.05 found 2000".
+KILLED BY     looking at the odd zero out: it was the LAST zero, 11685.6294, real (mpmath agrees to 1e-5).
+CAUSE         The check's grid stopped 0.01 past the last zero with step 0.025, so it never reached that sign change.
+              My first explanation (a jump in the truncated Riemann-Siegel formula at t = 2 pi n^2) was also wrong:
+              no such point lay near it.
+REPLACED BY   the grid runs 0.1 past the last zero; both heights give identical lists at both steps.
+WHY IT'S KEPT A disagreement between a result and its control indicts both until one is shown wrong.

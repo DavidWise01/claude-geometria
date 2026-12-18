@@ -119,3 +119,18 @@ TRACK board-1     Creutz vs fit "3.3 sigma" ~~> V(3)-V(2) at T=2 == chi(3,3) to 
 TRACK library     ocho_lib.py + ocho_core.js shared; generator rebuilt and cmp'd in CI  [nobody asked]
 SCOREBOARD v0+10  caught by a control: none new · caught by a person: 84 (me, reading my own board)
 CANNOT SEE        calls before v0+6 were never itemised; the cost seat says so rather than guessing
+
+==== v0+11 · 2026-12-18 · continuum · zeros at height · Biot-Savart ===============================
+TRACK continuum   10^4 b2.4 (117 s) + 12^4 b2.5 (225 s) ~~> r0*sqrt(sigma) 1.1942/1.1917/1.1881, spread 0.51% LIT
+                  ~~> continuum 1.1864+-0.0055 ~~> +0.70% from sqrt(1.65-pi/12)=1.1782 LIT ~~> 468+-2 MeV AMBER (ruler)
+                  ~~> "1.1708" from my head DEAD (89) ~~> 12^4 is ~0.9 fm: finite volume OPEN
+TRACK zeros       mpmath 54 ms/Z: too slow ~~> numpy Riemann-Siegel ~~> secant stalled DEAD (86) <- control
+                  ~~> bisection 1.6e-5 vs mpmath LIT ~~> halved-grid check cut its own edge DEAD (87) <- investigation
+                  ~~> Sigma^2(8) gap 0.269 > 0.229 > 0.160 LIT ~~> old lamp curve = GOE constant, 1/8 low DEAD (85) <- exact integral
+TRACK filament    Biot-Savart, circle speed within 2% of formula LIT ~~> unfiltered blow-up DEAD (88) <- impulse
+                  ~~> filtered: period 51 vs 47.5, no fitted clock AMBER ~~> wobble 3.75-3.97 vs 2.6 OPEN
+                  ~~> GP-shaped start blew up DEAD (88): start-shape question unanswered
+TRACK ocho        rev24: QIAN carried a hand-typed 1.1864 -> +0.69% vs receipt +0.70% <- headless; now computed live
+                  ~~> a known-bad that altered nothing <- headless; fixed
+SCOREBOARD v0+11  caught by a control: 85, 86, 88, headless x2 · caught by a person (me, investigating): 87, 89
+CANNOT SEE        finite-volume effects at beta 2.5; whether the wobble gap is core physics or filament numerics

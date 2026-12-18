@@ -1,0 +1,8 @@
+WHAT IT WAS   riemann/number_variance.py (v0+4): "GUE: Sigma^2(L) ~ (ln(2 pi L) + gamma + 1 - pi^2/8)/pi^2".
+KILLED BY     v0+11: the exact sine-kernel integral gives 0.5567 at L = 8; that formula gives 0.4317. At L = 20, 50 the
+              exact value matches (ln(2 pi L) + gamma + 1)/pi^2 to 4 digits; the lamp's curve is exactly 1/8 low everywhere.
+CAUSE         The -pi^2/8 term is the GOE's constant. The lamp only checked "closer to GUE than to Poisson", which a curve
+              1/8 off still passes, so it stayed green for seven versions and the reports quoted the wrong comparison.
+REPLACED BY   riemann/numvar_exact.py (lamp riemann-numvar-exact): exact GUE, the old formula as a KNOWN-BAD, and the
+              zeros at three heights. A correction note is appended to the old file; its code is left as it ran.
+WHY IT'S KEPT A check that only asks "nearer A than B" cannot tell a right A from a wrong one.

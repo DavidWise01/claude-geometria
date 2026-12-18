@@ -42,3 +42,9 @@ print({'assertions':n_,'zeros':2000,
  'numvar_zeros':{L:round(zv[L],4) for L in Ls},'numvar_gue_formula':{L:round(float(gue(L)),4) for L in Ls},
  'numvar_poisson_sample':{L:round(pv[L],3) for L in Ls},
  'spacing_var_1_1000':round(v_lo,4),'spacing_var_1001_2000':round(v_hi,4),'gue_wigner':0.178})
+
+# ---- appended v0+11 (2026-12-18), the code above is left as it ran ----
+# CORRECTION: `gue` above is NOT the GUE curve. (ln(2 pi L) + gamma + 1 - pi^2/8)/pi^2 carries the GOE constant
+# -pi^2/8; the GUE large-L form is (ln(2 pi L) + gamma + 1)/pi^2, exactly 1/8 higher at every L. The checks here
+# only compare "closer to GUE than Poisson", which the wrong curve still satisfies, so this lamp stayed green.
+# See riemann/numvar_exact.py (lamp riemann-numvar-exact) and graveyard/85.

@@ -1,0 +1,5 @@
+WHAT IT WAS   v0+10/v0+11 note: "string prediction r0*sqrt(sigma) = sqrt(1.65 - pi/12) = 1.1708".
+KILLED BY     offline/continuum.py printing 1.1782.
+CAUSE         Expected value from my head, the seventh on record.
+REPLACED BY   1.1782; the continuum value sits about 1% above it, not 2%.
+WHY IT'S KEPT Every number that matters gets printed by code before it gets written in prose.
