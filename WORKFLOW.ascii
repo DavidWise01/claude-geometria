@@ -159,3 +159,20 @@ TRACK repo        __pycache__ committed in v0+12 -> removed, .gitignore  [nobody
 TRACK process     worker restarted mid-turn; state checked on disk before continuing; nothing repeated
 SCOREBOARD v0+13  caught by a control: 91 (counterfactual), 92 (ablation) · by a person (me): the duel=null coincidence checked, not assumed
 CANNOT SEE        why open space hurts HighLife at the pattern level; other fitness functions; 4D
+
+==== v0+14 · 2026-12-18 · the second four follow-ups ===============================================
+TRACK long        41 games -> 50 000 steps: 0 froze, control 41/41 LIT ~~> suspicion: periods > 12 ~~> window 1000:
+                  38 period 16, 3 period 384 LIT ~~> v0+13's "still evolving" DEAD (93) ~~> 530 s spent first (WASTE)
+TRACK census      open space: Life holds ~100 cells, HighLife peaks 78.8 -> 50.4 LIT ~~> shapes: Life 3x oscillators,
+                  1.4x still lifes LIT ~~> ships 31 and 17: "gliders invade" DEAD (95) ~~> classifier controls LIT
+                  ~~> seam labeller: corner block = 1 component; plain labeller 4 (known-bad caught) LIT
+TRACK fitness     persistence: all champions 2400 = ceiling, cannot rank DEAD (94) ~~> variety: 225->12, 343->18,
+                  186->262, unstable AMBER
+TRACK dimension   rules matched by neighbour fraction; n=8 returns the originals exactly LIT ~~> sole survivors of 48:
+                  2D 0, 3D 17, 4D 0 LIT ~~> winners: 2D mixed, 3D Day&Night 48, 4D Morley 48 ~~> curve belongs to the
+                  matching AMBER ~~> shift commutes in 2/3/4D LIT
+TRACK repo        census.py ran its experiment on import -> main guard added before the lamp imported it  [nobody asked]
+TRACK ocho        rev27 live: invasion, period-16 replay, matched rules computed in the browser; 4 known-bads
+SCOREBOARD v0+14  caught by a control: 93 (the period replay), 94 (the ceiling in its own output) · by a person (me):
+                  the suspicion that 0-of-41 frozen meant a blind detector, not an endless game
+CANNOT SEE        other matchings; how HighLife loses ground (only what is left at 600); 4D beyond 12^4

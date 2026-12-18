@@ -245,3 +245,14 @@ We followed each whirlpool tube like following one string through a tangle. Two 
   evolutionary lineages under area fitness flood toward B12345678.
 - `automata/torus3d.py`: 24³ 3-torus; set 1's B45/S5 swept 240/240; set 2 (declared after): sole survivors in 102 of 240.
 - Lamp `ca-depth` (`automata/depth.py`): B0 bitwise inert (and a zero-neighbour-birth known-bad), 3D symmetries, an expanding mutant.
+
+## v0+14 — open space, dimension, two fitnesses, the long games (rev27-1218)
+
+| # | asked | found | stamp |
+|---|---|---|---|
+| 4 | finish the 41 unfinished 2D games to 50 000 steps | none froze, because all 41 were already periodic: 38 at period 16, 3 at period 384 (a ship circling the 96-torus). The ≤ 12 detector was blind to them. Tombstone 93. | LIT |
+| 2 | census what each rule leaves in open space | Life holds about 100 cells of the empty quadrants; HighLife peaks at 78.8 and falls to 50.4. Life leaves 3× the oscillators. Ships are rare (31, 17): gliders are not the mechanism. Tombstone 95. | LIT |
+| 1 | evolve under persistence or variety | persistence saturated at its ceiling (2400) and could not rank (tombstone 94); variety drifted, 2 of 3 lineages lost variety | DEAD / AMBER |
+| 3 | dimension sweep, matched rules | sole survivors of 48: 2D 0, 3D 17, 4D 0; the winner changes with dimension (Day&Night in 3D, Morley in 4D) | LIT, matching AMBER |
+
+Lamp `ca-sweep` (automata/sweep.py): matched 2D rules = the originals; seam-joined labeller vs its known-bad; four classifier controls; shift commutes on 3- and 4-tori.

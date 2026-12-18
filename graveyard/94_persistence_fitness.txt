@@ -1,0 +1,8 @@
+WHAT IT WAS   recommendation 1's second meaning of winning: persistence = a rule's live cells summed over the run,
+              hoped to show what wins when area is not the prize.
+KILLED BY     its own output: every lineage's last champion scored 2400, the ceiling (6 games x 400 steps, counted
+              as alive-or-not per step). It gave every survivor full marks, so it could not rank them.
+CAUSE         I scored "alive at step t" per game, not how many cells; on a 64-square board with these rules almost
+              nothing dies in 400 steps. The instrument had no known-bad input that had to score low.
+REPLACED BY   nothing yet: a crowded-board time-to-extinction score is the recommended replacement.
+WHY IT'S KEPT An instrument whose good news is "everyone scored full marks" needed a known-bad that must score low.
