@@ -1,0 +1,10 @@
+TOMBSTONE 75 · 2026-12-18
+WHAT IT WAS   v0+5's account: "the lines cut and rejoined at t = 2.0", read off the first z-slice to lose both vortices,
+              with "rings shrinking away" left open as a possible alternative.
+KILLED BY     The line tracker (control): vortex lines extracted as objects and classified by flux and z-extent.
+CAUSE         An empty slice is a consequence of reconnection, seen later; it was not the event itself.
+REPLACED BY   Measured: two wrapping lines through t = 0.6; at t = 0.7 ONE ring (flux 0, 62 of 64 slices).
+              Two wrapping lines cut once at the seam make one loop, not two. The ring shrinks monotonically
+              (64 → 16 slices by t = 30) and never vanishes.
+WHY IT'S KEPT Inferring an event from its aftermath gave the right kind of answer at the wrong time,
+              and left open a question that counting objects closes.

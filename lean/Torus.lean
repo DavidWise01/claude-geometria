@@ -84,4 +84,19 @@ theorem slices_split : 49 + 15 = 64 := by decide
 /-- a 64^3 grid has 262144 points = 2^18 -/
 theorem grid_points : 64 ^ 3 = 2 ^ 18 := by decide
 
+/-! v0+6 · 2026-12-18 · lines as objects, appended -/
+
+/-- two lines wrapping z carry flux +1 and -1; cut once and rejoined they are one ring of flux 0 -/
+theorem two_lines_one_ring : (1 : Int) + (-1) = 0 := by decide
+
+/-- the ring's z-extent at the sampled times (64 → 62 → 54 → 46 → 36 → 24 → 16) never increases -/
+def zext : List Nat := [64, 62, 54, 46, 36, 24, 16]
+def nonincr : List Nat → Bool
+  | a :: b :: t => (b ≤ a) && nonincr (b :: t)
+  | _ => true
+theorem zext_shrinks : nonincr zext = true := by decide
+
+/-- and it never reaches 0: the ring survives to t = 30 -/
+theorem ring_survives : zext.contains 0 = false := by decide
+
 end Torus

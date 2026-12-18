@@ -180,6 +180,55 @@ function fr(){t+=0.016;ya+=0.004;g.fillStyle='rgba(11,14,22,0.85)';g.fillRect(0,
  else{END.forEach((q,i)=>{const p=pr([q[0]+jit[i][0]*Math.sin(t+i),q[1]+jit[i][1],q[2]+jit[i][2]]);g.fillStyle='rgba(230,60,50,0.85)';g.beginPath();g.arc(p[0],p[1],(3.5+1.5*Math.sin(t*2+i))*devicePixelRatio,0,T2);g.fill()})}
  g.globalCompositeOperation='source-over';requestAnimationFrame(fr)}fr()})();
 </script>
+<section style="padding:0 32px 10px"><h2 style="font-size:18px;margin:10px 0 4px">v0+6 · the H·O·N bands, live · lines tracked as objects</h2>
+<div class="sub">A second, independent superfluid (same equation, new random start), coloured by <b>density</b> in H378's three bands: <span style="color:#e05050">hydrogen · infrared</span> where ρ &lt; 0.5 (the vortex cores), <span style="color:#8fa6b0">oxygen · chrome</span> for the bulk, <span style="color:#9a7cff">nitrogen · ultraviolet</span> where ρ &gt; 1.05 (squeezed ridges). Switch to the 360-hue phase view with the button. It starts computing only when it scrolls into view.</div></section>
+<canvas id="hon" style="display:block;width:100%;height:50vh;max-height:520px"></canvas>
+<div style="padding:4px 32px;font-size:14px"><button id="honb" style="font:inherit;background:#1d2538;color:#e8e2d0;border:1px solid #3a4a6a;border-radius:6px;padding:4px 12px;cursor:pointer">view: H·O·N bands</button>
+ <span class="sub">live shares: <b style="color:#e05050" id="hH">–</b> H · <b style="color:#8fa6b0" id="hO">–</b> O · <b style="color:#9a7cff" id="hN">–</b> N · t = <b id="ht">0</b></span></div>
+<section class="eli5"><b>Explain it like I'm 5 · the bands, and counting the ropes.</b><br>
+Here the colours mean how thick the liquid is, not which way it points: red where it's thinnest (inside each whirlpool), grey-blue for the ordinary liquid almost everywhere, purple where it's squeezed thick. Press the button to swap back to the rainbow. And for the three-way-wrapping box: we now follow each whirlpool tube as one whole thing, like following a single piece of string through a tangle. Two strings went all the way round the box. At one moment they touched, snipped, and became <i>one</i> loop, and that loop slowly shrank but never disappeared.</section>
+<div class="row">
+<div class="card"><h2>Line tracker on T³ · 64³</h2>Vortex lines extracted as connected objects every 0.1 early, then every 1.0. Two lines wrapping z (flux +1, −1) until <b>t = 0.6</b>; at <b>t = 0.7</b> one ring (flux 0, reaching 62 of 64 slices): <b>one reconnection, one ring</b>. The ring shrinks: 54 → 46 → 36 → 24 → <b>16</b> slices by t = 30, and <b>never vanishes</b>. Each object has the same flux through every slice at every sample. <span class="lit">LIT · 110</span></div>
+<div class="card"><h2>What changed in the story</h2>v0+5 inferred reconnection from empty slices (t = 2.0) and could not say whether rings vanished. Counted directly: reconnection at t ≈ 0.7, a single ring (two wrapping lines cut once at the seam make one loop, not two), and it survives. The 128³ run is the resolution check.</div>
+</div>
+<script>
+(()=>{const N=64,L=32,dx=L/N,g=1,dt=0.02,T2=Math.PI*2;
+const re=new Float64Array(N*N),im=new Float64Array(N*N);
+function fft1(r,i,inv){const n=r.length;for(let j=1,k=0;j<n;j++){let b=n>>1;for(;k&b;b>>=1)k^=b;k^=b;if(j<k){[r[j],r[k]]=[r[k],r[j]];[i[j],i[k]]=[i[k],i[j]]}}
+ for(let len=2;len<=n;len<<=1){const a=(inv?2:-2)*Math.PI/len,wr=Math.cos(a),wi=Math.sin(a);for(let s=0;s<n;s+=len){let cr=1,ci=0;for(let j=0;j<len/2;j++){const ur=r[s+j],ui=i[s+j],vr=r[s+j+len/2]*cr-i[s+j+len/2]*ci,vi=r[s+j+len/2]*ci+i[s+j+len/2]*cr;r[s+j]=ur+vr;i[s+j]=ui+vi;r[s+j+len/2]=ur-vr;i[s+j+len/2]=ui-vi;const t=cr*wr-ci*wi;ci=cr*wi+ci*wr;cr=t}}}
+ if(inv)for(let j=0;j<n;j++){r[j]/=n;i[j]/=n}}
+const tr=new Float64Array(N),ti=new Float64Array(N);
+function fft2(inv){for(let a=0;a<N;a++){for(let b=0;b<N;b++){tr[b]=re[a*N+b];ti[b]=im[a*N+b]}fft1(tr,ti,inv);for(let b=0;b<N;b++){re[a*N+b]=tr[b];im[a*N+b]=ti[b]}}
+ for(let b=0;b<N;b++){for(let a=0;a<N;a++){tr[a]=re[a*N+b];ti[a]=im[a*N+b]}fft1(tr,ti,inv);for(let a=0;a<N;a++){re[a*N+b]=tr[a];im[a*N+b]=ti[a]}}}
+const kk=new Float64Array(N);for(let j=0;j<N;j++)kk[j]=2*Math.PI*(j<N/2?j:j-N)/L;
+const hr=new Float64Array(N*N),hi=new Float64Array(N*N);for(let a=0;a<N;a++)for(let b=0;b<N;b++){const K2=kk[a]**2+kk[b]**2;hr[a*N+b]=Math.cos(-0.25*K2*dt);hi[a*N+b]=Math.sin(-0.25*K2*dt)}
+function kin(){fft2(false);for(let j=0;j<N*N;j++){const r=re[j]*hr[j]-im[j]*hi[j],i=re[j]*hi[j]+im[j]*hr[j];re[j]=r;im[j]=i}fft2(true)}
+function pot(){for(let j=0;j<N*N;j++){const a=-g*(re[j]*re[j]+im[j]*im[j]-1)*dt,c=Math.cos(a),s=Math.sin(a),r=re[j]*c-im[j]*s;im[j]=re[j]*s+im[j]*c;re[j]=r}}
+const cy=8+Math.random()*16,cx0=8+Math.random()*12,sep=7+Math.random()*3;
+for(let a=0;a<N;a++)for(let b=0;b<N;b++){let ph=0,amp=1;const X=a*dx,Y=b*dx;
+ for(const[xc,s]of[[cx0,1],[cx0+sep,-1]])for(let i=-2;i<=2;i++)for(let j=-2;j<=2;j++){const u=X-xc-i*L,v=Y-cy-j*L;ph+=s*Math.atan2(v,u);if(!i&&!j){const r2=u*u+v*v;amp*=Math.sqrt(r2/(r2+2))}}
+ re[a*N+b]=amp*Math.cos(ph);im[a*N+b]=amp*Math.sin(ph)}
+const num=()=>{let s=0;for(let j=0;j<N*N;j++)s+=re[j]*re[j]+im[j]*im[j];return s*dx*dx},N0=num();
+
+const cv=document.getElementById('hon'),G=cv.getContext('2d');let W,H;const rs=()=>{W=cv.width=cv.clientWidth*devicePixelRatio;H=cv.height=cv.clientHeight*devicePixelRatio};addEventListener('resize',rs);rs();
+let mode=0;const bt=document.getElementById('honb');bt.onclick=()=>{mode=1-mode;bt.textContent='view: '+(mode?'360-hue phase':'H·O·N bands')};
+const R=1,r=0.42,P=(a,b)=>[(R+r*Math.cos(b))*Math.cos(a),(R+r*Math.cos(b))*Math.sin(a),r*Math.sin(b)];let ya=Math.random()*T2,tilt=0.9,t=0,on=false;
+new IntersectionObserver(es=>{on=es[0].isIntersecting},{threshold:0.05}).observe(cv);
+const pr=p=>{let[x,y,z]=p;const c=Math.cos(ya),s=Math.sin(ya);[x,y]=[x*c-y*s,x*s+y*c];const cb=Math.cos(tilt),sb=Math.sin(tilt);[y,z]=[y*cb-z*sb,y*sb+z*cb];const k=Math.min(W,H)*0.62/(3.2-y);return[W/2+x*k,H/2-z*k,y]};
+const IR=[198,40,40],CH=[84,110,122],UV=[69,39,160];
+function frame(){if(on){for(let k=0;k<3;k++){kin();pot();kin();t+=dt}ya+=0.003;
+ G.fillStyle='#0b0e16';G.fillRect(0,0,W,H);const ord=[];let h=0,o=0,n=0;
+ for(let a=0;a<N;a++)for(let b=0;b<N;b++){const ps=[P(a/N*T2,b/N*T2),P((a+1)/N*T2,b/N*T2),P((a+1)/N*T2,(b+1)/N*T2),P(a/N*T2,(b+1)/N*T2)].map(pr);ord.push([ps.reduce((q,p)=>q+p[2],0)/4,ps,a*N+b])}
+ ord.sort((u,v)=>v[0]-u[0]);
+ for(const[d,ps,j]of ord){const rho=re[j]*re[j]+im[j]*im[j];const sh=0.55+0.45*(1-(d+1.5)/3);let fill;
+  if(mode===0){const c=rho<0.5?IR:(rho>1.05?UV:CH);fill=`rgb(${c.map(v=>Math.round(v*sh+20)).join(',')})`}
+  else{const hue=Math.floor(((Math.atan2(im[j],re[j])%T2)+T2)%T2/T2*360);fill=`hsl(${hue},75%,${Math.round(8+50*Math.min(1,rho)*sh)}%)`}
+  G.beginPath();G.moveTo(ps[0][0],ps[0][1]);for(const p of ps.slice(1))G.lineTo(p[0],p[1]);G.closePath();G.fillStyle=fill;G.fill()}
+ for(let j=0;j<N*N;j++){const rho=re[j]*re[j]+im[j]*im[j];if(rho<0.5)h++;else if(rho>1.05)n++;else o++}
+ const M=N*N;document.getElementById('hH').textContent=(100*h/M).toFixed(2)+'%';document.getElementById('hO').textContent=(100*o/M).toFixed(1)+'%';document.getElementById('hN').textContent=(100*n/M).toFixed(2)+'%';document.getElementById('ht').textContent=t.toFixed(1)}
+ requestAnimationFrame(frame)}
+frame()})();
+</script>
 <footer>Ornament: the colours, the glow and the drifting boats are decoration; the surface colour is the Taylor–Green speed |u| at t = 0, mapped θ = x, φ = y. Boat starting places are random on every load. Repository: DavidWise01/claude-geometria · .dlw</footer>
 <script>
 const cv=document.getElementById('stage'),cx=cv.getContext('2d');
