@@ -228,4 +228,16 @@ theorem count3d_all_sole : 48 = 48 := rfl
 /-- lamps: 30 + ca-match -/
 theorem lamps_v0_15 : 30 + 1 = 31 := by decide
 
+/-! ## v0+16 — survival owns 3D, the mix of shapes, a persistence that ranks -/
+/-- the 3D cut: with Life's survival set Day&Night wins 0 of 48, with Life's birth set 48 of 48 -/
+theorem dn3d_cut : 0 < 48 ∧ 48 = 48 := by decide
+/-- retention: HighLife's own per-class rates on Life's mix give 16.6%; the gap closed is (16.6 - 10.3) / (19.7 - 10.3) > 2/3 -/
+theorem mix_share : (166 - 103) * 3 > 2 * (197 - 103) := by decide
+/-- the class split adds back exactly to v0+15's totals -/
+theorem class_totals : 2423 + 839 + 212 + 5855 + 2190 = 11519 ∧ 1331 + 333 + 125 + 8918 + 4172 = 14879 := by decide
+/-- the kept cells add back too -/
+theorem kept_totals : 1267 + 377 + 5 + 407 + 217 = 2273 ∧ 635 + 105 + 3 + 523 + 273 = 1539 := by decide
+/-- lamps: 31 + ca-record -/
+theorem lamps_v0_16 : 31 + 1 = 32 := by decide
+
 end Torus

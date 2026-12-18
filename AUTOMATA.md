@@ -1,0 +1,42 @@
+# Competing automata on tori — the record, v0+12 to v0+16
+
+A single record of the automata thread. Every line carries a stamp: **LIT** = measured, **AMBER** = a choice made,
+**DEAD** = tested and disproven (tombstone number in brackets). Pages: rev25 to rev29 at
+https://davidwise01.github.io/claude-geometria/.
+
+## The law (fixed since v0+12)
+Four species on a torus, Moore neighbourhood. A live cell survives if the TOTAL number of live neighbours (any rule)
+is in its own S. An empty cell is born to the species with a strict plurality of its neighbours, if that species' B
+allows; ties stay empty. Rules: Life B3/S23, HighLife B36/S23, Day&Night B3678/S34678, Morley B368/S245.
+The brief "4 quads, 3 sectors, 2 cells, 1 automata" was read as 4 x 3 x 2 x 1 = 24 arrangements. **AMBER**
+
+## What was found, in order
+| ver | result | stamp |
+|---|---|---|
+| v0+12 | 24 arrangements x 20 seeds, 96^2, 600 steps: Life 291, HighLife 166, Day&Night 21, Morley 0; same-rule null fair (chi^2 3.1) | LIT |
+| v0+12 | no game of 960 ends with one rule alone | LIT |
+| v0+13 | Life vs HighLife head to head: 66:54, the same as the null | LIT |
+| v0+13 | "HighLife's extra births poison it" — counterfactual: each one helps (+0.33 cells) | DEAD (91) |
+| v0+13 | "it loses fights over shared 6-births" — ablation made it worse | DEAD (92) |
+| v0+13 | it loses in OPEN SPACE: with two empty quadrants Life 80, HighLife 39 | LIT |
+| v0+13 | 8 one-digit mutants beat Life 60-0; evolution for area floods toward B12345678 | LIT; area as fitness AMBER |
+| v0+14 | "41 long games were still evolving" — all were looping (16, 384); the window was 12 | DEAD (93) |
+| v0+14 | "alive at each step" as persistence — everyone scored the ceiling | DEAD (94) |
+| v0+14 | "gliders carry the invasion" — ships are 31 of 4473 shapes | DEAD (95) |
+| v0+15 | all 120 long games loop (periods 2, 4, 10, 16, 384); latest loop entry step 3724; one sole survivor | LIT |
+| v0+15 | "lone survivors rise and fall with dimension (0, 17, 0)" — count matching gives 0, 48, 1 | DEAD (96) |
+| v0+15 | "Life takes HighLife's ground" — 0.6% does; 89.1% goes empty | DEAD (97) |
+| v0+15 | Day&Night wins 48 of 48 on the 3-torus under all three matchings | LIT |
+| v0+16 | "solo strength explains Day&Night in 3D" — alone, solo densities name the wrong winner in 3D and 4D | DEAD (98) |
+| v0+16 | Day&Night owns 3D through its SURVIVAL set (with Life's S it wins 0 of 48; with Life's B, 48 of 48) | LIT |
+| v0+16 | the retention gap is two-thirds composition: HighLife's own per-class rates on Life's mix of shapes give 16.6% (actual 10.3%, Life 19.7%) | LIT |
+| v0+16 | persistence with a tie-break at the cap ranks all 19 rules (18 distinct); evolution under it | see rev29 |
+
+## How the instruments were kept honest
+Every lamp has a known-bad input that must fail: a biased tie rule (ca-compete), a zero-neighbour birth (ca-depth),
+a plain labeller that splits a seam block (ca-sweep), the old 12-step loop window (ca-match).
+Every page replays the engine in the browser and checks its numbers against the files.
+
+## What the record cannot see
+Other neighbourhoods; other board sizes beyond one per dimension; any rule outside the four and their one-digit
+mutants; why Day&Night's high-count survival band wins in 3D but not in 2D.
