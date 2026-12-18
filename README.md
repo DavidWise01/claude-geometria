@@ -256,3 +256,14 @@ We followed each whirlpool tube like following one string through a tangle. Two 
 | 3 | dimension sweep, matched rules | sole survivors of 48: 2D 0, 3D 17, 4D 0; the winner changes with dimension (Day&Night in 3D, Morley in 4D) | LIT, matching AMBER |
 
 Lamp `ca-sweep` (automata/sweep.py): matched 2D rules = the originals; seam-joined labeller vs its known-bad; four classifier controls; shift commutes on 3- and 4-tori.
+
+## v0+15 — evaporation, matching, the crowded board, all 120 games (rev28-1218)
+
+| # | asked | found | stamp |
+|---|---|---|---|
+| 4 | rerun all 120 long games with the long-period loop-finder | all 120 end; periods 2 ×56, 4 ×22, 10 ×1, 16 ×38, 384 ×3; latest loop entry step 3724; 1 sole survivor (Life) | LIT |
+| 3 | census as HighLife loses ground | at HighLife's peak, 11.2% of its cells sit in still lifes or oscillators (Life 28.3%). 150 steps later its cells are 89.1% empty and 0.6% Life: it evaporates, it is not overrun (tombstone 97). It keeps 10.3% of them; Life keeps 19.7% of its own. | LIT |
+| 2 | sweep the matching scheme | sole survivors of 48 (2D/3D/4D): fraction 0/17/0, count 0/48/1, tuned 0/17/0. The v0+14 curve belonged to the matching (tombstone 96). Day&Night wins 48/48 in 3D under all three. | LIT |
+| 1 | fix persistence | time to extinction vs three Day&Night quadrants, cap 1000: known-bad B/S scores 1, the mutants spread from 256.75 (S2) to the cap. But Life and 10 mutants tie at the cap, so 3 lineages × 25 generations never moved off Life. | AMBER |
+
+Lamp `ca-match` (automata/match_lamp.py): glider period 64 found with window 1000, missed with window 12 (known-bad); blinker period 2; B/S scores 1; count and tuned schemes check exactly.
