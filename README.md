@@ -154,3 +154,21 @@ A liquid with no stickiness, on a doughnut. Two little whirlpools spinning oppos
 The doughnut world now wraps in three directions, like a box where every wall is a door to the opposite wall. Two whirlpool tubes run through it, touch, snip and swap ends, turning into loops, and no liquid is lost. Red is where the liquid is thinnest, grey-blue almost everywhere, purple where it's squeezed.
 
 .dlw
+
+---
+
+## v0+6 · 2026-12-18 · vortex lines as objects · H·O·N live
+
+| Lamp | Script | What it checks |
+|---|---|---|
+| `q-t3-tracker` | `quantum/t3_line_tracker.py` | the T³ run with its vortex lines extracted as **connected objects** (union-find over pierced plaquettes in all three orientations), classified by flux through a z-slice (±1 = wraps the torus, 0 = ring) and z-extent; every object has the same flux through **every** slice; two wrapping lines through t = 0.6, **one ring at t = 0.7** (62 of 64 slices), shrinking monotonically to **16 slices at t = 30**, never vanishing; known-bad: one corrupted plaquette breaks slice-flux conservation |
+
+This replaces v0+5's inferred reconnection time (t = 2.0, first empty slice): tombstone 75.
+
+The page gains a second, independent live superfluid on the 2D torus coloured by **density** in H378's bands (hydrogen/infrared cores, oxygen/chrome bulk, nitrogen/ultraviolet ridges), with live shares and a switch to the 360-hue phase view. It computes only while on screen.
+
+### Explain it like I'm 5
+
+We followed each whirlpool tube like following one string through a tangle. Two strings went all the way round the box; they touched, snipped, and became one loop, which then slowly shrank but never disappeared.
+
+.dlw

@@ -63,3 +63,12 @@ v0+5 · 2026-12-18 · the 3-torus · H·O·N on the density
  page ~~> T^3 box, faces glued, before/after ~~> every script checked by identity (5/5)
 SCOREBOARD this turn: control 1 (73)
 What this board cannot see: whether the emptied slices are reconnection alone or rings shrinking afterwards; any run larger than 64^3.
+
+v0+6 · 2026-12-18 · lines as objects · H·O·N live · 128^3 offline
+ q-t3-tracker ~~> union-find over pierced plaquettes ~~> flux per slice, z-extent ~~> [person] flux-0 can't tell touching lines from a ring
+   ~~> z-extent < 64 separates them ~~> 2 lines until 0.6 ~~> 1 ring at 0.7 ~~> 62 → 16 slices, monotone, never gone ~~> LIT 111
+ v0+5 timing ~~> t = 2.0 inferred from empty slices ~~> replaced by measured 0.7 [control: tombstone 75]
+ page ~~> second live GP, density in H·O·N bands, phase toggle, runs only when visible ~~> 6/6 scripts checked by identity
+ lean ~~> mergeSort / ∉ swapped for plain recursion + contains (core-safe; can't build Lean locally)
+ 128^3 [offline, not CI] ~~> same tracker, dt 0.01 ~~> resolution check on t = 0.7
+What this board cannot see: Kelvin waves (not measured); anything about the ring after t = 30.
