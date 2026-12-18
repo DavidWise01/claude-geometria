@@ -1,0 +1,6 @@
+TOMBSTONE 70 · 2026-12-18
+WHAT IT WAS   My recommendation: "put a vortex pair in it and watch them orbit each other".
+KILLED BY     Physics before building: a +1/-1 pair translates; only same-sign vortices co-rotate. Then the simulation: drift 4.5 sideways, 0 along.
+CAUSE         Wrote the recommendation from the picture in my head, not from the equation.
+REPLACED BY   The check "pair travels perpendicular to its separation (not an orbit)".
+WHY IT'S KEPT On a closed torus total winding is 0, so the pair it allows is exactly the one that does not orbit.

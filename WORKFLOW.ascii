@@ -44,3 +44,14 @@ v0+3 · 2026-12-18 · it's quantum
  riemann-gue ~~> 400 zeros unfolded ~~> var 0.138, 0.5% small gaps ~~> GUE-like, not Poisson ~~> [C] Poisson sample refused ~~> LIT 4, reading AMBER
  correction [person] ~~> owner: it's quantum ~~> classical Kelvin (v0+2) kept as the contrast
 What this board cannot see: whether any operator has the zeros as its spectrum; a dynamical superfluid; the lattice's quantum weighting.
+
+v0+4 · 2026-12-18 · superfluid moves · pinwheel 360 + 6
+ q-gp-dipole ~~> split-step GP on T^2 ~~> dN 2e-13, dE 3.7e-4 ~~> one +1, one -1 ~~> travels, not orbits [person: tombstone 70]
+   ~~> [C] known-bad NaN-blind, caught by its own run (tombstone 71) ~~> LIT 27
+ page ~~> live GP on the 3D torus, 360-hue phase + 6 tensor swatches ~~> Node-tested core: 1 / 1 vortices, drift 1.1e-12
+   ~~> [person] syntax check had been reading the wrong script for two turns (tombstone 72) ~~> all four now checked
+ riemann-numvar ~~> 2000 zeros cached, sample recomputed, nzeros = 2000 ~~> Sigma^2(L) vs GUE / Poisson
+ required ~~> 17 checks, enforce_admins
+ pinwheel [owner] ~~> H378 366 = 3x122 = 356+10 ~~> now 360 + 6, {{x,y:z}}^2 = symmetric 3x3 tensor
+SCOREBOARD this turn: control 1 (71) · person 2 (70, 72)
+What this board cannot see: whether the browser run matches the Python run frame for frame (different grids); T^3, where the other three tensor entries live.

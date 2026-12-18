@@ -95,6 +95,58 @@ function fr(){t+=0.016;ya+=0.004;const n=+qn.value,m=+qm.value;nv.textContent=n;
   if(edge&&!whole){g.strokeStyle='rgba(255,255,255,0.9)';g.lineWidth=2*devicePixelRatio;g.stroke()}}
  requestAnimationFrame(fr)}fr()})();
 </script>
+<section style="padding:0 32px 10px"><h2 style="font-size:18px;margin:10px 0 4px">v0+4 · a superfluid that moves · the 366 pinwheel (360 + 6)</h2>
+<div class="sub">Gross–Pitaevskii running live on T² (64×64, split-step Fourier, in your browser), painted on the doughnut. Colour = the phase of ψ on a <b>360-step</b> wheel, one hue per degree; dark = low density (vortex cores). The <b>6</b> swatches are the entries of the symmetric momentum-flux tensor {{x,y:z}}²: xx, yy, xy live here; zz, xz, yz need T³ and stay grey. Vortex positions are random on every load.</div></section>
+<canvas id="gp" style="display:block;width:100%;height:50vh;max-height:520px"></canvas>
+<div id="six" style="display:flex;gap:10px;flex-wrap:wrap;padding:6px 32px 4px;font-size:13px"></div>
+<div style="padding:0 32px 6px;font-size:13px" class="sub">t = <b id="gpt">0</b> · particle number drift <b id="gpn">0</b> · vortices: <b id="gpv">–</b></div>
+<section class="eli5"><b>Explain it like I'm 5 · the moving superfluid.</b><br>
+This doughnut is covered in a magic liquid with no stickiness at all. Each colour is the direction a tiny arrow points, and there are 360 directions, like the degrees of a circle. The two dark dimples are whirlpools spinning opposite ways. Opposite whirlpools hold hands and walk together in a straight line, like two people rowing a boat, one oar each. Watch them glide round the doughnut and come back. And however long it runs, no liquid is lost: the number at the bottom stays at zero.</section>
+<div class="row">
+<div class="card"><h2>GP vortex pair on T² · Python</h2>128×128, 3000 steps. Particle number conserved to <b>2×10⁻¹³</b>, energy to <b>3.7×10⁻⁴</b>. Exactly one +1 and one −1 throughout, total winding 0. The pair <b>travels</b> 4.5 healing lengths perpendicular to itself (0 along), separation 7.75 of 8: a ± pair translates, it does not orbit. Known-bad: forward Euler blows up. <span class="lit">LIT · 27</span></div>
+<div class="card"><h2>The pinwheel, 360 + 6</h2>From H378: 366 = 3 × 122 = 356 + 10, bands hydrogen (infrared), oxygen (chrome), nitrogen (ultraviolet). Here: 360 phase hues + 6 tensor entries. {{x,y:z}}² read as the symmetric second-rank tensor: x², y², z², xy, yz, zx, and 6 = n(n+1)/2 only at n = 3.</div>
+</div>
+<script>
+(()=>{const N=64,L=32,dx=L/N,g=1,dt=0.02,T2=Math.PI*2;
+const re=new Float64Array(N*N),im=new Float64Array(N*N);
+function fft1(r,i,inv){const n=r.length;for(let j=1,k=0;j<n;j++){let b=n>>1;for(;k&b;b>>=1)k^=b;k^=b;if(j<k){[r[j],r[k]]=[r[k],r[j]];[i[j],i[k]]=[i[k],i[j]]}}
+ for(let len=2;len<=n;len<<=1){const a=(inv?2:-2)*Math.PI/len,wr=Math.cos(a),wi=Math.sin(a);for(let s=0;s<n;s+=len){let cr=1,ci=0;for(let j=0;j<len/2;j++){const ur=r[s+j],ui=i[s+j],vr=r[s+j+len/2]*cr-i[s+j+len/2]*ci,vi=r[s+j+len/2]*ci+i[s+j+len/2]*cr;r[s+j]=ur+vr;i[s+j]=ui+vi;r[s+j+len/2]=ur-vr;i[s+j+len/2]=ui-vi;const t=cr*wr-ci*wi;ci=cr*wi+ci*wr;cr=t}}}
+ if(inv)for(let j=0;j<n;j++){r[j]/=n;i[j]/=n}}
+const tr=new Float64Array(N),ti=new Float64Array(N);
+function fft2(inv){for(let a=0;a<N;a++){for(let b=0;b<N;b++){tr[b]=re[a*N+b];ti[b]=im[a*N+b]}fft1(tr,ti,inv);for(let b=0;b<N;b++){re[a*N+b]=tr[b];im[a*N+b]=ti[b]}}
+ for(let b=0;b<N;b++){for(let a=0;a<N;a++){tr[a]=re[a*N+b];ti[a]=im[a*N+b]}fft1(tr,ti,inv);for(let a=0;a<N;a++){re[a*N+b]=tr[a];im[a*N+b]=ti[a]}}}
+const kk=new Float64Array(N);for(let j=0;j<N;j++)kk[j]=2*Math.PI*(j<N/2?j:j-N)/L;
+const hr=new Float64Array(N*N),hi=new Float64Array(N*N);for(let a=0;a<N;a++)for(let b=0;b<N;b++){const K2=kk[a]**2+kk[b]**2;hr[a*N+b]=Math.cos(-0.25*K2*dt);hi[a*N+b]=Math.sin(-0.25*K2*dt)}
+function kin(){fft2(false);for(let j=0;j<N*N;j++){const r=re[j]*hr[j]-im[j]*hi[j],i=re[j]*hi[j]+im[j]*hr[j];re[j]=r;im[j]=i}fft2(true)}
+function pot(){for(let j=0;j<N*N;j++){const a=-g*(re[j]*re[j]+im[j]*im[j]-1)*dt,c=Math.cos(a),s=Math.sin(a),r=re[j]*c-im[j]*s;im[j]=re[j]*s+im[j]*c;re[j]=r}}
+const cy=8+Math.random()*16,cx0=8+Math.random()*12,sep=7+Math.random()*3;
+for(let a=0;a<N;a++)for(let b=0;b<N;b++){let ph=0,amp=1;const X=a*dx,Y=b*dx;
+ for(const[xc,s]of[[cx0,1],[cx0+sep,-1]])for(let i=-2;i<=2;i++)for(let j=-2;j<=2;j++){const u=X-xc-i*L,v=Y-cy-j*L;ph+=s*Math.atan2(v,u);if(!i&&!j){const r2=u*u+v*v;amp*=Math.sqrt(r2/(r2+2))}}
+ re[a*N+b]=amp*Math.cos(ph);im[a*N+b]=amp*Math.sin(ph)}
+const num=()=>{let s=0;for(let j=0;j<N*N;j++)s+=re[j]*re[j]+im[j]*im[j];return s*dx*dx},N0=num();
+const sixEl=document.getElementById('six'),names=['xx','yy','xy','zz','xz','yz'],hueOf=[0,60,120,180,240,300];
+sixEl.innerHTML=names.map((n,i)=>`<span style="display:inline-flex;align-items:center;gap:6px"><span id="sw${i}" style="width:22px;height:22px;border-radius:4px;display:inline-block;background:${i<3?`hsl(${hueOf[i]},70%,50%)`:'#3a3f4d'}"></span>T<sub>${n}</sub> <b id="tv${i}">${i<3?'':'needs T³'}</b></span>`).join('');
+const cv=document.getElementById('gp'),G=cv.getContext('2d');let W,H;const rs=()=>{W=cv.width=cv.clientWidth*devicePixelRatio;H=cv.height=cv.clientHeight*devicePixelRatio};addEventListener('resize',rs);rs();
+const R=1,r=0.42,P=(a,b)=>[(R+r*Math.cos(b))*Math.cos(a),(R+r*Math.cos(b))*Math.sin(a),r*Math.sin(b)];let ya=Math.random()*T2,tilt=0.95,t=0;
+const pr=p=>{let[x,y,z]=p;const c=Math.cos(ya),s=Math.sin(ya);[x,y]=[x*c-y*s,x*s+y*c];const cb=Math.cos(tilt),sb=Math.sin(tilt);[y,z]=[y*cb-z*sb,y*sb+z*cb];const k=Math.min(W,H)*0.62/(3.2-y);return[W/2+x*k,H/2-z*k,y]};
+const quads=[];for(let a=0;a<N;a++)for(let b=0;b<N;b++)quads.push([a,b]);
+function frame(){for(let k=0;k<3;k++){kin();pot();kin();t+=dt}ya+=0.003;
+ G.fillStyle='#0b0e16';G.fillRect(0,0,W,H);const ord=[];
+ for(const[a,b]of quads){const ps=[P(a/N*T2,b/N*T2),P((a+1)/N*T2,b/N*T2),P((a+1)/N*T2,(b+1)/N*T2),P(a/N*T2,(b+1)/N*T2)].map(pr);ord.push([ps.reduce((s,p)=>s+p[2],0)/4,ps,a*N+b])}
+ ord.sort((u,v)=>v[0]-u[0]);
+ for(const[d,ps,j]of ord){const rho=re[j]*re[j]+im[j]*im[j],hue=Math.floor(((Math.atan2(im[j],re[j])%T2)+T2)%T2/T2*360);
+  G.beginPath();G.moveTo(ps[0][0],ps[0][1]);for(const p of ps.slice(1))G.lineTo(p[0],p[1]);G.closePath();
+  G.fillStyle=`hsl(${hue},75%,${Math.round(8+50*Math.min(1,rho)*(0.55+0.35*(1-(d+1.5)/3)))}%)`;G.fill()}
+ // tensor entries (mean of grad psi* grad psi) and vortex count, every frame
+ let Txx=0,Tyy=0,Txy=0,vp=0,vm=0;for(let a=0;a<N;a++)for(let b=0;b<N;b++){const j=a*N+b,ja=((a+1)%N)*N+b,jb=a*N+(b+1)%N;
+  const gxr=(re[ja]-re[j])/dx,gxi=(im[ja]-im[j])/dx,gyr=(re[jb]-re[j])/dx,gyi=(im[jb]-im[j])/dx;Txx+=gxr*gxr+gxi*gxi;Tyy+=gyr*gyr+gyi*gyi;Txy+=gxr*gyr+gxi*gyi;
+  const th=q=>Math.atan2(im[q],re[q]),w=q=>((q+Math.PI)%T2+T2)%T2-Math.PI,jab=((a+1)%N)*N+(b+1)%N;
+  const s=w(th(ja)-th(j))+w(th(jab)-th(ja))+w(th(jb)-th(jab))+w(th(j)-th(jb));const n=Math.round(s/T2);if(n>0)vp+=n;if(n<0)vm-=n}
+ const M=N*N;[Txx/M,Tyy/M,Txy/M].forEach((v,i)=>{document.getElementById('tv'+i).textContent=v.toFixed(4);document.getElementById('sw'+i).style.opacity=0.35+Math.min(0.65,Math.abs(v)*6)});
+ document.getElementById('gpt').textContent=t.toFixed(1);document.getElementById('gpn').textContent=((num()-N0)/N0).toExponential(1);
+ document.getElementById('gpv').textContent=`+${vp} / −${vm}, total ${vp-vm}`;requestAnimationFrame(frame)}
+frame()})();
+</script>
 <footer>Ornament: the colours, the glow and the drifting boats are decoration; the surface colour is the Taylor–Green speed |u| at t = 0, mapped θ = x, φ = y. Boat starting places are random on every load. Repository: DavidWise01/claude-geometria · .dlw</footer>
 <script>
 const cv=document.getElementById('stage'),cx=cv.getContext('2d');
