@@ -146,3 +146,16 @@ TRACK ocho        hand-typed chi2 "3.1" in the verdict caught on my own reread b
 TRACK lean        duplicate `lamps_now` (v0+11 and v0+12) <- lean lamp, PR blocked; renamed + name guard DEAD (90)
 SCOREBOARD v0+12  caught by a control: 90 (lean lamp) · caught by a person (me, rereading): the typed 3.1, before it shipped
 CANNOT SEE        other board sizes, longer games, other neighbourhoods; whether 600 steps is "the end"
+
+==== v0+13 · 2026-12-18 · the four follow-ups ======================================================
+TRACK paradox     duel 66:54 = null 66:54 ~~> looked like a bug, checked: boards differ in 120/120, coincidence LIT
+                  ~~> H1 self-harm: counterfactual +0.33/birth DEAD (91) ~~> H2 shared B6: ablation worse DEAD (92)
+                  ~~> H3 open space: EMPTY 80:39, 3.8 sigma LIT ~~> pattern-level why OPEN
+TRACK long        120 games to 5000 or frozen ~~> 79 froze (median 1141) ~~> sole survivor 1 (Life) LIT ~~> 41 unfinished
+TRACK mutants     B0 null 29:31 LIT ~~> 8 mutants 60:0 over Life ~~> lineages -> B12345678 under AREA fitness  AMBER (fitness)
+TRACK 3-torus     set 1: B45/S5 swept 240/240 ~~> set 2 declared after (disclosed) ~~> sole survivors 102/240 LIT
+                  ~~> 3D JS replays Python, 16 checkpoints LIT
+TRACK repo        __pycache__ committed in v0+12 -> removed, .gitignore  [nobody asked]
+TRACK process     worker restarted mid-turn; state checked on disk before continuing; nothing repeated
+SCOREBOARD v0+13  caught by a control: 91 (counterfactual), 92 (ablation) · by a person (me): the duel=null coincidence checked, not assumed
+CANNOT SEE        why open space hurts HighLife at the pattern level; other fitness functions; 4D

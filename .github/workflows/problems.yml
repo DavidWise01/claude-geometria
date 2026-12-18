@@ -33,6 +33,7 @@ jobs:
           - { id: q-ring-split, path: quantum/t3_ring_split }
           - { id: riemann-numvar-exact, path: riemann/numvar_exact }
           - { id: ca-compete, path: automata/compete }
+          - { id: ca-depth, path: automata/depth }
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5

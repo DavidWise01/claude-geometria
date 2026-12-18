@@ -234,3 +234,14 @@ We followed each whirlpool tube like following one string through a tangle. Two 
 - Lamp `ca-compete` (`automata/compete.py`): bitwise symmetry (shift, mirror, transpose, relabel), a known-bad tie rule that
   must break relabelling, a small deterministic tournament and its null. `tools/ca_core.js` replays the Python game bit for bit.
 - Open: no sole survivor in 960 games; HighLife (B36 ⊃ B3) loses to Life at 5.8σ, mechanism unmeasured.
+
+## v0+13 — the paradox located, the long game, the mutants, the 3-torus (rev26-1218)
+
+- `automata/duel.py`: head to head Life 66 : HighLife 54 (same as Life vs Life); HighLife's extra births HELP it (+0.33 cells
+  each, causal counterfactual). `automata/third_party.py`: the deficit appears with Day&Night or Morley present, gets WORSE
+  when their 6-births are removed, and is sharpest with empty quadrants (Life 80 : 39): an open-space effect. Tombstones 91–92.
+- `automata/long_games.py`: to 5000 steps or until frozen: 1 sole survivor in 120; 41 games still changing at 5000.
+- `automata/mutants.py`: 8 one-digit mutants of Life beat it 60–0 in open space (B0, inert, is the null: 29:31); three
+  evolutionary lineages under area fitness flood toward B12345678.
+- `automata/torus3d.py`: 24³ 3-torus; set 1's B45/S5 swept 240/240; set 2 (declared after): sole survivors in 102 of 240.
+- Lamp `ca-depth` (`automata/depth.py`): B0 bitwise inert (and a zero-neighbour-birth known-bad), 3D symmetries, an expanding mutant.

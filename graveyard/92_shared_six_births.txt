@@ -1,0 +1,7 @@
+WHAT IT WAS   my second hypothesis: "HighLife loses fights over 6-neighbour births shared with Day&Night and Morley".
+KILLED BY     the ablation: with the 6 removed from the third party's births, Life:HighLife went 77:43 -> 87:33 and
+              76:44 -> 86:33. Worse, not gone.
+CAUSE         The correlation (both third parties have B6) was real; the mechanism was not.
+REPLACED BY   the pattern in the ablation table: the emptier the third party leaves the board, the worse HighLife does;
+              confirmed by the EMPTY arena (80:39, 3.8 sigma).
+WHY IT'S KEPT The ablation that kills a hypothesis can point straight at the next one; read the table, not just the verdict.

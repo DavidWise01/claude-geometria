@@ -1,0 +1,6 @@
+WHAT IT WAS   my hypothesis for the HighLife paradox: "its extra 6-neighbour births overcrowd and kill its own cells".
+KILLED BY     automata/duel.py, causally: deleting a step's extra births and running 30 steps, each such birth leaves
+              HighLife +0.33 cells (715 samples). The births help. Also: head to head the paradox is absent (66:54).
+CAUSE         A plausible mechanism chosen before the counterfactual was run.
+REPLACED BY   the third-party experiments, ending at the open-space effect (EMPTY: Life 80, HighLife 39).
+WHY IT'S KEPT Mechanisms get tested by intervention, not by plausibility.

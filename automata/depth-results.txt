@@ -1,0 +1,1 @@
+{'assertions': 6, 'small_open_space_Life_vs_B13': [0, 0, 24]}

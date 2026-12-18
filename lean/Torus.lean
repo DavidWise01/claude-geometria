@@ -186,4 +186,16 @@ theorem life_beats_highlife : (291 - 166) * (291 - 166) > 25 * (291 + 166) := by
 /-- lamps: 27 + ca-compete -/
 theorem lamps_v0_12 : 27 + 1 = 28 := by decide
 
+/-! ## v0+13 — the paradox located, the long game, the mutants, the 3-torus -/
+/-- B0 is inert under the shared law: birth needs a live neighbour, and a zero count is not positive -/
+theorem b0_inert (n : Nat) (h : n = 0) : ¬ (0 < n) := by omega
+/-- open space: Life 80 vs HighLife 39 with two empty quadrants; z^2 = 41^2 / 119 > 9, i.e. z > 3 -/
+theorem open_space_effect : (80 - 39) * (80 - 39) > 9 * (80 + 39) := by decide
+/-- head to head the effect is absent: 66 vs 54 gives z^2 = 144 / 120 < 4, i.e. z < 2 -/
+theorem duel_no_effect : (66 - 54) * (66 - 54) < 4 * (66 + 54) := by decide
+/-- sole survivors: 2D 1 of 120 games to 5000 steps; 3-torus set 2: 102 of 240 in 150 steps -/
+theorem sole_rates : 1 * 240 < 102 * 120 := by decide
+/-- lamps: 28 + ca-depth -/
+theorem lamps_v0_13 : 28 + 1 = 29 := by decide
+
 end Torus
