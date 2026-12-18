@@ -16,7 +16,8 @@ def shape(X):
     Q=X-X.mean(0); lam,V=np.linalg.eigh(Q.T@Q/N); h=Q@V[:,0]
     ds=np.linalg.norm(np.roll(X,-1,0)-X,axis=1); s=np.r_[0,np.cumsum(ds)[:-1]]/ds.sum()
     return np.sqrt(2*lam[2]),np.sqrt(2*lam[1]),abs(np.sum(h*ds*np.exp(-4j*np.pi*s)))/ds.sum()*2,ds.sum()
-dt=2e-4; T=60.0; out=[]; L0=shape(X)[3]
+import sys
+dt=2e-4; T=float(sys.argv[1]) if len(sys.argv)>1 else 60.0; out=[]; L0=shape(X)[3]
 for n in range(int(T/dt)+1):
     if n%int(0.25/dt)==0:
         a,b,h2,Lc=shape(X); out.append([round(n*dt,3),a,b,h2,Lc])
@@ -32,4 +33,4 @@ if len(pk)>=2:
     P1=float(np.mean(np.diff(pk))); print('LIA period at beta=1:',round(P1,2))
     beta_star=P1/47.5; R=L0/(2*np.pi); a_core=R*np.exp(-2*beta_star)
     print('beta needed to match GP period 47.5:',round(beta_star,3),' ring radius R = length/2pi =',round(R,2),' implied core a =',round(a_core,3),' vs healing length 0.707')
-json.dump({'t':t.tolist(),'a':a.tolist(),'b':b.tolist(),'h2':h2.tolist()},open('/tmp/lia.json','w'))
+json.dump({'t':t.tolist(),'a':a.tolist(),'b':b.tolist(),'h2':h2.tolist()},open(f'/tmp/lia_{int(T)}.json','w'))

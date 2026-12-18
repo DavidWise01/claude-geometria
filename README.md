@@ -196,3 +196,13 @@ We followed each whirlpool tube like following one string through a tangle. Two 
 - `offline/filament_lia.py`: the ring as a bare filament (local induction). Matching the GP half-cycle needs a
   core size 0.47–0.80; the GP healing length is 0.71. AMBER: the log's radius is a choice for an elongated ring.
 - Tombstone 80.
+
+## v0+9 — full ocho from here on: the physical scale, and the full period
+
+- `docs/rev22-1218.html`: the first ocho (8 seats + a cross-connect centre, 56 routed edges, one disclosed
+  planted void per seat, a must-miss look-alike). Lamp `ocho-gate`: `tools/verify_ocho.py` (gates 1 and 10
+  fixed to read structure, tombstone 82) + `tools/headless_ocho.js` (20 checks, 3 known-bad copies).
+- `offline/sommer_su2.py`: static potential on 8⁴ at β 2.3 → σa² = 0.126 ± 0.016, r₀/a = 3.30 ± 0.17,
+  √σ = 463 ± 38 MeV with r₀ := 0.5 fm (a convention). Lüscher B = 1.04 × π/12. Coulomb-only null χ² 77.
+- `offline/filament_lia.py 120`: full period 57.5 at β = 1 → β* = 1.211 → core 0.758 vs GP healing length 0.707.
+- Tombstones 81–82.

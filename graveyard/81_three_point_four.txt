@@ -1,0 +1,6 @@
+WHAT IT WAS   v0+9 working note: "Creutz chi(3,3) vs the Cornell fit: 3.4 sigma apart".
+KILLED BY     the ocho's headless run: the page computes (0.1842 - 0.1263)/sqrt(0.0063^2 + 0.0162^2) = 3.33.
+CAUSE         Expected value typed from my head (sixth on record), not run.
+REPLACED BY   3.3 sigma, printed by the page from the rows; the verdict now reads the number off the board
+              instead of carrying its own copy.
+WHY IT'S KEPT The page was right and the note was wrong. A failing test is a claim, not a verdict.

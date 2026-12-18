@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rev22-1218 · ocho · the scale of confinement and the ring's full period</title>
+<style>
+:root{
+  /* GROUND TONE THIS BUILD: BASALT */
+  --ground:#0c0d0f; --panel:#121418; --ink:#d8dde3; --dim:#7c8794; --line:#262b33;
+  --kun:#c9a227; --gen:#8d8474; --zhen:#57c96b; --xun:#6fbfae;
+  --qian:#e6e6e6; --dui:#8fb4cc; --li:#e2622f; --kan:#4a72c4; --cc:#b08b4f;
+  --cell:75vh;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ground);color:var(--ink);
+  font-family:"JetBrains Mono","IBM Plex Mono","SF Mono","DejaVu Sans Mono",Consolas,monospace;
+  font-size:12.5px;line-height:1.5;padding:14px}
+h1{font-size:.95rem;font-weight:500;color:var(--kun);letter-spacing:.06em}
+.masthead{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px}
+.masthead .sub{color:var(--dim);font-size:.74rem;margin-top:6px;white-space:pre-wrap}
+
+.ocho{display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  grid-template-rows:var(--cell) var(--cell) var(--cell);
+  gap:10px}
+.seat{height:var(--cell);overflow:hidden;display:flex;flex-direction:column;
+  background:var(--panel);border:1px solid var(--line);border-radius:2px;position:relative}
+.body{flex:1;overflow:auto;padding:10px 12px}
+
+/* ---- header: the trigram IS its bars ---- */
+.head{position:relative;padding:10px 12px 0;flex:0 0 auto}
+.idx{position:absolute;right:8px;top:0;font-size:4.2rem;line-height:1;opacity:.075;font-weight:700}
+.trig{display:flex;flex-direction:column;gap:5px;width:104px}
+.bar{height:11px;display:flex;gap:9px}
+.bar i{flex:1;display:block;background:currentColor;border-radius:1px}
+.elem{font-size:.66rem;letter-spacing:.42em;text-transform:uppercase;color:var(--dim);margin-top:9px}
+.title{font-size:1.02rem;font-weight:600;letter-spacing:.02em;margin-top:2px}
+.node{font-size:.7rem;color:var(--dim)}
+.band{height:5px;margin-top:8px;background:currentColor}
+.eli5{color:var(--dim);font-size:.73rem;border-left:2px solid var(--line);padding-left:8px;margin:8px 0}
+button{font:inherit;font-size:.72rem;background:#000;color:inherit;border:1px solid currentColor;
+  padding:4px 10px;border-radius:2px;cursor:pointer;letter-spacing:.06em}
+button:hover{background:#1c1810}
+pre.out{white-space:pre-wrap;font-size:.7rem;color:var(--ink);background:#0a0906;
+  border:1px solid var(--line);padding:8px;margin-top:8px;min-height:2.2em;max-height:34vh;overflow:auto}
+.void{border:1px dashed var(--li);padding:5px 7px;margin-top:8px;font-size:.68rem;color:var(--dim)}
+.void b{color:var(--li)}
+.lookalike{border:1px dashed var(--dui);padding:5px 7px;margin-top:6px;font-size:.68rem;color:var(--dim)}
+.lookalike b{color:var(--dui)}
+table{border-collapse:collapse;width:100%;font-size:.68rem;margin-top:6px}
+td,th{border:1px solid var(--line);padding:2px 5px;text-align:left}
+.stamp{font-size:.64rem;padding:0 4px;border:1px solid currentColor;border-radius:2px}
+.lit{color:var(--zhen)} .amber{color:var(--kun)} .dead{color:var(--li)}
+details{margin-top:6px} summary{cursor:pointer;font-size:.7rem;color:var(--dim)}
+summary b{color:var(--kun)}
+a{color:var(--dim)} a:hover{color:var(--kun)}
+
+/* ---- the ninth cell: the ONLY cell with motion ---- */
+#ccwrap{position:relative;overflow:hidden}
+#ccfx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.55}
+@keyframes ccpulse{0%{opacity:.15}50%{opacity:.75}100%{opacity:.15}}
+.ccnode{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--cc);
+  animation:ccpulse 2.6s infinite}
+.ornament{position:absolute;left:8px;bottom:6px;font-size:.6rem;color:var(--dim);
+  letter-spacing:.2em;z-index:3}
+.boards{display:flex;gap:8px}.boards>div{flex:1}
+
+@media(max-width:1180px){
+  .ocho{grid-template-columns:1fr;grid-template-rows:auto}
+  .seat{height:auto;min-height:60vh}
+}
+
+body{background:radial-gradient(ellipse at 50% -10%,#1b2230 0%,var(--ground) 55%)}
+.ctl{font-size:.7rem;margin:4px 0;color:var(--ink)} .ctl input[type=range]{vertical-align:middle;width:110px}
+select{font:inherit;font-size:.7rem;background:#000;color:inherit;border:1px solid currentColor}
+.orn-note{font-size:.6rem;color:var(--dim);margin-top:4px}
+.bh{font-size:.7rem}
+.big5{border:2px solid var(--kun);background:linear-gradient(90deg,#1d1808,#12141a);padding:14px 16px;margin:10px 0 14px;font-size:.95rem;line-height:1.6;color:var(--ink)}
+.big5 h2{font-size:1.1rem;color:var(--kun);margin-bottom:6px;letter-spacing:.08em}
+.head .title{font-size:1.15rem}
+pre.out{max-height:30vh}
+.void,.lookalike{position:relative;z-index:2;background:var(--panel)}
+#ccwrap .body,#ccwrap .head{position:relative;z-index:2}
+</style></head><body>
+<div class="masthead"><h1>rev22-1218 · OCHO · v0 · 2026-12-18 · ground tone BASALT</h1>
+<div class="sub">Two questions, eight seats, one switchboard. (1) Put SU(2) confinement in physical units: static potential on an 8⁴ torus at β = 2.3 → Sommer scale r₀ → √σ. (2) The superfluid ring's full Kelvin period, checked against a bare vortex filament.
+Every number below is recomputed in your browser from the rows embedded in this file. Nothing loads from anywhere. Stamps: LIT measured · AMBER chosen/assumed · DEAD disproven.</div></div>
+<div class="big5"><h2>EXPLAIN IT LIKE I'M FIVE</h2>
+<b>The string:</b> two magnets tied by a rubber band that never snaps; the harder you pull, the more it costs, the same extra for every step. Last time we showed the band exists. This time we asked <i>how strong</i> it is in real-world units. Our measuring stick is a promise we borrowed (“this distance is half a femtometre”), so the answer, about 460 MeV, is only as good as that promise, and the Heaven box lets you bend the promise and watch the answer move.<br>
+<b>The smoke ring:</b> a squashed smoke ring wobbles like jelly. We let it wobble long enough to see a whole wobble (about 47 time-units). Then we built the simplest possible pretend smoke ring, just a wiggly wire that follows one rule, and asked: how thick would the wire need to be to wobble at the same speed? Answer: 0.76, and the real ring's thickness is 0.71. Almost the same. The pretend ring and the real one agree.</div>
+<div class="ocho">
+<div class="seat" data-seat="kun" style="color:var(--kun)">
+  <div class="head"><div class="idx">1</div><div class="trig"><div class="bar"><i></i><i></i></div><div class="bar"><i></i><i></i></div><div class="bar"><i></i><i></i></div></div>
+    <div class="elem">Earth · Kun</div><div class="title">SOURCE</div><div class="node">provenance · every number on this page says where it came from</div><div class="band"></div></div>
+  <div class="body">
+    <div class="eli5"><b>Like you're five:</b> every number here has a home address. This box knocks on each door and checks someone is in.</div>
+    <button onclick="run_kun()">RUN · source</button>
+    <pre class="out" id="o-kun">not run · press the button</pre>
+    <div class="void" data-void="kun" data-claim="plant-kun" data-src=""><b>PLANT:kun</b> · disclosed planted void, unsourced on purpose: “the same rows were cross-checked on a 10⁴ lattice” · the centre's detector MUST-HIT this.</div>
+  </div>
+</div>
+<div class="seat" data-seat="qian" style="color:var(--qian)">
+  <div class="head"><div class="idx">2</div><div class="trig"><div class="bar"><i style="flex:none;width:100%"></i></div><div class="bar"><i style="flex:none;width:100%"></i></div><div class="bar"><i style="flex:none;width:100%"></i></div></div>
+    <div class="elem">Heaven · Qian</div><div class="title">THE LAW &amp; ITS FENCE</div><div class="node">scope · the Sommer condition, and where it stops being true</div><div class="band"></div></div>
+  <div class="body">
+    <div class="eli5"><b>Like you're five:</b> to turn lattice steps into real metres we need a ruler. The ruler is a promise we borrowed, and this box shows how the answer moves if you bend the promise.</div>
+    <div class="ctl">c = <input id="qc" type="range" min="1" max="3" step="0.05" value="1.65" oninput="run_qian()"> <span id="qcv">1.65</span> · r₀ = <input id="qr" type="range" min="0.40" max="0.60" step="0.01" value="0.50" oninput="run_qian()"> <span id="qrv">0.50</span> fm</div><button onclick="run_qian()">RUN · the law</button>
+    <pre class="out" id="o-qian">not run · press the button</pre>
+    <div class="void" data-void="qian" data-claim="plant-qian" data-src=""><b>PLANT:qian</b> · disclosed planted void, unsourced on purpose: “this law holds in the continuum limit” · the centre's detector MUST-HIT this.</div>
+  </div>
+</div>
+<div class="seat" data-seat="zhen" style="color:var(--zhen)">
+  <div class="head"><div class="idx">3</div><div class="trig"><div class="bar"><i></i><i></i></div><div class="bar"><i></i><i></i></div><div class="bar"><i style="flex:none;width:100%"></i></div></div>
+    <div class="elem">Thunder · Zhen</div><div class="title">THE STRIKE</div><div class="node">execution · a live SU(2) heat bath on a 4⁴ torus, in this browser</div><div class="band"></div></div>
+  <div class="body">
+    <div class="eli5"><b>Like you're five:</b> we build a tiny universe of spinning arrows right here and shake it. At weak shaking it matches one formula, at strong shaking another; we check both.</div>
+    <div class="ctl">β = <input id="zb" type="range" min="0.5" max="3.0" step="0.1" value="1.0" oninput="document.getElementById('zbv').textContent=this.value"> <span id="zbv">1.0</span></div><button onclick="run_zhen()">RUN · strike</button>
+    <pre class="out" id="o-zhen">not run · press the button</pre>
+    <div class="void" data-void="zhen" data-claim="plant-zhen" data-src=""><b>PLANT:zhen</b> · disclosed planted void, unsourced on purpose: “the strike reproduces the 8⁴ plaquette to four digits” · the centre's detector MUST-HIT this.</div>
+  </div>
+</div>
+<div class="seat" data-seat="xun" style="color:var(--xun)">
+  <div class="head"><div class="idx">4</div><div class="trig"><div class="bar"><i style="flex:none;width:100%"></i></div><div class="bar"><i style="flex:none;width:100%"></i></div><div class="bar"><i></i><i></i></div></div>
+    <div class="elem">Wind · Xun</div><div class="title">EROSION</div><div class="node">the null · the case the headline cannot tell itself apart from</div><div class="band"></div></div>
+  <div class="body">
+    <div class="eli5"><b>Like you're five:</b> maybe there is no string at all and the pull just fades like a magnet. This box tries hard to make that true. It is allowed to win.</div>
+    <button onclick="run_xun()">RUN · erosion</button>
+    <pre class="out" id="o-xun">not run · press the button</pre>
+    <div class="void" data-void="xun" data-claim="plant-xun" data-src=""><b>PLANT:xun</b> · disclosed planted void, unsourced on purpose: “no other null could fit these rows” · the centre's detector MUST-HIT this.</div>
+  </div>
+</div>
+<div class="seat" data-seat="cc" id="ccwrap" style="color:var(--cc)">
+  <canvas id="ccfx"></canvas>
+  <div class="ornament">ORNAMENT · the drifting particles are chaotic at runtime, seeded from the clock; they measure nothing</div>
+  <div class="head"><div class="idx">0</div><div class="elem">Centre · Cross-connect</div><div class="title">CC PLANE</div>
+    <div class="node">not a panel · a switchboard: any seat reaches any other through here, both ways</div><div class="band"></div></div>
+  <div class="body">
+    <div class="eli5"><b>Like you're five:</b> the middle box is a telephone exchange. Every box can call every other box, and the call goes through here so both ends see it. It also has a dog that barks at made-up claims. We hid one made-up claim in each box on purpose; the dog must bark eight times, and must NOT bark at the one that only looks made up.</div>
+    <div class="ctl">from <select id="fromSeat"></select> to <select id="toSeat"></select> <button onclick="sendOne()">SEND</button> <button onclick="runAll56()">RUN · all 56</button> <button onclick="runDetector()">RUN · void detector</button> <button onclick="verdict()">VERDICT</button></div>
+    <pre class="out" id="o-cc">not run</pre>
+    <div class="boards"><div><b class="bh">VOID BOARD</b><pre class="out" id="o-void">—</pre></div><div><b class="bh">DISAGREEMENT BOARD</b><pre class="out" id="o-dis">—</pre></div></div>
+    <div class="lookalike" data-lookalike="cc" data-claim="lookalike-r0" data-src="declared convention, stated in QIAN, swept by its slider"><b>MUST-MISS</b> · looks unsourced, is not: “r₀ = 0.5 fm, not measured here.” It is a declared convention, not a measurement, and the page says so; the detector must stay quiet.</div>
+  </div>
+</div>
+<div class="seat" data-seat="kan" style="color:var(--kan)">
+  <div class="head"><div class="idx">6</div><div class="trig"><div class="bar"><i></i><i></i></div><div class="bar"><i style="flex:none;width:100%"></i></div><div class="bar"><i></i><i></i></div></div>
+    <div class="elem">Water · Kan</div><div class="title">COST</div><div class="node">the clock · timed on this run, on this machine</div><div class="band"></div></div>
+  <div class="body">
+    <div class="eli5"><b>Like you're five:</b> how long does each part take? We use a stopwatch, not a guess.</div>
+    <button onclick="run_kan()">RUN · cost</button>
+    <pre class="out" id="o-kan">not run · press the button</pre>
+    <div class="void" data-void="kan" data-claim="plant-kan" data-src=""><b>PLANT:kan</b> · disclosed planted void, unsourced on purpose: “the 8⁴ run costs the same in this browser” · the centre's detector MUST-HIT this.</div>
+  </div>
+</div>
+<div class="seat" data-seat="gen" style="color:var(--gen)">
+  <div class="head"><div class="idx">7</div><div class="trig"><div class="bar"><i style="flex:none;width:100%"></i></div><div class="bar"><i></i><i></i></div><div class="bar"><i></i><i></i></div></div>
+    <div class="elem">Mountain · Gen</div><div class="title">INVARIANTS</div><div class="node">perturbation · change what should not matter, watch whether the answer moves</div><div class="band"></div></div>
+  <div class="body">
+    <div class="eli5"><b>Like you're five:</b> we wiggle the table to see if the answer falls off. If it stays put, it was really there.</div>
+    <button onclick="run_gen()">RUN · invariants</button>
+    <pre class="out" id="o-gen">not run · press the button</pre>
+    <div class="void" data-void="gen" data-claim="plant-gen" data-src=""><b>PLANT:gen</b> · disclosed planted void, unsourced on purpose: “σ is unchanged when β changes” · the centre's detector MUST-HIT this.</div>
+  </div>
+</div>
+<div class="seat" data-seat="li" style="color:var(--li)">
+  <div class="head"><div class="idx">8</div><div class="trig"><div class="bar"><i style="flex:none;width:100%"></i></div><div class="bar"><i></i><i></i></div><div class="bar"><i style="flex:none;width:100%"></i></div></div>
+    <div class="elem">Fire · Li</div><div class="title">VISIBILITY</div><div class="node">depiction · the ring as a toroid through its full period</div><div class="band"></div></div>
+  <div class="body">
+    <div class="eli5"><b>Like you're five:</b> here is the smoke ring as a doughnut you can turn. Slide the time and watch it bend into a saddle and back.</div>
+    <div class="ctl">t = <input id="lt" type="range" min="0" max="120" step="1" value="0" oninput="run_li()"> <span id="ltv">0</span> · turn <input id="la" type="range" min="0" max="628" step="1" value="60" oninput="run_li()"></div><button onclick="run_li()">RUN · draw</button>
+    <pre class="out" id="o-li">not run · press the button</pre><canvas id="lic" width="520" height="330" style="width:100%;background:#08090b;border:1px solid var(--line);margin-top:6px"></canvas><div class="orn-note">ORNAMENT in this cell: colours, glow, the tube’s thickness. Data: ring semi-axes a(t), b(t) and saddle h₂(t) from the filament run; lower strip: h₂(t) for GP (64³) and for the filament with its clock divided by β* = 1.211.</div>
+    <div class="void" data-void="li" data-claim="plant-li" data-src=""><b>PLANT:li</b> · disclosed planted void, unsourced on purpose: “the drawn tube radius is the measured core” · the centre's detector MUST-HIT this.</div>
+  </div>
+</div>
+<div class="seat" data-seat="dui" style="color:var(--dui)">
+  <div class="head"><div class="idx">9</div><div class="trig"><div class="bar"><i></i><i></i></div><div class="bar"><i style="flex:none;width:100%"></i></div><div class="bar"><i style="flex:none;width:100%"></i></div></div>
+    <div class="elem">Lake · Dui</div><div class="title">RAW ROWS</div><div class="node">the rows · what every fit on this page is computed from</div><div class="band"></div></div>
+  <div class="body">
+    <div class="eli5"><b>Like you're five:</b> before anyone draws a line, here are the actual numbers it is drawn through.</div>
+    <div class="ctl">T = <select id="dT" onchange="run_dui()"><option>1</option><option>2</option><option selected>3</option><option>4</option></select></div><button onclick="run_dui()">RUN · rows</button>
+    <pre class="out" id="o-dui">not run · press the button</pre>
+    <div class="void" data-void="dui" data-claim="plant-dui" data-src=""><b>PLANT:dui</b> · disclosed planted void, unsourced on purpose: “the per-configuration rows are all shown here” · the centre's detector MUST-HIT this.</div>
+  </div>
+</div>
+</div>
+<div class="masthead" style="border-top:1px solid var(--line);border-bottom:none;margin-top:12px;padding-top:10px"><div class="sub">ORNAMENT DECLARATION · decorative: the centre's particles and pulsing nodes, all colours, glow, the toroid's tube thickness in LI, the trigram bars and index numerals. Load-bearing: every number in every output box, the detector, the router, the two boards.
+Sources: offline/sommer_su2.py (8⁴, β 2.3, 300 configs, seed 20261218, APE 0.5×10) · offline/filament_lia.py 120 · quantum/t3_ring_shape.py 64 120 · all in this repository.</div></div>
+<script>
+const BINS=[[[0.635118,0.413846,0.269603,0.174725],[0.479545,0.241495,0.120803,0.058877],[0.387158,0.159918,0.067266,0.026501],[0.319298,0.1116,0.041653,0.013953]],[[0.633955,0.409768,0.265054,0.171936],[0.475933,0.234915,0.116889,0.057543],[0.383059,0.15629,0.060973,0.024568],[0.314749,0.106673,0.032541,0.010965]],[[0.634685,0.412068,0.269987,0.177261],[0.477507,0.235431,0.118063,0.059393],[0.382806,0.152663,0.06295,0.026653],[0.312892,0.102452,0.035634,0.011926]],[[0.63697,0.413774,0.268657,0.173218],[0.48466,0.242682,0.120904,0.059121],[0.397599,0.164552,0.065151,0.024124],[0.333707,0.117016,0.039181,0.012917]],[[0.640095,0.41858,0.274977,0.180142],[0.494657,0.257403,0.135288,0.070742],[0.411605,0.184381,0.084349,0.038576],[0.350675,0.138407,0.057422,0.023959]],[[0.640558,0.418971,0.275203,0.181914],[0.491701,0.250098,0.126781,0.064249],[0.405972,0.172872,0.072729,0.030083],[0.343209,0.123372,0.04341,0.016463]],[[0.640237,0.416617,0.271952,0.177407],[0.490277,0.249414,0.127249,0.063424],[0.402567,0.170758,0.071727,0.031674],[0.337184,0.12025,0.042732,0.015652]],[[0.643995,0.422029,0.277923,0.183218],[0.499563,0.255981,0.132352,0.067861],[0.416439,0.17922,0.076786,0.031555],[0.355051,0.131299,0.047494,0.015375]],[[0.630839,0.406584,0.262941,0.170789],[0.472451,0.230755,0.114546,0.056142],[0.379199,0.147537,0.059424,0.022235],[0.311572,0.100365,0.033084,0.008636]],[[0.639791,0.416876,0.272518,0.177936],[0.490217,0.247615,0.12621,0.065998],[0.406943,0.175038,0.076777,0.034405],[0.347718,0.131277,0.052196,0.021385]],[[0.639255,0.418465,0.275213,0.180477],[0.488439,0.250616,0.12816,0.06513],[0.401621,0.173582,0.076305,0.035355],[0.337958,0.12871,0.049595,0.020305]],[[0.637719,0.41577,0.272044,0.176732],[0.488449,0.248619,0.127472,0.06365],[0.402474,0.170977,0.074124,0.031442],[0.340392,0.122868,0.047219,0.018701]],[[0.631659,0.408868,0.265778,0.172793],[0.472515,0.233053,0.11494,0.058531],[0.380961,0.154249,0.062385,0.025221],[0.313716,0.106703,0.035734,0.011305]],[[0.633217,0.409304,0.267338,0.175146],[0.475486,0.235475,0.118154,0.060659],[0.38314,0.155262,0.066095,0.030065],[0.314337,0.10612,0.035955,0.011856]],[[0.635903,0.41408,0.27054,0.176415],[0.482412,0.242567,0.123609,0.062736],[0.392731,0.16503,0.068917,0.02872],[0.328226,0.118137,0.043479,0.017937]],[[0.63223,0.408369,0.265237,0.170786],[0.473939,0.234283,0.115925,0.057005],[0.380903,0.15531,0.063399,0.025569],[0.31254,0.108024,0.037057,0.012636]],[[0.633779,0.409675,0.267239,0.174458],[0.475986,0.232823,0.115399,0.057826],[0.38353,0.152827,0.062865,0.028373],[0.316334,0.105479,0.036064,0.014622]],[[0.634191,0.409293,0.266473,0.173126],[0.477576,0.235766,0.118318,0.057942],[0.38722,0.157054,0.063877,0.025788],[0.320547,0.107811,0.035233,0.012312]],[[0.639297,0.415917,0.272284,0.177354],[0.488351,0.246381,0.124969,0.06323],[0.400465,0.166823,0.069352,0.028043],[0.334548,0.117759,0.040363,0.014087]],[[0.641032,0.420001,0.27551,0.180355],[0.493028,0.252521,0.131335,0.066908],[0.409314,0.176481,0.079174,0.034131],[0.347693,0.129432,0.049735,0.020044]]];
+const BINS_HASH="12c645a9";
+const LIA=[[0.0,12.82,2.39,0.0],[1.0,12.624,2.439,0.175],[2.0,12.357,2.518,0.333],[3.0,12.083,2.607,0.485],[4.0,11.81,2.7,0.635],[5.0,11.539,2.795,0.785],[6.0,11.274,2.89,0.936],[7.0,11.022,2.988,1.087],[8.0,10.762,3.083,1.24],[9.0,10.532,3.168,1.394],[10.0,10.264,3.263,1.55],[11.0,10.027,3.366,1.708],[12.0,9.828,3.465,1.865],[13.0,9.626,3.559,2.022],[14.0,9.388,3.66,2.183],[15.0,9.11,3.755,2.34],[16.0,8.869,3.839,2.494],[17.0,8.641,3.922,2.654],[18.0,8.469,4.002,2.819],[19.0,8.304,4.067,2.987],[20.0,8.146,4.085,3.139],[21.0,8.04,4.093,3.285],[22.0,7.938,4.103,3.432],[23.0,7.808,4.121,3.582],[24.0,7.614,4.16,3.727],[25.0,7.441,4.216,3.871],[26.0,7.254,4.28,4.012],[27.0,7.056,4.352,4.147],[28.0,6.828,4.439,4.261],[29.0,6.518,4.559,4.296],[30.0,6.223,4.7,4.233],[31.0,5.968,4.843,4.142],[32.0,5.743,4.988,4.039],[33.0,5.519,5.131,3.929],[34.0,5.35,5.267,3.817],[35.0,5.391,5.207,3.697],[36.0,5.511,5.043,3.577],[37.0,5.641,4.881,3.458],[38.0,5.784,4.716,3.335],[39.0,5.946,4.569,3.188],[40.0,6.11,4.445,3.038],[41.0,6.27,4.342,2.892],[42.0,6.424,4.226,2.752],[43.0,6.588,4.11,2.614],[44.0,6.761,4.0,2.472],[45.0,6.93,3.889,2.336],[46.0,7.103,3.787,2.202],[47.0,7.28,3.704,2.068],[48.0,7.459,3.652,1.936],[49.0,7.639,3.62,1.806],[50.0,7.822,3.579,1.679],[51.0,8.008,3.483,1.556],[52.0,8.195,3.351,1.436],[53.0,8.382,3.251,1.32],[54.0,8.568,3.179,1.207],[55.0,8.749,3.095,1.096],[56.0,8.917,3.023,0.983],[57.0,9.05,2.966,0.854],[58.0,9.059,2.946,0.668],[59.0,8.986,2.949,0.479],[60.0,8.883,2.964,0.296],[61.0,8.763,2.995,0.116],[62.0,8.635,3.016,0.062],[63.0,8.5,3.093,0.239],[64.0,8.363,3.173,0.416],[65.0,8.224,3.205,0.592],[66.0,8.084,3.196,0.769],[67.0,7.944,3.189,0.948],[68.0,7.806,3.217,1.127],[69.0,7.666,3.271,1.309],[70.0,7.53,3.352,1.488],[71.0,7.394,3.438,1.669],[72.0,7.255,3.532,1.847],[73.0,7.123,3.624,2.019],[74.0,6.993,3.705,2.192],[75.0,6.861,3.788,2.37],[76.0,6.725,3.879,2.554],[77.0,6.591,3.976,2.731],[78.0,6.465,4.069,2.902],[79.0,6.347,4.172,3.072],[80.0,6.237,4.252,3.246],[81.0,6.119,4.33,3.42],[82.0,5.998,4.455,3.593],[83.0,5.87,4.601,3.767],[84.0,5.741,4.768,3.937],[85.0,5.609,4.966,4.096],[86.0,5.469,5.236,4.197],[87.0,5.502,5.335,4.191],[88.0,5.74,5.213,4.149],[89.0,5.962,5.101,4.089],[90.0,6.155,4.995,4.019],[91.0,6.37,4.897,3.943],[92.0,6.571,4.817,3.859],[93.0,6.714,4.755,3.77],[94.0,6.811,4.705,3.682],[95.0,6.945,4.66,3.59],[96.0,7.108,4.597,3.471],[97.0,7.261,4.518,3.339],[98.0,7.452,4.436,3.209],[99.0,7.677,4.354,3.082],[100.0,7.929,4.267,2.961],[101.0,8.211,4.164,2.836],[102.0,8.469,4.054,2.717],[103.0,8.683,3.945,2.605],[104.0,8.91,3.82,2.493],[105.0,9.186,3.698,2.385],[106.0,9.464,3.584,2.278],[107.0,9.729,3.468,2.176],[108.0,10.025,3.345,2.081],[109.0,10.325,3.216,1.992],[110.0,10.634,3.086,1.91],[111.0,10.958,2.953,1.836],[112.0,11.298,2.816,1.768],[113.0,11.655,2.68,1.706],[114.0,12.033,2.551,1.636],[115.0,12.268,2.497,1.482],[116.0,12.27,2.504,1.287],[117.0,12.197,2.531,1.089],[118.0,12.088,2.571,0.893],[119.0,11.959,2.62,0.697],[120.0,11.816,2.674,0.503]];
+const GPH2=[[0.7,0.292],[0.8,0.321],[0.9,0.365],[1.0,0.376],[1.1,0.408],[1.2,0.39],[1.3,0.317],[1.4,0.147],[1.5,0.171],[1.6,0.152],[1.7,0.195],[1.8,0.221],[1.9,0.215],[2.0,0.237],[2.5,0.385],[3.0,0.458],[3.5,0.224],[4.0,0.335],[4.5,0.458],[5.0,0.564],[5.5,0.547],[6.0,0.481],[6.5,0.638],[7.0,0.707],[7.5,0.581],[8.0,0.646],[8.5,0.756],[9.0,0.862],[9.5,0.746],[10.0,0.897],[10.5,1.081],[11.0,1.049],[11.5,1.081],[12.0,1.129],[12.5,1.126],[13.0,1.193],[13.5,1.301],[14.0,1.485],[14.5,1.303],[15.0,1.282],[15.5,1.446],[16.0,1.427],[16.5,1.479],[17.0,1.523],[17.5,1.522],[18.0,1.555],[18.5,1.655],[19.0,1.779],[19.5,1.88],[20.0,1.795],[20.5,1.938],[21.0,2.135],[21.5,2.231],[22.0,2.1],[22.5,2.356],[23.0,2.283],[23.5,2.45],[24.0,2.503],[24.5,2.439],[25.0,2.575],[25.5,2.634],[26.0,2.624],[26.5,2.55],[27.0,2.541],[27.5,2.541],[28.0,2.562],[28.5,2.583],[29.0,2.616],[29.5,2.453],[30.0,2.412],[30.5,2.291],[31.0,2.219],[31.5,2.092],[32.0,2.04],[32.5,1.952],[33.0,1.915],[33.5,1.881],[34.0,1.887],[34.5,1.774],[35.0,1.784],[35.5,1.663],[36.0,1.722],[36.5,1.548],[37.0,1.469],[37.5,1.337],[38.0,1.328],[38.5,1.233],[39.0,1.2],[39.5,0.979],[40.0,0.983],[40.5,1.03],[41.0,0.867],[41.5,0.68],[42.0,0.771],[42.5,0.757],[43.0,0.635],[43.5,0.639],[44.0,0.425],[44.5,0.468],[45.0,0.322],[45.5,0.341],[46.0,0.253],[46.5,0.253],[53.0,0.286],[53.5,0.344],[54.0,0.374],[54.5,0.48],[55.0,0.452],[55.5,0.435],[56.0,0.579],[56.5,0.584],[57.0,0.682],[57.5,0.672],[58.0,0.82],[58.5,0.825],[59.0,0.907],[59.5,0.932],[60.0,0.912],[60.5,0.924],[61.0,1.027],[61.5,1.222],[62.0,1.288],[62.5,1.358],[63.0,1.452],[63.5,1.449],[64.0,1.577],[64.5,1.447],[65.0,1.639],[65.5,1.752],[66.0,1.766],[66.5,1.832],[67.0,1.888],[67.5,1.983],[68.0,2.012],[68.5,2.138],[69.0,2.107],[69.5,2.086],[70.0,2.141],[70.5,2.225],[71.0,2.302],[71.5,2.249],[72.0,2.335],[72.5,2.344],[73.0,2.259],[73.5,2.312],[74.0,2.292],[74.5,2.34],[75.0,2.334],[75.5,2.257],[76.0,2.384],[76.5,2.164],[77.0,2.238],[77.5,2.243],[78.0,2.191],[78.5,2.091],[79.0,2.119],[79.5,1.937],[80.0,1.791],[80.5,1.925],[81.0,1.783],[81.5,1.69],[82.0,1.696],[82.5,1.687],[83.0,1.585],[83.5,1.573],[84.0,1.481],[84.5,1.448],[85.0,1.388],[85.5,1.293],[86.0,1.245],[86.5,1.224],[87.0,1.13],[87.5,1.086],[88.0,0.946],[88.5,0.798],[89.0,0.968],[89.5,0.765],[90.0,0.674],[90.5,0.523],[91.0,0.459],[91.5,0.529],[92.0,0.424],[92.5,0.201],[93.0,0.29],[93.5,0.259],[94.0,0.148],[94.5,0.0],[95.0,0.272],[95.5,0.0],[96.0,0.178],[96.5,0.318],[97.0,0.068],[97.5,0.298],[98.0,0.47],[98.5,0.534],[99.0,0.409],[99.5,0.534],[100.0,0.746],[100.5,0.554],[101.0,0.677],[101.5,0.8],[102.0,0.881],[102.5,0.776],[103.0,0.805],[103.5,0.982],[104.0,0.966],[104.5,1.1],[105.0,1.192],[105.5,1.216],[106.0,1.147],[106.5,1.352],[107.0,1.468],[107.5,1.492],[108.0,1.627],[108.5,1.75],[109.0,1.734],[109.5,1.831],[110.0,1.843],[110.5,1.852],[111.0,1.844],[111.5,1.99],[112.0,1.79],[112.5,1.882],[113.0,1.893],[113.5,1.986],[114.0,2.033],[114.5,2.046],[115.0,1.981],[115.5,1.997],[116.0,2.044],[116.5,1.971],[117.0,1.957],[117.5,1.989],[118.0,1.918],[118.5,1.913],[119.0,1.901],[119.5,1.911],[120.0,1.794]];
+/* ===== core: numerics shared by the seats (tested in Node before injection) ===== */
+function mulberry(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function besselI(n,x){let s=0,term=Math.pow(x/2,n);for(let k=1;k<=n;k++)term/=k;for(let k=0;k<60;k++){s+=term;term*=(x*x/4)/((k+1)*(k+1+n));}return s;}
+function solve3(M,y){ /* least squares via normal equations, columns <=3 */
+  const n=M[0].length,A=[],b=[];for(let i=0;i<n;i++){A.push([]);b.push(0);for(let j=0;j<n;j++){let s=0;for(let r=0;r<M.length;r++)s+=M[r][i]*M[r][j];A[i].push(s);}for(let r=0;r<M.length;r++)b[i]+=M[r][i]*y[r];}
+  for(let i=0;i<n;i++){let p=i;for(let r=i+1;r<n;r++)if(Math.abs(A[r][i])>Math.abs(A[p][i]))p=r;[A[i],A[p]]=[A[p],A[i]];[b[i],b[p]]=[b[p],b[i]];for(let r=i+1;r<n;r++){const f=A[r][i]/A[i][i];for(let c=i;c<n;c++)A[r][c]-=f*A[i][c];b[r]-=f*b[i];}}
+  const x=new Array(n).fill(0);for(let i=n-1;i>=0;i--){let s=b[i];for(let c=i+1;c<n;c++)s-=A[i][c]*x[c];x[i]=s/A[i][i];}return x;}
+function meanBins(B,skip){const W=[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]];let n=0;B.forEach((b,i)=>{if(i===skip)return;n++;for(let r=0;r<4;r++)for(let t=0;t<4;t++)W[r][t]+=b[r][t];});return W.map(r=>r.map(v=>v/n));}
+function jack(B,f){const full=f(meanBins(B,-1));const js=B.map((_,i)=>f(meanBins(B,i)));const nb=B.length;
+  const err=(Array.isArray(full)?full.map((_,k)=>{const m=js.reduce((s,v)=>s+v[k],0)/nb;return Math.sqrt((nb-1)*js.reduce((s,v)=>s+(v[k]-m)**2,0)/nb);})
+    :(()=>{const m=js.reduce((s,v)=>s+v,0)/nb;return Math.sqrt((nb-1)*js.reduce((s,v)=>s+(v-m)**2,0)/nb);})());return [full,err];}
+function Vrow(W,T){return [0,1,2,3].map(r=>Math.log(W[r][T-1]/W[r][T]));}
+function cornell(W,T,Rs){Rs=Rs||[1,2,3,4];const v=Vrow(W,T);return solve3(Rs.map(r=>[1,r,-1/r]),Rs.map(r=>v[r-1]));}
+function r0of(W,T,c){const p=cornell(W,T);return Math.sqrt(((c||1.65)-p[2])/p[1]);}
+function wfit(cols,v,ev){const w=ev.map(e=>1/(e*e));const M=[0,1,2,3].map(i=>cols(i+1).map(x=>x*Math.sqrt(w[i])));const y=v.map((x,i)=>x*Math.sqrt(w[i]));const p=solve3(M,y);
+  let chi=0;for(let i=0;i<4;i++){const m=cols(i+1).reduce((s,x,k)=>s+x*p[k],0);chi+=w[i]*(v[i]-m)**2;}return {p,chi,dof:4-p.length};}
+/* SU(2) heat bath on a small 4-torus, quaternions, Kennedy-Pendleton */
+function lattice(L,seed){const rnd=mulberry(seed);const N=L*L*L*L;const U=new Float64Array(4*N*4);
+  for(let i=0;i<4*N;i++){let a=[0,0,0,0].map(()=>{let u=1-rnd(),v=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);});const n=Math.hypot(...a);for(let k=0;k<4;k++)U[4*i+k]=a[k]/n;}
+  return {L,N,U,rnd};}
+function idx(L,x){return ((x[0]*L+x[1])*L+x[2])*L+x[3];}
+function qm(a,ao,b,bo,o,oo){const a0=a[ao],a1=a[ao+1],a2=a[ao+2],a3=a[ao+3],b0=b[bo],b1=b[bo+1],b2=b[bo+2],b3=b[bo+3];
+  o[oo]=a0*b0-a1*b1-a2*b2-a3*b3;o[oo+1]=a0*b1+b0*a1-(a2*b3-a3*b2);o[oo+2]=a0*b2+b0*a2-(a3*b1-a1*b3);o[oo+3]=a0*b3+b0*a3-(a1*b2-a2*b1);}
+function link(lat,x,mu,out,oo,dag){const L=lat.L,i=4*(idx(L,x)*4+mu);for(let k=0;k<4;k++)out[oo+k]=lat.U[i+k]*(dag&&k?-1:1);}
+function sh(L,x,mu,s){const y=x.slice();y[mu]=(y[mu]+s+L)%L;return y;}
+function staple(lat,x,mu,A){A.fill(0);const t=new Float64Array(16);const L=lat.L;
+  for(let nu=0;nu<4;nu++){if(nu===mu)continue;
+    link(lat,sh(L,x,mu,1),nu,t,0,0);link(lat,sh(L,x,nu,1),mu,t,4,1);qm(t,0,t,4,t,8);link(lat,x,nu,t,0,1);qm(t,8,t,0,t,12);for(let k=0;k<4;k++)A[k]+=t[12+k];
+    const y=sh(L,x,nu,-1);link(lat,sh(L,y,mu,1),nu,t,0,1);link(lat,y,mu,t,4,1);qm(t,0,t,4,t,8);link(lat,y,nu,t,0,0);qm(t,8,t,0,t,12);for(let k=0;k<4;k++)A[k]+=t[12+k];}}
+function sweep(lat,beta){const L=lat.L,A=new Float64Array(4),W=new Float64Array(4),V=new Float64Array(4),rnd=lat.rnd;
+  for(let a=0;a<L;a++)for(let b=0;b<L;b++)for(let c=0;c<L;c++)for(let d=0;d<L;d++)for(let mu=0;mu<4;mu++){const x=[a,b,c,d];staple(lat,x,mu,A);const k=Math.hypot(A[0],A[1],A[2],A[3]);
+    for(let q=0;q<4;q++)V[q]=A[q]/k*(q?-1:1);const al=beta*k;let l2;
+    for(;;){const r1=1-rnd(),r2=rnd(),r3=1-rnd(),r4=rnd();l2=-(Math.log(r1)+Math.cos(2*Math.PI*r2)**2*Math.log(r3))/(2*al);if(r4*r4<=1-l2)break;}
+    const w0=1-2*l2;let d1=0,d2=0,d3=0,n=0;do{d1=2*rnd()-1;d2=2*rnd()-1;d3=2*rnd()-1;n=d1*d1+d2*d2+d3*d3;}while(n>1||n<1e-12);const s=Math.sqrt(Math.max(0,1-w0*w0)/n);
+    W[0]=w0;W[1]=d1*s;W[2]=d2*s;W[3]=d3*s;qm(W,0,V,0,lat.U,4*(idx(L,x)*4+mu));}}
+function plaquette(lat){const L=lat.L,t=new Float64Array(16);let s=0,n=0;
+  for(let a=0;a<L;a++)for(let b=0;b<L;b++)for(let c=0;c<L;c++)for(let d=0;d<L;d++){const x=[a,b,c,d];for(let mu=0;mu<4;mu++)for(let nu=mu+1;nu<4;nu++){
+    link(lat,x,mu,t,0,0);link(lat,sh(L,x,mu,1),nu,t,4,0);qm(t,0,t,4,t,8);link(lat,sh(L,x,nu,1),mu,t,0,1);qm(t,8,t,0,t,12);link(lat,x,nu,t,0,1);qm(t,12,t,0,t,8);s+=t[8];n++;}}return s/n;}
+function gaugeTransform(lat,seed){const L=lat.L,rnd=mulberry(seed),G=new Float64Array(4*lat.N),t=new Float64Array(8);
+  for(let i=0;i<lat.N;i++){const a=[0,0,0,0].map(()=>2*rnd()-1);const n=Math.hypot(...a);for(let k=0;k<4;k++)G[4*i+k]=a[k]/n;}
+  for(let a=0;a<L;a++)for(let b=0;b<L;b++)for(let c=0;c<L;c++)for(let d=0;d<L;d++)for(let mu=0;mu<4;mu++){const x=[a,b,c,d],i=idx(L,x),j=idx(L,sh(L,x,mu,1)),o=4*(i*4+mu);
+    qm(G,4*i,lat.U,o,t,0);const gd=[G[4*j],-G[4*j+1],-G[4*j+2],-G[4*j+3]];qm(t,0,gd,0,lat.U,o);}}
+
+
+</script>
+<script>
+const SEATS=["kun","gen","zhen","xun","qian","dui","li","kan"];
+const METHOD={kun:"provenance",gen:"perturbation",zhen:"execution",xun:"the null",qian:"scope",dui:"the rows",li:"depiction",kan:"the clock"};
+const ran={};
+function $(id){return document.getElementById(id);}
+function f(x,n){return Number(x).toFixed(n===undefined?4:n);}
+/* ---- the centre: one dispatch both ends observe ---- */
+const traffic=[]; const inbox={}; SEATS.forEach(s=>inbox[s]=[]);
+function route(from,to,msg){
+  if(from===to) throw new Error("no self-attacks");
+  const m={from:from,to:to,via:"cc",msg:msg,t:performance.now()};
+  traffic.push(m); if(inbox[to]) inbox[to].push(m); return m;
+}
+function report(seat,line){ran[seat]=true; route(seat,"kun",line);}
+/* ---- KUN: provenance ---- */
+function fnv(s){let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0;}return ("00000000"+h.toString(16)).slice(-8);}
+function run_kun(){
+  const h=fnv(JSON.stringify(BINS));
+  const claims=[...document.querySelectorAll("[data-claim]")];
+  const sourced=claims.filter(e=>e.getAttribute("data-src")).length;
+  let o="DATA HASH (FNV-1a of the embedded Wilson-loop bins)\n  stamped "+BINS_HASH+" · recomputed "+h+" · "+(h===BINS_HASH?"MATCH  LIT":"MISMATCH  DEAD")+"\n\n";
+  o+="PROVENANCE OF THE HEADLINE NUMBERS\n";
+  o+="  σa², r₀/a, √σ   ← offline/sommer_su2.py · 8⁴ · β 2.3 · 300 configs, 20 bins · seed 20261218\n";
+  o+="  filament period ← offline/filament_lia.py 120 · LIA, 512 points, RK4 dt 2e-4\n";
+  o+="  GP period, h₂(t) ← quantum/t3_ring_shape.py 64 120 · offline receipt\n";
+  o+="  r₀ = 0.5 fm     ← a CONVENTION, declared in QIAN, not a measurement\n\n";
+  o+="claims on the page carrying a data-src: "+sourced+" of "+claims.length+"\n";
+  o+="FEEDBACK BOARD (messages routed to KUN through the centre): "+inbox.kun.length+"\n";
+  inbox.kun.slice(-8).forEach(m=>o+="  "+m.from.toUpperCase()+" → "+m.msg+"\n");
+  $("o-kun").textContent=o; ran.kun=true;
+}
+/* ---- GEN: perturbation ---- */
+function run_gen(){
+  let o="MOVE THE EXTRACTION WINDOW (T → T+1), refit, jackknife over 20 bins:\n"; const rs=[];
+  for(const T of [1,2,3]){const [p,e]=jack(BINS,W=>cornell(W,T)); const [r,er]=jack(BINS,W=>r0of(W,T)); rs.push([r,er]);
+    o+="  T="+T+": σa² "+f(p[1])+" ± "+f(e[1])+"   r₀/a "+f(r,3)+" ± "+f(er,3)+"\n";}
+  const [p24,e24]=jack(BINS,W=>cornell(W,3,[2,3,4]));
+  o+="MOVE THE FIT RANGE (R = 2..4, exact solve): σa² "+f(p24[1])+" ± "+f(e24[1])+"\n";
+  let worst=0; for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)worst=Math.max(worst,Math.abs(rs[i][0]-rs[j][0])/Math.hypot(rs[i][1],rs[j][1]));
+  o+="  largest r₀ shift between windows: "+f(worst,2)+" σ → "+(worst<2?"HOLDS  LIT":"MOVES  DEAD")+"\n";
+  const lat=lattice(4,11); for(let i=0;i<10;i++)sweep(lat,2.3); const P=plaquette(lat); gaugeTransform(lat,(Math.random()*1e9)|0); const d=Math.abs(plaquette(lat)-P);
+  o+="\nRANDOM GAUGE TRANSFORM (fresh seed each run) on a live 4⁴ field:\n  plaquette "+f(P,6)+" → |Δ| = "+d.toExponential(1)+" → "+(d<1e-12?"INVARIANT  LIT":"BROKEN  DEAD");
+  $("o-gen").textContent=o; report("gen","r₀ holds across windows to "+f(worst,2)+"σ; gauge Δ "+d.toExponential(0));
+}
+/* ---- ZHEN: execution, live, visibly in place ---- */
+function run_zhen(){
+  const beta=parseFloat($("zb").value), lat=lattice(4,(Math.random()*1e9)|0); const out=$("o-zhen"); let k=0; const meas=[];
+  const u=besselI(2,beta)/besselI(1,beta), weak=1-3/(4*beta);
+  function step(){
+    for(let i=0;i<5;i++){sweep(lat,beta);k++;if(k>15)meas.push(plaquette(lat));}
+    const m=meas.length?meas.reduce((a,b)=>a+b,0)/meas.length:NaN;
+    out.textContent="β = "+beta+" · 4⁴ torus · sweep "+k+" / 60\n"+(meas.length?"plaquette ⟨½tr U⟩ = "+f(m)+"  ("+meas.length+" measurements)\n":"thermalising…\n")+
+      "strong coupling u = I₂(β)/I₁(β) = "+f(u)+"\nweak coupling 1 − 3/(4β)        = "+f(weak);
+    if(k<60) setTimeout(step,0); else {
+      const near=Math.abs(m-u)<Math.abs(m-weak)?"strong":"weak";
+      out.textContent+="\n\nclosest formula: "+near+" coupling · |Δ| = "+f(Math.min(Math.abs(m-u),Math.abs(m-weak)))+"\n(β ≲ 1.5 should land on strong, β ≳ 2.5 on weak; between is the crossover)";
+      report("zhen","β "+beta+": plaquette "+f(m)+", nearest "+near);}
+  } step();
+}
+/* ---- XUN: the null, allowed to win ---- */
+function run_xun(){
+  const [v,ev]=jack(BINS,W=>Vrow(W,3));
+  const fits=[["string + Coulomb  A + σR − B/R",R=>[1,R,-1/R]],["NULL: Coulomb only  A − B/R",R=>[1,-1/R]],["NULL: string only  A + σR",R=>[1,R]]];
+  let o="V(R) at T=3 from the rows, weighted least squares:\n"; const res=fits.map(([n,c])=>{const r=wfit(c,v,ev);o+="  "+n.padEnd(32)+" χ² = "+f(r.chi,2)+" on "+r.dof+" dof\n";return r;});
+  const nullWins=res[1].chi/res[1].dof<=3*Math.max(res[0].chi/Math.max(res[0].dof,1),1);
+  o+="\nthe null wins if Coulomb-only fits about as well (χ²/dof within 3× and ≤ 3).\n→ "+(nullWins?"THE NULL WINS: the string is not needed  DEAD headline":"the null LOSES by Δχ² = "+f(res[1].chi-res[0].chi,1)+": the string term is needed  LIT");
+  $("o-xun").textContent=o; report("xun","Coulomb-only null χ² "+f(res[1].chi,1)+" vs "+f(res[0].chi,2));
+}
+/* ---- QIAN: the law and its fence ---- */
+function run_qian(){
+  const c=parseFloat($("qc").value), r0f=parseFloat($("qr").value); $("qcv").textContent=c.toFixed(2); $("qrv").textContent=r0f.toFixed(2);
+  const [r,er]=jack(BINS,W=>r0of(W,3,c)); const [p,e]=jack(BINS,W=>cornell(W,3));
+  const a=r0f/r, sq=Math.sqrt(p[1])/a*197.327, esq=sq*Math.hypot(e[1]/(2*p[1]),er/r);
+  let o="LAW: r₀² F(r₀) = c,  F(R) = σ + B/R²  →  r₀ = √((c − B)/σ)\n";
+  o+="  c = "+c.toFixed(2)+(Math.abs(c-1.65)<1e-9?" (the Sommer choice)":" (bent away from 1.65)")+" → r₀/a = "+f(r,3)+" ± "+f(er,3)+"\n";
+  o+="  r₀ := "+r0f.toFixed(2)+" fm → a = "+f(a,4)+" fm → √σ = "+f(sq,0)+" ± "+f(esq,0)+" MeV\n\n";
+  o+="FENCE · where this stops being true:\n  · r₀ = 0.5 fm is borrowed from QCD; pure SU(2) has no world to measure it in, so MeV here is a translation, not a measurement  AMBER\n";
+  o+="  · one β, one lattice spacing: no continuum limit taken\n  · R = 1 sits at the lattice cutoff; the fit leans on it\n  · Lüscher check: B = "+f(p[2],3)+" ± "+f(e[2],3)+" vs π/12 = "+f(Math.PI/12,4)+" ("+f(p[2]/(Math.PI/12),2)+"×): the tube behaves like a vibrating string  LIT";
+  $("o-qian").textContent=o; report("qian","c "+c.toFixed(2)+", r₀ "+r0f.toFixed(2)+" fm → √σ "+f(sq,0)+" MeV");
+}
+/* ---- DUI: the rows ---- */
+function run_dui(){
+  const T=parseInt($("dT").value); let o="20 bins × 15 configs · W(R,T) at T="+T+(T<4?" and T+1="+(T+1):"")+"\nbin   R=1          R=2          R=3          R=4\n";
+  BINS.forEach((b,i)=>{o+=String(i+1).padStart(3)+"  "+[0,1,2,3].map(r=>f(b[r][T-1],5)+(T<4?"/"+f(b[r][T],5):"")).join(" ")+"\n";});
+  if(T<4){const [v,ev]=jack(BINS,W=>Vrow(W,T));o+="\nV(R) = ln W(R,T)/W(R,T+1): "+v.map((x,i)=>f(x)+"±"+f(ev[i])).join("  ");}
+  o+="\nshown: 20 bin means. NOT shown: the 300 individual configurations (see the plant below).";
+  $("o-dui").textContent=o; report("dui","rows at T="+T+" shown, 20 bins");
+}
+/* ---- LI: depiction, a toroid through the full period ---- */
+function run_li(){
+  const t=parseInt($("lt").value), ang=parseInt($("la").value)/100; $("ltv").textContent=t;
+  const row=LIA[Math.min(LIA.length-1,Math.round(t))], cv=$("lic"); const a=row[1],b=row[2],h=row[3];
+  const txt="filament t = "+t+" (GP clock ≈ "+f(t/1.211,1)+") · a = "+f(a,2)+"  b = "+f(b,2)+"  h₂ = "+f(h,2)+"\nperiod at β=1: 57.5 · GP: 47.5 · β* = 1.211 → core 0.758 vs healing length 0.707 (7%)  AMBER: the log needs a radius, chosen as length/2π\nleft out of this drawing: the filament's amplitude (4.3) overshoots GP's (2.6); only the timing is matched";
+  $("o-li").textContent=txt; report("li","toroid at t "+t);
+  const g=cv.getContext("2d"); if(!g){$("o-li").textContent=txt+"\n(no 2D canvas in this environment: numbers above still computed)";return;}
+  g.fillStyle="#08090b";g.fillRect(0,0,520,330);
+  const tube=0.758, P=(x,y,z)=>{const ca=Math.cos(ang),sa=Math.sin(ang);let X=x*ca-z*sa,Z=x*sa+z*ca;const ct=Math.cos(.45),st=Math.sin(.45);let Y=y*ct-Z*st;Z=y*st+Z*ct;const s=300/(Z+34);return [260+X*s*1.1,120-Y*s*1.1,Z];};
+  const quads=[];const N=96,M=12;
+  for(let i=0;i<N;i++)for(let j=0;j<M;j++){const pt=(ii,jj)=>{const th=2*Math.PI*ii/N,ph=2*Math.PI*jj/M;const cx=b*Math.cos(th),cz=a*Math.sin(th),cy=-h*Math.cos(2*th);
+      let tx=-b*Math.sin(th),tz=a*Math.cos(th),ty=2*h*Math.sin(2*th);const tl=Math.hypot(tx,ty,tz);tx/=tl;ty/=tl;tz/=tl;let nx=-tz,nz=tx,ny=0;const nl=Math.hypot(nx,nz)||1;nx/=nl;nz/=nl;
+      const bx=ty*nz-tz*ny,by=tz*nx-tx*nz,bz=tx*ny-ty*nx;return P(cx+tube*(Math.cos(ph)*nx+Math.sin(ph)*bx),cy+tube*(Math.cos(ph)*ny+Math.sin(ph)*by),cz+tube*(Math.cos(ph)*nz+Math.sin(ph)*bz));};
+    const q=[pt(i,j),pt(i+1,j),pt(i+1,j+1),pt(i,j+1)];quads.push([q,(q[0][2]+q[2][2])/2,Math.cos(2*Math.PI*i/N*2)]);}
+  quads.sort((u,v)=>v[1]-u[1]);quads.forEach(([q,z,c])=>{const s=c>0.3?[226,98,47]:(c<-0.3?[74,114,196]:[224,190,110]);const l=Math.max(.35,Math.min(1,1.3-z/50));g.fillStyle="rgb("+s.map(k=>Math.round(k*l)).join(",")+")";g.beginPath();q.forEach((p,k)=>k?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.closePath();g.fill();});
+  g.fillStyle="#111419";g.fillRect(10,250,500,72);g.font="10px monospace";g.fillStyle="#7c8794";g.fillText("h₂(t): GP 64³ (gold) · filament, clock ÷ 1.211 (red) · 0 → 120",16,262);
+  const X=tt=>14+492*tt/120,Y=v=>316-v/4.4*50;g.lineWidth=1.6;
+  g.strokeStyle="#e0be6e";g.beginPath();GPH2.forEach((r,k)=>k?g.lineTo(X(r[0]),Y(r[1])):g.moveTo(X(r[0]),Y(r[1])));g.stroke();
+  g.strokeStyle="#e2622f";g.beginPath();LIA.forEach((r,k)=>{const tt=r[0]/1.211;if(tt>120)return;k?g.lineTo(X(tt),Y(r[3])):g.moveTo(X(tt),Y(r[3]));});g.stroke();
+  g.strokeStyle="#fff";g.beginPath();g.moveTo(X(t/1.211),252);g.lineTo(X(t/1.211),320);g.stroke();
+
+}
+/* ---- KAN: the clock ---- */
+function run_kan(){
+  const lat=lattice(4,3); let t0=performance.now(); for(let i=0;i<10;i++)sweep(lat,2.3); const tsw=(performance.now()-t0)/10;
+  t0=performance.now(); for(let i=0;i<20;i++)jack(BINS,W=>cornell(W,3)); const tj=(performance.now()-t0)/20;
+  t0=performance.now(); const P=plaquette(lat); const tp=performance.now()-t0;
+  let o="TIMED NOW, IN THIS BROWSER:\n  one heat-bath sweep, 4⁴ = 256 sites × 4 links: "+f(tsw,2)+" ms\n  one plaquette average: "+f(tp,2)+" ms\n  one 20-bin jackknife Cornell fit: "+f(tj,2)+" ms\n";
+  o+="\nTIMED OFFLINE (receipts, not re-timed here):\n  8⁴ × 400 sweeps + 300 loop measurements, Python: 40.8 s\n  filament to t = 60: 103 s (t = 120 run: not timed, flagged)\n";
+  o+="\nscaling: an 8⁴ sweep is 16× the sites → ≈ "+f(16*tsw,1)+" ms here (an estimate from this clock, AMBER)";
+  $("o-kan").textContent=o; report("kan","sweep "+f(tsw,2)+" ms");
+}
+/* ---- centre: 56, detector, boards, verdict ---- */
+function sendOne(){const a=$("fromSeat").value,b=$("toSeat").value;if(a===b){$("o-cc").textContent="refused: self-attack. That edge does not exist.";return;}
+  const m=route(a,b,METHOD[a]+" applied to "+b+"'s claims");$("o-cc").textContent="ROUTED  "+a.toUpperCase()+"  →  [ cc ]  →  "+b.toUpperCase()+"\n  carried: "+m.msg+"\n  "+b.toUpperCase()+" inbox now holds "+inbox[b].length+" · traffic "+traffic.length;}
+function claimsOf(s){const el=document.querySelector('[data-seat="'+s+'"]');return el?[...el.querySelectorAll("[data-claim]")]:[];}
+function runAll56(){
+  let n=0,landed=0;const pairs=new Set(),hits={};
+  for(const a of SEATS)for(const b of SEATS){if(a===b)continue;route(a,b,METHOD[a]);n++;pairs.add(a+">"+b);
+    claimsOf(b).forEach(c=>{if(!c.getAttribute("data-src")){landed++;(hits[b]=hits[b]||[]).push(a);}});}
+  const expect=SEATS.length*(SEATS.length-1);
+  $("o-cc").textContent="edges computed: SEATS.length*(SEATS.length-1) = "+expect+"\nmessages routed: "+n+" · distinct ordered pairs: "+pairs.size+" → "+(n===expect&&pairs.size===expect?"PASS":"FAIL")+
+    "\nattacks landing on a void: "+landed+" (each lands on the target's disclosed plant)\nA hub would carry "+SEATS.length+" of these; the other "+(expect-SEATS.length)+" are paths it lacks.";
+  dis();
+}
+function runDetector(){
+  const all=[...document.querySelectorAll("[data-claim]")]; const flagged=all.filter(e=>!e.getAttribute("data-src"));
+  const plants=[...document.querySelectorAll("[data-void]")]; const hit=plants.filter(p=>flagged.includes(p)).map(p=>p.getAttribute("data-void"));
+  const fp=flagged.filter(e=>!e.hasAttribute("data-void")); const look=[...document.querySelectorAll("[data-lookalike]")]; const lookFlag=look.filter(e=>flagged.includes(e));
+  const missed=SEATS.filter(s=>!hit.includes(s));
+  $("o-void").textContent="claims scanned: "+all.length+(all.length===0?"  ← SCRAPED NOTHING: this is a failure, not a pass":"")+
+   "\nMUST-HIT plants hit: "+hit.length+" / "+SEATS.length+(missed.length?"  missed ["+missed+"]":"")+"\nfalse positives: "+fp.length+"\nMUST-MISS look-alike flagged: "+lookFlag.length+" (must be 0)\n→ "+
+   (all.length>0&&hit.length===8&&fp.length===0&&lookFlag.length===0?"DETECTOR WORKS: every plant made noise, nothing else did  LIT":"DETECTOR FAULT  DEAD");
+  return {scanned:all.length,hit:hit.length,fp:fp.length,look:lookFlag.length};
+}
+function dis(){
+  const cr=jack(BINS,W=>-Math.log(W[2][2]*W[1][1]/(W[2][1]*W[1][2]))), s=jack(BINS,W=>cornell(W,3));
+  const ns=Math.abs(cr[0]-s[0][1])/Math.hypot(cr[1],s[1][1]); const F=s[0][1]+s[0][2]/(2.5*2.5);
+  $("o-dis").textContent="① XUN/QIAN vs GEN’s rows · string tension two ways, both evidenced:\n   Creutz χ(3,3) = "+f(cr[0],3)+" ± "+f(cr[1],3)+"\n   Cornell fit σ  = "+f(s[0][1],3)+" ± "+f(s[1][1],3)+"\n   apart by "+f(ns,1)+"σ. Kept, not resolved.\n   Candidate reason: χ(3,3) measures the FORCE near R≈2.5,\n   F = σ + B/R² = "+f(F,3)+", which still carries Coulomb.\n② LI vs GP · amplitude 4.3 (filament) vs 2.6 (GP): the timing\n   matches, the size does not. Kept.";
+}
+function verdict(){
+  const missing=SEATS.filter(s=>!ran[s]);
+  if(missing.length){$("o-cc").textContent="VERDICT REFUSED: "+missing.length+" of 8 seats have not run ["+missing.join(", ")+"].\nA verdict over a partial board would say 'no contradiction' and mean nothing.";return false;}
+  const d=runDetector();
+  $("o-cc").textContent="all 8 seats ran · detector "+d.hit+"/8, fp "+d.fp+", look-alike "+d.look+"\nSURVIVORS (both boards read):\n  · confinement has a physical size: √σ ≈ 460 MeV, IF r₀ := 0.5 fm (AMBER fence)\n  · the string is needed: the Coulomb-only null loses\n  · the ring's period matches a filament with core 0.76 vs 0.71 (AMBER)\nOPEN on the disagreement board: Creutz vs fit ("+document.getElementById('o-dis').textContent.match(/apart by ([0-9.]+)σ/)[1]+"σ), amplitude 4.3 vs 2.6.";return true;
+}
+/* ---- ninth cell: chaotic at runtime, ornament ---- */
+(function(){
+  const fsel=$("fromSeat"),tsel=$("toSeat");SEATS.forEach(s=>{const a=document.createElement("option");a.value=s;a.textContent=s.toUpperCase();fsel.appendChild(a);tsel.appendChild(a.cloneNode(true));});tsel.selectedIndex=4;
+  const cv=$("ccfx"); const g=cv&&cv.getContext?cv.getContext("2d"):null; if(!g) return;
+  const seed=(performance.now()*1000)^(Math.random()*1e9); const rnd=mulberry(seed|0); const n=60+Math.floor(rnd()*80); const P=[];
+  for(let i=0;i<n;i++)P.push({u:rnd()*6.283,v:rnd()*6.283,du:(rnd()-.5)*.02,dv:.01+rnd()*.03,h:rnd()});
+  function frame(){const w=cv.width=cv.clientWidth,h=cv.height=cv.clientHeight;g.clearRect(0,0,w,h);const R=Math.min(w,h)*.28,r=R*.38,cx=w/2,cy=h*.55;
+    P.forEach(p=>{p.u+=p.du;p.v+=p.dv;const x=(R+r*Math.cos(p.v))*Math.cos(p.u),y=r*Math.sin(p.v),z=(R+r*Math.cos(p.v))*Math.sin(p.u);g.fillStyle="hsla("+(30+p.h*200)+",70%,60%,"+(.25+.35*(z/R+1)/2)+")";g.beginPath();g.arc(cx+x,cy+y*.9+z*.3,1.2+1.4*(z/R+1),0,7);g.fill();});
+    requestAnimationFrame(frame);}
+  frame();
+})();
+</script>
+</body></html>

@@ -1,0 +1,4 @@
+length drift (LIA conserves length): 6e-05
+axes meet (a-b<1) first at t = [31.5]  h2 peaks at t = [np.float64(28.75), np.float64(86.25)]  h2 max 4.3
+LIA period at beta=1: 57.5
+beta needed to match GP period 47.5: 1.211  ring radius R = length/2pi = 8.53  implied core a = 0.758  vs healing length 0.707

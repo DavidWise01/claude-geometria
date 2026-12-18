@@ -134,4 +134,16 @@ theorem perimeter_law_creutz_is_zero :
 /-- the ring split into two equal halves and rejoined: 60 + 60 points at t = 47 (64^3) -/
 theorem halves_equal : (60 : Nat) = 60 ∧ 120 + 122 ≤ 2 * 122 := by decide
 
+/-! ## v0+9 — a physical scale, and the full period
+Sommer condition r0^2 (sigma + B/r0^2) = 1.65  =>  r0^2 = (1.65 - B)/sigma.
+In units of 1/10000: sigma = 1263, B = 2718  =>  r0^2 = 13782/1263, between 10.91 and 10.92. -/
+theorem sommer_r0_sq_bracket :
+    1263 * 1091 ≤ (16500 - 2718) * 100 ∧ (16500 - 2718) * 100 < 1263 * 1092 := by decide
+/-- Lüscher: B = 0.2718 ± 0.0358 contains pi/12 = 0.2618 (in 1/10000) -/
+theorem luscher_within_error : 2718 - 358 ≤ 2618 ∧ 2618 ≤ 2718 + 358 := by decide
+/-- filament matched to the GP period: beta* = 57.5/47.5 = 1150/950, between 1.21 and 1.22 -/
+theorem beta_star_bracket : 121 * 950 ≤ 1150 * 100 ∧ 1150 * 100 < 122 * 950 := by decide
+/-- the ocho's switchboard: 8 seats, each reaching the other 7 -/
+theorem ocho_edges : 8 * (8 - 1) = 56 := by decide
+
 end Torus
