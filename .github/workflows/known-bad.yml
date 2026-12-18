@@ -10,7 +10,7 @@ on:
 permissions:
   contents: read
 jobs:
-  note-d:
+  kb-note-d:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -21,7 +21,7 @@ jobs:
         run: |
           if python -I engine.py > /dev/null 2> err.txt; then echo "::error::note-d PASSED: blind"; exit 1; fi
           echo "refused as expected: $(tail -n 1 err.txt)"
-  ga-026:
+  kb-ga-026:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
