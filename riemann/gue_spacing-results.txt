@@ -1,0 +1,1 @@
+{'assertions': 4, 'zeros': 400, 'spacing_variance': 0.138, 'fraction_gaps_below_0.25': 0.005, 'gue_wigner_variance': 0.178, 'poisson_variance': 1.0, 'poisson_sample_variance': 1.0368}

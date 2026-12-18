@@ -91,3 +91,25 @@ Flags (STOP · FLAG · INFORM):
 Empty space isn't quite empty. It hums very faintly. Put two metal plates very close together and the hum between them gets squeezed, so the plates get pushed together. The number that tells you how hard is the same number from the famous prime-number puzzle. Space is also full of very old, very cold light left over from the start of everything, about 411 tiny bits of it in every thimble. And a whirlpool keeps spinning forever if nothing rubs on it, but slows down at an exact rate when something does.
 
 .dlw
+
+---
+
+## v0+3 · 2026-12-18 · it's quantum
+
+The owner's correction: the setting is **quantum**. v0+2's Kelvin check was classical (circulation fading smoothly through viscosity). In a quantum fluid there is no viscosity and circulation comes in whole units.
+
+| Lamp | Script | What it checks |
+|---|---|---|
+| `q-madelung` | `quantum/madelung.py` | ψ = √ρ e^(iS/ħ) splits Schrödinger exactly into continuity + Euler with **no viscosity** + the Bohm quantum pressure Q; Q → 0 as ħ → 0; known-bad: drop Q |
+| `q-vortex-torus` | `quantum/vortex_torus.py` | only integer windings are single-valued; circulation = n·h/m, **h/m(⁴He) = 9.969×10⁻⁸ m²/s** (mass input AMBER); every periodic phase field on T² has total winding 0, so vortices pair; known-bad: n = ½, a lone vortex |
+| `riemann-gue` | `riemann/gue_spacing.py` | first 400 zeros unfolded: spacing variance **0.138**, gaps < 0.25 only **0.5%**: like chaotic quantum levels (GUE ≈ 0.178, ≈ 0.5%), unlike random points (Poisson 1.0, 22%); known-bad: a Poisson sample fails |
+
+The measured 0.138 sits below the Wigner value 0.178; it is printed as measured, not tuned. The quantum reading of the zeros is evidence, not proof.
+
+Yang–Mills: the SU(2) lattice is already the quantum theory, discretized; v0 checked only its symmetry.
+
+### Explain it like I'm 5
+
+In the tiny world everything is a wave, and a wave going round a doughnut has to meet itself when it comes back, so it can only go round a whole number of times. That's why a quantum whirlpool can't slowly fade: it can only jump. And the gaps between the special prime-number numbers look like the gaps between energy levels in a jiggly quantum box.
+
+.dlw
