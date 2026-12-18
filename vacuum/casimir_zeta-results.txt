@@ -1,0 +1,1 @@
+{'assertions': 8, 'zeta(-1)': '-0.0833333333333', 'zeta(-3)': '0.00833333333333', 'plates_1um_pressure_Pa': '-0.0013001258', 'plates_1um_energy_per_area_J_m2': '-4.3337526e-10', 'circle_1um_energy_J': '-1.6553715e-20'}

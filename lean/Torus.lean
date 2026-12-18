@@ -26,4 +26,18 @@ theorem tg_energy_rate (r : Nat) : 2 * (2 * r) = 4 * r := by omega
 def zerosBelow100 : Nat := 29
 theorem zeros_count : zerosBelow100 = 29 := rfl
 
+/-! v0+2 · 2026-12-18 · the vacuum, appended -/
+
+/-- plates: E/A = -(pi^2/6) * zeta(-3) * hbar c / a^3 with zeta(-3) = 1/120, so the denominator is 6 * 120 -/
+theorem casimir_plate_denominator : 6 * 120 = 720 := by decide
+
+/-- pressure is -dE/da: differentiating a^-3 brings down a 3, so 720 / 3 = 240 -/
+theorem casimir_pressure_denominator : 3 * 240 = 720 := by decide
+
+/-- circle of circumference L: E = (2 pi hbar c / L) * zeta(-1), zeta(-1) = -1/12, and 12 = 2 * 6 gives -pi hbar c / (6 L) -/
+theorem casimir_circle_denominator : 2 * 6 = 12 := by decide
+
+/-- Taylor-Green cell: vorticity amplitude 2, each sine integrates to 2 over [0, pi], so the circulation is 8 -/
+theorem tg_circulation : 2 * 2 * 2 = 8 := by decide
+
 end Torus

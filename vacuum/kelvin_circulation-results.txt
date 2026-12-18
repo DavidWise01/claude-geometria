@@ -1,0 +1,1 @@
+{'assertions': 7, 'loop': 'boundary of [0,pi]^2 on T^2', 'circulation': '8*exp(-2*nu*t)', 'kelvin_nu0': 'constant', 'with_nu': 'exp(-2*nu*t)'}

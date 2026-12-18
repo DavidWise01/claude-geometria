@@ -1,0 +1,7 @@
+TOMBSTONE 69 · 2026-12-18
+WHAT IT WAS   Expected value in kelvin_circulation.py: circulation = -8 e^{-2 nu t}.
+KILLED BY     The script's own check (control), on its first run.
+CAUSE         My arithmetic: vorticity is 2 sin x sin y e^{-2 nu t}, which integrates over [0,pi]^2 to +8, not -8.
+              The Stokes check (circulation = enclosed vorticity) passed; only my hand-written constant was wrong.
+REPLACED BY   +8 e^{-2 nu t}, now also stated in Lean as 2 * 2 * 2 = 8.
+WHY IT'S KEPT The control caught the author, not the physics. That is the job.

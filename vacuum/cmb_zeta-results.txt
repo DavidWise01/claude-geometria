@@ -1,0 +1,1 @@
+{'assertions': 7, 'T_K_input': '2.7255', 'energy_density_J_m3': '4.1748009e-14', 'photons_per_cm3': '410.727', 'radiation_pressure_Pa': '1.3916e-14', 'casimir_equals_radiation_at_gap_um': '552.863', 'thermal_length_mm': '0.84017'}
