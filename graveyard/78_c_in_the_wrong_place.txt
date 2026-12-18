@@ -1,0 +1,7 @@
+WHAT IT WAS   v0+6 recommendation 1: "rewrite the tracker's inner loop in C, then 128^3 is minutes".
+KILLED BY     timing at 128^3: one numpy FFT round trip 0.16 s, two per step; nonlinear step 0.055 s.
+              About 85% of the time was FFTs; the tracker loop was not the hot spot.
+CAUSE         Guessed the bottleneck instead of timing it.
+REPLACED BY   FFTs on both cores (scipy.fft), half steps merged (Strang, same scheme), only the
+              nonlinear phase in C (offline/gp_nl.c). 64^3 to t = 30: 11 s. 128^3: 3 min 22 s.
+WHY IT'S KEPT Time it before you rewrite it.

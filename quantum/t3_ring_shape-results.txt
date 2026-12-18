@@ -1,0 +1,1 @@
+{'assertions': 92, 'grid': '64^3', 'dx': 0.5, 'T_end': 30.0, 'reconnection_t': 0.7, 'ring_samples': 70, 'a_first_last': [12.8, 6.4], 'b_first_last': [2.4, 3.8], 'h_rms_max': 1.8, 'h_rms_max_over_dx': 3.6, 'b_reversals': 1, 'h2_max': 2.6, 'h2_reversals': 0, 'axes_within_1_at_t': [22.5, 26.0], 'kelvin_waves_resolved': False, 'zext_end': 16, 'rings_end': 1}

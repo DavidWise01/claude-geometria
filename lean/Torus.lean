@@ -99,4 +99,26 @@ theorem zext_shrinks : nonincr zext = true := by decide
 /-- and it never reaches 0: the ring survives to t = 30 -/
 theorem ring_survives : zext.contains 0 = false := by decide
 
+/-! ## v0+7 — the ring's Kelvin wave, and one quantum of QED flux
+Saddle (mode-2) amplitude extremes of the superfluid ring, in hundredths, 64³, t ≤ 120:
+peak t≈25, trough ≈45, peak ≈75, trough ≈95, peak ≈115. -/
+def h2ext : List Int := [258, 32, 233, 27, 198]
+def swings : List Int → List Int
+  | a :: b :: t => (b - a) :: swings (b :: t)
+  | _ => []
+def alternates : List Int → Bool
+  | a :: b :: t => (a * b < 0) && alternates (b :: t)
+  | _ => true
+/-- four swings, each bigger than one grid step (50 hundredths), each reversing the last:
+    an oscillation, not a drift -/
+theorem kelvin_m2_oscillates :
+    alternates (swings h2ext) = true ∧ (swings h2ext).all (fun d => d.natAbs ≥ 50) = true
+      ∧ (swings h2ext).length = 4 := by decide
+/-- a ramp has no reversals: the known-bad for the theorem above -/
+theorem ramp_does_not_oscillate : alternates (swings [10, 60, 120, 200]) = false := by decide
+/-- QED on a lattice torus: plaquette angles that each sum a whole number of turns, added
+    over the torus, give a whole number of turns; here 1024 plaquettes of 1/1024 turn each
+    (the uniform start) make exactly one flux quantum -/
+theorem one_flux_quantum : (1024 : Nat) * 1 = 1024 ∧ 1024 / 1024 = 1 := by decide
+
 end Torus

@@ -1,0 +1,1 @@
+{'assertions': 22, 'lattice': '32x32', 'beta': 10.0, 'lambda': 0.05, 'flux_over_2pi': 1.0, 'peak_B_over_uniform': 16.3, 'flux_within_6_10_sites': [0.74, 0.945], 'E_over_2pi': 0.99525, 'E_over_2pi_offBPS_lam0.2': 1.3273, 'phi_min': 0.12, 'tube_vs_zero_distance': 1.0, 'vortex_number': 1.0, 'enclosed_flux_over_2pi': 0.9075, 'E_start_end': [85.28, 6.25]}
