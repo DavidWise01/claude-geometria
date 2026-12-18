@@ -1,7 +1,9 @@
 # The superfluid on the 3-torus: two antiparallel vortex LINES reconnect (numpy, split-step).
 #   i psi_t = -1/2 Laplacian psi + (|psi|^2 - 1) psi,  box 32^3 periodic, 64^3 grid.
 # Two lines along z at x = 16 -/+ 1.6, y = 16, bent by a small z-wave so they
-# touch first in the middle. Checks: particle number and energy conserved; every
+# come closest (1.4 apart) at z = 0, which is the same place as z = 32: the seam
+# of the torus. In the middle (z = 16) they are 5.0 apart. (v0+5.1 correction:
+# this comment first said they touch in the middle.) Checks: particle number and energy conserved; every
 # z-slice starts with exactly one +1 and one -1 vortex; after the run some slices
 # have NONE (the lines cut and rejoined into rings: reconnection); total winding
 # 0 in every slice, always; all SIX entries of the momentum-flux tensor
