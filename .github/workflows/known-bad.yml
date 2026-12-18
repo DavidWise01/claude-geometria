@@ -1,0 +1,35 @@
+name: Known-bad stays red
+# Each known-bad/* branch changes one sign on purpose. Its check must FAIL there.
+# If one ever passes, that check has gone blind, and its job turns red to say so.
+on:
+  schedule:
+    - cron: '17 9 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  note-d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { ref: known-bad/note-d }
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with: { python-version: '3.12' }
+      - working-directory: notes
+        run: |
+          if python -I engine.py > /dev/null 2> err.txt; then echo "::error::note-d PASSED: blind"; exit 1; fi
+          echo "refused as expected: $(tail -n 1 err.txt)"
+  ga-026:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { ref: known-bad/ga-026 }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: '22' }
+      - working-directory: verifiers
+        run: |
+          node ga-026.js > fresh.out
+          if cmp -s fresh.out ga-026-results.txt; then echo "::error::ga-026 MATCHED: blind"; exit 1; fi
+          echo "refused as expected: output differs from the baseline"

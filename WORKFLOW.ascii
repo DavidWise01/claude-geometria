@@ -1,0 +1,23 @@
+claude-geometria · v0 · 2026-12-18
+LEGEND  LIT rerun + identical · AMBER baseline/unrecovered · DEAD retracted · [C] caught by a control · [P] caught by a person
+
+TRACKS
+ receipt ~~> Notes A–N 1,737 cases ~~> identical ~~> LIT
+ ga-020r ~~> rebuilt from page claim ~~> 21/84/16 match ~~> numeric bracket agrees ~~> LIT · count 486≠315 AMBER
+ ga-023 ~~> baseline 2026-12-17 ~~> AMBER
+ ga-024 ~~> 432 ε ~~> [C] flip of ε passed (symmetry) ~~> trace flip fails ~~> δ check ~~> AMBER baseline
+ ga-025 ~~> baseline 2026-12-17 ~~> AMBER
+ ga-026 ~~> own checks blind to sign ~~> [C] baseline catches it ~~> known-bad/ga-026 ~~> AMBER baseline
+ ga-027 ~~> 2,984 checks ~~> identical to the owner's receipt ~~> LIT
+ known-bad ~~> note-d + ga-026 ~~> weekly ~~> must stay red
+ numbering [nobody asked] ~~> GA-020..027 name two studies in geometria ~~> FLAG, owner to decide
+ artifact [nobody asked] ~~> soa105 expires 2027-01-02 ~~> copied into geometria PR #9 ~~> waiting on owner
+
+SCOREBOARD
+ by a control: ga-024 symmetric flip · ga-026 sign blindness · PR #6 refused red (HTTP 405)
+ by a person (Claude checking before acting): .nojekyll would publish raw repo · manuscript drift false · artifact expiry
+ by nobody until it hurt: PR #4 red merged through admin bypass (tombstone 64)
+
+RETRACTED LIT: none. RETRACTED recommendations: 65 .nojekyll, 66 manuscript drift.
+
+What this board cannot see: whether the owner's original GA-018..022 verifiers would agree with anything here.

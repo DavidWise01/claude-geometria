@@ -1,0 +1,6 @@
+TOMBSTONE 67 · 2026-12-17
+WHAT IT WAS   Known-bad test for GA-024: flip the global sign of epsilon.
+KILLED BY     It passed. Every identity is linear in epsilon, so -epsilon is invariant too.
+CAUSE         The flip was a symmetry, not a fault. Deeper: X.eps = tr(X) eps, so the check only sees trace.
+REPLACED BY   A trace-changing flip (B[2][2] -1 to +1), which fails; then the delta check (v0+1), which separates antisymmetric from symmetric.
+WHY IT'S KEPT A known-bad input must break what the check claims to see, not something the maths already forgives.

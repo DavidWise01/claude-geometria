@@ -1,0 +1,6 @@
+TOMBSTONE 65 · 2026-12-17
+WHAT IT WAS   Recommendation: add an empty .nojekyll to silence the failing legacy Pages build.
+KILLED BY     Checking the live site before acting: it served exceptional/ga-025.py (200) but not notes/engine.py (404).
+CAUSE         The site came from the qualify workflow's site/ folder. The legacy build was a stray second publisher; its failure was the only thing stopping it publishing the raw repo over the site.
+REPLACED BY   Pages source switched to GitHub Actions. The stray build stopped.
+WHY IT'S KEPT A red light can be guarding something. Find out what before turning it off.

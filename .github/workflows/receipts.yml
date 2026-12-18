@@ -1,0 +1,58 @@
+name: Receipts
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  receipt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Rerun every Note and compare with the committed receipt
+        working-directory: notes
+        run: |
+          python -I engine.py > fresh.json
+          cmp fresh.json engine-receipt.json
+          echo "receipt identical: $(sha256sum engine-receipt.json)"
+  python-verifier:
+    name: ${{ matrix.v }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { v: ga-020-reconstructed, out: ga-020-reconstructed-results.txt }
+          - { v: ga-023, out: ga-023-results.txt }
+          - { v: ga-024, out: ga-024-results.txt }
+          - { v: ga-025, out: ga-025-results.txt }
+          - { v: ga-027, out: ga-027-results.json }
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check sympy==1.14.0
+      - name: Rerun and compare
+        working-directory: verifiers
+        run: |
+          python -I ${{ matrix.v }}.py > fresh.out
+          cmp fresh.out ${{ matrix.out }}
+          echo "${{ matrix.v }} identical: $(sha256sum ${{ matrix.out }})"
+  ga-026:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Rerun and compare (Node 22 pinned; console.log layout is Node's)
+        working-directory: verifiers
+        run: |
+          node ga-026.js > fresh.out
+          cmp fresh.out ga-026-results.txt

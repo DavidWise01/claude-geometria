@@ -1,0 +1,16 @@
+TOMBSTONE 64 · 2026-12-17 (UTC 2026-12-18)
+WHAT IT WAS   A test meant to show the merge rule refusing a red pull request (#4):
+              call the merge API while `receipt` was red and expect "blocked".
+KILLED BY     GitHub itself: the merge API answered merged=true.
+CAUSE         The rule was saved with "Do not allow bypassing" unticked. This
+              connection acts with the owner's admin rights, so it bypassed the
+              rule. "blocked" in the PR view only stops people without bypass.
+              I ran the refusal test on the real main branch instead of proving
+              refusal by reading the PR state, and the red commit landed on main
+              (receipt said 1736 cases, engine computes 1737).
+DAMAGE        main 3d9f129 red for one commit. Notes engine receipt failed there.
+REPLACED BY   PR #5 (fix/receipt-1737) went green on all five checks, merged as
+              4057b89. Receipt bytes back to sha256 47841a7e... (identical).
+WHY IT'S KEPT A merge rule that admins can bypass is a sign, not a lock. Any test
+              of a lock must run with a key that cannot bypass it, or on a
+              throwaway target, never on main.

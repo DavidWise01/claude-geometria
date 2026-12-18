@@ -1,0 +1,6 @@
+TOMBSTONE 66 · 2026-12-18
+WHAT IT WAS   Recommendation: re-export the manuscript because it had "drifted".
+KILLED BY     A fresh export compared byte-for-byte with chapters/geometria-manuscript.md: identical.
+CAUSE         Claimed drift without checking. The doc was never edited after the export.
+REPLACED BY   Nothing to do. Retraction recorded.
+WHY IT'S KEPT A recommendation is a claim too, and needs the same check as any other.
