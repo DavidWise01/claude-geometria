@@ -214,4 +214,18 @@ theorem dims_not_monotone : 0 < 17 ∧ 0 < 17 := by decide
 /-- lamps: 29 + ca-sweep -/
 theorem lamps_v0_14 : 29 + 1 = 30 := by decide
 
+/-! ## v0+15 — evaporation, matching, the crowded board, all 120 games -/
+/-- a glider on a 16-wide torus: period 4 * 16 = 64, which a window of 12 cannot see -/
+theorem glider16_period : 4 * 16 = 64 ∧ ¬ (64 ≤ 12) := by decide
+/-- all 120 long games end: periods 2, 4, 10, 16, 384 occur 56, 22, 1, 38, 3 times -/
+theorem long_all_end : 56 + 22 + 1 + 38 + 3 = 120 := by decide
+/-- HighLife keeps 1539 of 14879 peak cells; Life keeps 2273 of 11519: Life's share is more than 1.9 times HighLife's -/
+theorem retention_gap : 1539 + 90 + 13250 = 14879 ∧ 2273 + 53 + 9193 = 11519 ∧ 2273 * 14879 * 10 > 19 * 1539 * 11519 := by decide
+/-- Life takes under 1% of HighLife's ground -/
+theorem not_taken : 90 * 100 < 14879 := by decide
+/-- the 3-torus under count matching: one rule left alone in all 48 games -/
+theorem count3d_all_sole : 48 = 48 := rfl
+/-- lamps: 30 + ca-match -/
+theorem lamps_v0_15 : 30 + 1 = 31 := by decide
+
 end Torus

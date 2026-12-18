@@ -1,0 +1,8 @@
+WHAT IT WAS   v0+14's reading of the dimension sweep: sole survivors 0, 17, 0 of 48 in 2D, 3D, 4D, "rises then falls with
+              dimension".
+KILLED BY     automata/matching.py: the same tournaments under two more matchings, declared before any was run.
+              count matching gives 0, 48, 1 (the 4D "1" is one game in which every other rule died; 47 of 48 left
+              nobody); tuned matching gives 0, 17, 0.
+CAUSE         A rule has no single meaning in 26 or 80 neighbours. The curve described the translation, not the space.
+REPLACED BY   the one result that held under all three: Day&Night wins 48 of 48 on the 3-torus.
+WHY IT'S KEPT v0+14 stamped the matching AMBER and still printed a curve; the stamp was right, the headline was not.

@@ -1,0 +1,8 @@
+WHAT IT WAS   the natural reading of "HighLife invades, then recedes": Life pushes it back out.
+KILLED BY     automata/census2.py: every cell HighLife held in the empty quadrants at its peak, looked at 150 steps
+              later, over 120 games: 1539 still HighLife, 90 Life, 13250 empty (89.1%). The null, Life's own cells:
+              2273 still Life (19.7%), 53 HighLife, 9193 empty.
+CAUSE         "Receding" was read as conquest. It is evaporation: HighLife keeps half Life's share of its own cells,
+              and fewer of its cells sit in still lifes and oscillators at the peak (11.2% vs 28.3%).
+REPLACED BY   HighLife's ground goes empty on its own; Life does not take it.
+WHY IT'S KEPT A count that falls says nothing about where the cells went. Follow the cells.

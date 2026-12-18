@@ -176,3 +176,19 @@ TRACK ocho        rev27 live: invasion, period-16 replay, matched rules computed
 SCOREBOARD v0+14  caught by a control: 93 (the period replay), 94 (the ceiling in its own output) · by a person (me):
                   the suspicion that 0-of-41 frozen meant a blind detector, not an endless game
 CANNOT SEE        other matchings; how HighLife loses ground (only what is left at 600); 4D beyond 12^4
+
+==== v0+15 · 2026-12-18 · the third four follow-ups ================================================
+TRACK long        all 120 rerun, window 1000 ~~> 120/120 end: periods 2x56 4x22 10x1 16x38 384x3 LIT ~~> 100 s
+TRACK census      mark HighLife's cells at its peak, look 150 steps later ~~> 89.1% empty, 0.6% Life LIT
+                  ~~> null added after the first run: Life keeps 19.7% of its own vs HighLife 10.3% LIT
+                  ~~> "Life takes the ground" DEAD (97) ~~> 29 late peaks moved to 450 so 150 steps fit AMBER
+TRACK matching    three schemes declared first ~~> sole of 48: fraction 0/17/0 · count 0/48/1 · tuned 0/17/0
+                  ~~> "the curve is about dimension" DEAD (96) ~~> Day&Night 48/48 in 3D under all three LIT
+                  ~~> first run died at json.dump on a numpy int (WASTE, ~4 min)
+TRACK persist     time to extinction vs 3 x Day&Night, gate first: B/S = 1 LIT, 9 distinct scores LIT
+                  ~~> Life + 10 mutants at the cap: lineages never moved AMBER (the ceiling moved up, not away)
+TRACK ocho        rev28 live: mark-and-return with its null, glider loop vs the old window, B/S on the crowded board
+SCOREBOARD v0+15  caught by a control: 96 (the declared alternative schemes), 97 (the fate count + its null),
+                  the persistence gate (passed, but its tie at the top was caught in the lineage output)
+                  · by a person (me): the fate count had no null on its first run; added before reading it as a result
+CANNOT SEE        which HighLife shapes evaporate; why Day&Night owns 3D; what beats Life under persistence
