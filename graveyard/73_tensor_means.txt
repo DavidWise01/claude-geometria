@@ -1,0 +1,6 @@
+TOMBSTONE 73 · 2026-12-18
+WHAT IT WAS   Check in gp_reconnect_t3.py: "all six tensor entries non-zero on T^3", tested on box MEANS.
+KILLED BY     Its own first run (control): the xy, xz and yz means are exactly 0.
+CAUSE         The starting lines are mirror-symmetric; off-diagonal parts cancel on average. A field can be live everywhere and average to zero.
+REPLACED BY   Field RMS of all six components > 0 (live), plus an explicit check that the symmetric means vanish.
+WHY IT'S KEPT "Non-zero" has to say non-zero WHAT: the field, or its average.

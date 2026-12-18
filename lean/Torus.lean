@@ -69,4 +69,19 @@ theorem sym_entries_2 : 2 * (2 + 1) / 2 = 3 := by decide
 theorem faces_equal_entries_small :
     (List.range 11).filter (fun n => n * (n + 1) / 2 == 2 * n && 0 < n) = [3] := by decide
 
+/-! v0+5 · 2026-12-18 · the 3-torus, appended -/
+
+/-- a 3-torus lattice has 3 plaquette orientations per site (xy, yz, zx), the same count as
+    the off-diagonal entries of a symmetric 3x3 tensor -/
+theorem pairs_three : pairs 3 = 3 := by decide
+
+/-- diagonal + off-diagonal entries of {{x,y:z}}^2: 3 + 3 = 6 -/
+theorem six_split : 3 + pairs 3 = 6 := by decide
+
+/-- the run: 64 z-slices, of which 49 were empty at the end and 15 still held vortices -/
+theorem slices_split : 49 + 15 = 64 := by decide
+
+/-- a 64^3 grid has 262144 points = 2^18 -/
+theorem grid_points : 64 ^ 3 = 2 ^ 18 := by decide
+
 end Torus
