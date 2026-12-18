@@ -172,3 +172,15 @@ The page gains a second, independent live superfluid on the 2D torus coloured by
 We followed each whirlpool tube like following one string through a tangle. Two strings went all the way round the box; they touched, snipped, and became one loop, which then slowly shrank but never disappeared.
 
 .dlw
+
+## v0+7 — { space [ box T³ ( toroid | fluid ) ] }: the ring's Kelvin wave, and QED
+
+- `quantum/t3_ring_shape.py` (lamp `q-ring-shape`): the ring's shape over time — PCA semi-axes and
+  out-of-plane Fourier modes. Fast path: FFTs on 2 cores, merged half steps, the nonlinear phase in C
+  (`offline/gp_nl.c`). CI window t ≤ 30 holds only half a cycle and must NOT claim an oscillation.
+- Offline (not CI): `offline/ring_shape_64_t120.txt` — the mode-2 saddle oscillates, 4 reversals,
+  period ≈ 50: a Kelvin wave on the ring. `offline/ring_shape_128_t30.txt` — 128³ agrees with 64³.
+- `qed/abelian_higgs_t2.py` (lamp `qed-flux-tube`): scalar QED on a lattice T². One flux quantum
+  squeezes into a tube; flux 2π exactly, vortex number exactly 1, energy 0.995 × 2π at the Bogomolny point.
+- Not claimed: QCD confinement (needs a Wilson-loop area law on the SU(2) lattice).
+- Tombstones 76–79.

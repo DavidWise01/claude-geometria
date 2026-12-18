@@ -1,0 +1,7 @@
+WHAT IT WAS   v0+6 prose: "the ring shrinks monotonically to 16 of 64 slices and never vanishes".
+KILLED BY     t3_ring_shape.py run to t = 120 (offline/ring_shape_64_t120.txt).
+CAUSE         The checks only covered t <= 30 and were right there; the prose read them as forever.
+              After t = 30 the ring's height falls to 12 slices and climbs back to 36: the
+              axes swap (an elliptic ring oscillating), it does not just shrink.
+REPLACED BY   v0+7 ring-shape lamp + the long-run receipt: an oscillation with period ~50.
+WHY IT'S KEPT A bounded check is a bounded claim. Write the window into the sentence.

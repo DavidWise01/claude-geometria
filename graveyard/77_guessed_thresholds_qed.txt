@@ -1,0 +1,10 @@
+WHAT IT WAS   qed/abelian_higgs_t2.py first draft: "peak field 20x the uniform start" and
+              "90% of the flux within 6 sites", and then a London-depth prediction for the profile.
+KILLED BY     the run itself: 16.3x and 74%; London gave 84% at 6 sites, measured 74%.
+CAUSE         Both bars were numbers typed before measuring. London assumes a core much smaller
+              than the penetration depth; here they are equal, because beta = 10, lambda = 0.05
+              is exactly the self-dual (Bogomolny) point, chosen by accident.
+REPLACED BY   The Bogomolny energy: one flux quantum costs 2pi; measured 0.99525 x 2pi, and a
+              known-bad run off the point (lambda = 0.2) that must miss (1.327 x 2pi). The 20x bar
+              stays only as a floor of 10x, labelled.
+WHY IT'S KEPT A threshold with no theory behind it is a guess wearing a lab coat.

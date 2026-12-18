@@ -72,3 +72,16 @@ v0+6 · 2026-12-18 · lines as objects · H·O·N live · 128^3 offline
  lean ~~> mergeSort / ∉ swapped for plain recursion + contains (core-safe; can't build Lean locally)
  128^3 [offline, not CI] ~~> same tracker, dt 0.01 ~~> resolution check on t = 0.7
 What this board cannot see: Kelvin waves (not measured); anything about the ring after t = 30.
+
+==== v0+7 · 2026-12-18 · { space [ box T3 ( toroid | fluid ) ] } ==============================
+TRACK ring-shape   time it ~~> FFT was 85% ~~> scipy 2 cores + Strang + C nonlinear ~~> 64^3: 11 s
+                   ~~> mode-2 saddle grows ~~> t=120: 4 reversals, period ~50 ~~> LIT Kelvin m=2
+                   ~~> 128^3: wobble 1.81 vs 1.79 ~~> LIT resolution-independent
+TRACK qed          lattice scalar QED on T2 ~~> gradients vs finite differences LIT ~~> gauge invariance LIT
+                   ~~> flux 2pi exact LIT ~~> 20x / 90% / London guesses DEAD (77)
+                   ~~> Bogomolny 0.99525 x 2pi LIT; off-point 1.327 MISSES as required
+                   ~~> vortex number via phase-only DEAD (79) ~~> flux-minus-phase = 1 exact LIT
+TRACK qcd          AMBER: Wilson-loop area law on SU(2) not built  [nobody asked]
+TRACK v0+6 prose   "shrinks forever" DEAD (76): true to t=30 only
+SCOREBOARD v0+7    caught by a control: 76 (own long run), 77, 79 (own checks)  · caught by a person: 78 (timing, mine)
+CANNOT SEE         the saddle's orientation; whether period ~50 matches ring theory (not computed)

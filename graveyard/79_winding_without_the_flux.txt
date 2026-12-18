@@ -1,0 +1,6 @@
+WHAT IT WAS   QED vortex check: "the covariant phase steps of phi round the tube sum to 2pi".
+KILLED BY     the run: inside a superconductor those steps are near 0 (screening), not 2pi.
+CAUSE         Confused the phase winding with the gauge-invariant vortex number.
+REPLACED BY   n = (enclosed flux - sum of covariant steps) / 2pi, an exact lattice integer: n = 1
+              to 1e-12, enclosed flux 0.9075 x 2pi.
+WHY IT'S KEPT In a gauge theory the field and the phase share the winding; count both.
