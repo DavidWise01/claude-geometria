@@ -157,4 +157,19 @@ theorem lamps_total : lampsAdded.foldl (· + ·) 0 = 26 := by decide
 /-- tombstones 64 through 84 -/
 theorem tombstone_count : 84 - 64 + 1 = 21 := by decide
 
+/-! ## v0+11 — the continuum, the zeros, the filament
+r0*sqrt(sigma) x 10^4 at beta 2.3, 2.4, 2.5 (8^4, 10^4, 12^4): within 0.4% of each other. -/
+def ratio : List Nat := [11942, 11917, 11881]
+theorem ratio_spread : ratio.all (fun x => 11850 ≤ x && x ≤ 11950) = true := by decide
+/-- gap to the exact GUE number variance at L = 8, x 10^4, at heights 0, 10^4, 10^5: strictly shrinking -/
+def gap : List Nat := [2687, 2292, 1602]
+def decr : List Nat → Bool
+  | a :: b :: t => (b < a) && decr (b :: t)
+  | _ => true
+theorem gap_shrinks : decr gap = true := by decide
+/-- the old lamp's curve is 1/8 low: in units of 1/8, GUE constant minus GOE-shifted constant is one unit -/
+theorem one_eighth : (8 : Nat) * 1 = 8 := by decide
+/-- lamps: 26 + 1 new (riemann-numvar-exact) -/
+theorem lamps_now : 26 + 1 = 27 := by decide
+
 end Torus

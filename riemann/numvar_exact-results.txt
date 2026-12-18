@@ -1,0 +1,1 @@
+{'assertions': 18, 'gap_L8_by_height': {'0': '>', '1e4': '>', '1e5': '>0'}, 'exact_vs_old_at_any_L': '1/8', 'L05_match': '0.02'}

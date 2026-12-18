@@ -1,0 +1,21 @@
+beta 2.3 L 8 T 1->2: sigma a^2 0.1465+-0.0049  r0/a 3.118+-0.046  r0*sqrt(sigma) 1.1936+-0.0029
+beta 2.3 L 8 T 2->3: sigma a^2 0.1445+-0.0095  r0/a 3.141+-0.085  r0*sqrt(sigma) 1.1942+-0.0073
+beta 2.3 L 8 T 3->4: sigma a^2 0.1263+-0.0162  r0/a 3.303+-0.172  r0*sqrt(sigma) 1.1740+-0.0153
+beta 2.4 L 10 T 1->2: sigma a^2 0.0828+-0.0025  r0/a 4.152+-0.059  r0*sqrt(sigma) 1.1945+-0.0015
+beta 2.4 L 10 T 2->3: sigma a^2 0.0815+-0.0032  r0/a 4.180+-0.076  r0*sqrt(sigma) 1.1934+-0.0028
+beta 2.4 L 10 T 3->4: sigma a^2 0.0802+-0.0062  r0/a 4.208+-0.143  r0*sqrt(sigma) 1.1917+-0.0061
+beta 2.4 L 10 T 4->5: sigma a^2 0.0883+-0.0110  r0/a 4.031+-0.212  r0*sqrt(sigma) 1.1978+-0.0111
+beta 2.5 L 12 T 1->2: sigma a^2 0.0440+-0.0012  r0/a 5.720+-0.076  r0*sqrt(sigma) 1.2002+-0.0010
+beta 2.5 L 12 T 2->3: sigma a^2 0.0381+-0.0019  r0/a 6.123+-0.146  r0*sqrt(sigma) 1.1953+-0.0017
+beta 2.5 L 12 T 3->4: sigma a^2 0.0368+-0.0023  r0/a 6.219+-0.184  r0*sqrt(sigma) 1.1936+-0.0020
+beta 2.5 L 12 T 4->5: sigma a^2 0.0343+-0.0027  r0/a 6.429+-0.242  r0*sqrt(sigma) 1.1901+-0.0028
+beta 2.5 L 12 T 5->6: sigma a^2 0.0324+-0.0030  r0/a 6.603+-0.294  r0*sqrt(sigma) 1.1881+-0.0040
+
+REPRESENTATIVE (largest T with error < 0.01):
+  beta 2.3 L 8 T 2: r0/a 3.141+-0.085  r0*sqrt(sigma) 1.1942+-0.0073
+  beta 2.4 L 10 T 3: r0/a 4.208+-0.143  r0*sqrt(sigma) 1.1917+-0.0061
+  beta 2.5 L 12 T 5: r0/a 6.603+-0.294  r0*sqrt(sigma) 1.1881+-0.0040
+continuum (linear in (a/r0)^2): r0*sqrt(sigma) = 1.1864 +- 0.0055; slope 0.081
+spread across the three spacings: 0.0061 (0.51%)
+string prediction sqrt(1.65 - pi/12) = 1.1782; continuum value is +0.70% from it
+with r0 := 0.5 fm (a convention): sqrt(sigma) = 468 +- 2 MeV

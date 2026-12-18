@@ -1,0 +1,5 @@
+WHAT IT WAS   offline/zeros_high.py v1: zeros refined by 3-4 false-position (secant) steps.
+KILLED BY     its own control against mpmath: 2 of 8 zeros off by 1.8e-3 and 1.9e-2.
+CAUSE         False position keeps moving one endpoint when Z curves; the estimate stayed at the grid point.
+REPLACED BY   30 vectorised bisection steps: max error vs mpmath 1.6e-5 (10^4) and 2.3e-6 (10^5).
+WHY IT'S KEPT The control was written before the result was used. That ordering is the whole point.

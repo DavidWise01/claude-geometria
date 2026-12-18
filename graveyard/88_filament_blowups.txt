@@ -1,0 +1,7 @@
+WHAT IT WAS   offline/filament_bs.py v1 (unfiltered Biot-Savart) and the GP-core-start runs.
+KILLED BY     their own conserved quantity: impulse drift 240% (unfiltered, t = 120); 60% and 114% (GP start).
+CAUSE         Short-wave numerical growth: the line stretched ~4x by t = 20. The GP core, traced on a grid, carries
+              staircase roughness that seeds the same growth even through the filter.
+REPLACED BY   a Fourier filter (modes <= 24 or 32), reported at both strengths, stamped AMBER because the filter itself
+              removes length (-11 to -15% by t = 120). The ellipse-start runs keep impulse to 1.1% and 0.4%.
+WHY IT'S KEPT A filament code that does not watch its own conserved quantities will print a period from noise (it did: "2.24").

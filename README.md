@@ -214,3 +214,14 @@ We followed each whirlpool tube like following one string through a tangle. Two 
   `tools/headless_recap.js` (17 checks, 3 known-bads).
 - Creutz χ(R,T) ≡ V(R) − V(R−1) exactly (Lean, `omega`): the "3.3σ disagreement" compared a force with a tension.
   Tombstone 84.
+
+## v0+11 — the continuum, the zeros, the filament (rev24-1218)
+
+- `offline/sommer_scan.py` + `offline/continuum.py`: r₀√σ at β 2.3 / 2.4 / 2.5 (8⁴/10⁴/12⁴) = 1.1942 / 1.1917 / 1.1881;
+  continuum 1.1864 ± 0.0055, +0.70% from √(1.65 − π/12) = 1.1782; √σ = 468 ± 2 MeV with r₀ := 0.5 fm (convention).
+- `offline/zeros_high.py`: 2000 zeros from 10⁴ and 10⁵ (vectorised Riemann–Siegel; checked against mpmath to 1.6e-5;
+  complete by smooth count and by a halved grid). `riemann/numvar_exact.py` (lamp `riemann-numvar-exact`): exact GUE by the
+  sine kernel; the v0+4 curve carried the GOE constant −π²/8 and sat 1/8 low (tombstone 85); the L = 8 gap shrinks with height.
+- `offline/filament_bs.py`: full Biot–Savart; unfiltered it blows up (tombstone 88); filtered (AMBER): period 51 vs GP 47.5
+  with no fitted clock, wobble 3.75–3.97 vs 2.6.
+- Tombstones 85–89. The ocho: `docs/rev24-1218.html` (`tools/build_rev24.py`, `tools/headless_rev24.js`).
