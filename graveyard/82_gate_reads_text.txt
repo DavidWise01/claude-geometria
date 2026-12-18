@@ -1,0 +1,9 @@
+WHAT IT WAS   the ocho skill's verify_ocho.py, gates 1 and 10.
+KILLED BY     this build: gate 1 counted the JS string '[data-seat="'+s+'"]' as a tenth seat (fourth time on
+              record); gate 10, run on the skill's own shell as a control, PASSED because the shell's script
+              prints the words "MUST-HIT" — the shell documents that it must fail there.
+CAUSE         Both gates matched text where they meant structure.
+REPLACED BY   tools/verify_ocho.py: gate 1 parses HTML (script bodies are data, never tags); gate 10 requires
+              MUST-HIT inside a planted data-void element. Controls both ways: page 12/12; shell fails 9 and 10
+              as designed; a page with a real tenth seat fails gate 1.
+WHY IT'S KEPT Three sidesteps were a habit forming around a defect. The fourth time, fix the gate.

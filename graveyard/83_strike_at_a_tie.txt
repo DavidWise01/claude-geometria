@@ -1,0 +1,8 @@
+WHAT IT WAS   tools/headless_ocho.js v1: "ZHEN at beta = 1 lands on strong coupling", after a fixed 3 s wait.
+KILLED BY     its first CI run (ocho-gate red, 19/20).
+CAUSE         At beta = 1 the strong (0.2402) and weak (0.25) formulas sit 0.010 apart; a fresh-seeded 4^4 run
+              carries ~0.003-0.005 of noise, so "nearest" is a coin toss. It passed locally once, by luck. The
+              fixed timer also assumed the machine's speed.
+REPLACED BY   beta = 0.5 must land strong (0.124 vs -0.5) and beta = 3.0 must land weak (0.568 vs 0.75); the
+              test polls for the result instead of sleeping. 3/3 local runs, fresh seeds.
+WHY IT'S KEPT A test that passes by luck is a test that will fail by luck. Pick inputs where the answer is not close.

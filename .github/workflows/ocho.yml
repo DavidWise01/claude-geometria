@@ -1,0 +1,18 @@
+name: ocho
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+jobs:
+  ocho-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with: { python-version: '3.13' }
+      - name: structural gate (v3, parses HTML) on every ocho page
+        run: for p in docs/rev*-*.html; do python tools/verify_ocho.py "$p"; done
+      - name: headless run (gate pass is not run)
+        run: |
+          npm install --no-save --no-audit --no-fund jsdom@25.0.1
+          node tools/headless_ocho.js docs/rev22-1218.html
