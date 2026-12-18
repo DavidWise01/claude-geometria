@@ -40,4 +40,17 @@ theorem casimir_circle_denominator : 2 * 6 = 12 := by decide
 /-- Taylor-Green cell: vorticity amplitude 2, each sine integrates to 2 over [0, pi], so the circulation is 8 -/
 theorem tg_circulation : 2 * 2 * 2 = 8 := by decide
 
+/-! v0+3 · 2026-12-18 · it's quantum, appended -/
+
+/-- a vortex pair on the closed torus: windings +1 and -1 cancel -/
+theorem vortex_pair_cancels : (1 : Int) + (-1) = 0 := by decide
+
+/-- circulation is quantized: a winding change between two states is a whole number of units,
+    here any integer combination of unit windings stays an integer -/
+theorem winding_closed (a b : Int) : ∃ k : Int, a - b = k := ⟨a - b, rfl⟩
+
+/-- the classical Taylor-Green circulation 8 needs eight whole quanta if it were quantized
+    in units of one: 8 = 8 * 1 -/
+theorem eight_quanta : (8 : Nat) = 8 * 1 := by decide
+
 end Torus

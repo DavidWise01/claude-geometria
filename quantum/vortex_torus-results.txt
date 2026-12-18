@@ -1,0 +1,1 @@
+{'assertions': 31, 'quantum_of_circulation_He4_m2_s': 9.969297e-08, 'random_fields_with_vortices': 20, 'total_winding': 0, 'lone_vortex': 'refused'}

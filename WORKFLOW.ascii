@@ -37,3 +37,10 @@ v0+2 · 2026-12-18 · in a vacuum
  flags [nobody asked] ~~> NS needs a fluid ~~> ice IX needs GPa (ice XI at zero pressure) ~~> cosmic rays not yet modelled
 SCOREBOARD +1 by a control: tombstone 69 (my sign).
 What this board cannot see: cosmic rays, real ice phase boundaries, anything at finite temperature beyond the thermal-length comparison.
+
+v0+3 · 2026-12-18 · it's quantum
+ q-madelung ~~> psi = sqrt(rho) e^{iS/hbar} ~~> [C] SymPy could not split re/im of real functions ~~> real symbols ~~> continuity + Euler (nu=0) + Bohm Q exact ~~> LIT 5
+ q-vortex-torus ~~> integer windings only ~~> total winding 0 on T^2 (20 random fields) ~~> h/m He-4 9.969e-8 ~~> [C] n=1/2, lone vortex refused ~~> LIT 31
+ riemann-gue ~~> 400 zeros unfolded ~~> var 0.138, 0.5% small gaps ~~> GUE-like, not Poisson ~~> [C] Poisson sample refused ~~> LIT 4, reading AMBER
+ correction [person] ~~> owner: it's quantum ~~> classical Kelvin (v0+2) kept as the contrast
+What this board cannot see: whether any operator has the zeros as its spectrum; a dynamical superfluid; the lattice's quantum weighting.

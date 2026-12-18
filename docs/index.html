@@ -66,6 +66,35 @@ function fr(){t+=0.016;ya+=0.003;const nu=+nuI.value;nuV.textContent=nu.toFixed(
  for(const s of sparks){s.k=(s.k+s.sp*a*0.6)%N;const q=loop[Math.floor(s.k)];const p=pr(P(q[0]+s.j,q[1]+s.j));g.fillStyle=`rgba(255,220,150,${0.2+0.7*a})`;g.beginPath();g.arc(p[0],p[1],(1.5+2*a)*devicePixelRatio,0,T);g.fill()}
  g.globalCompositeOperation='source-over';requestAnimationFrame(fr)}fr()})();
 </script>
+<section style="padding:0 32px 10px"><h2 style="font-size:18px;margin:10px 0 4px">v0+3 · it's quantum</h2>
+<div class="sub">The doughnut below is coloured by the phase of a wavefunction ψ = e<sup>i(nθ + mφ)</sup>. Round the ring the colour wheel turns n times, round the tube m times. Only whole numbers close up: that is quantized circulation.</div></section>
+<canvas id="qphase" style="display:block;width:100%;height:46vh;max-height:460px"></canvas>
+<div style="padding:0 32px 6px;font-size:14px">n <input id="qn" type="range" min="-3" max="3" step="0.5" value="1" style="width:160px;vertical-align:middle"> <b id="qnv">1</b> &nbsp; m <input id="qm" type="range" min="-3" max="3" step="0.5" value="2" style="width:160px;vertical-align:middle"> <b id="qmv">2</b> &nbsp; <span id="qok"></span></div>
+<section class="eli5"><b>Explain it like I'm 5 · it's quantum.</b><br>
+In the tiny world, things are waves, and a wave going round a doughnut has to meet itself perfectly when it comes back, like a snake biting its own tail. So it can only wrap round 1, 2 or 3 whole times, never 1½. That's why a quantum whirlpool can't slowly die like a bath-water whirlpool: it can only jump from one whole number to the next. Try the sliders: whole numbers make a smooth rainbow; halves leave a sharp seam where the wave doesn't match. And the special prime-number numbers? Their gaps look exactly like the gaps between energy levels in a jiggly quantum box, not like random dots.</section>
+<div class="row">
+<div class="card"><h2>Madelung · Schrödinger → fluid</h2>ψ = √ρ e<sup>iS/ħ</sup> splits Schrödinger's equation exactly into continuity and an Euler equation with <b>no viscosity</b> and one quantum pressure, the Bohm term Q = −(ħ²/2m)(√ρ)″/√ρ. Q → 0 as ħ → 0. Known-bad: drop Q and it doesn't close. <span class="lit">LIT · 5</span></div>
+<div class="card"><h2>Quantized circulation on T²</h2>Only integer windings are single-valued; circulation = n·h/m. For helium-4, <b>h/m = 9.969×10⁻⁸ m²/s</b> (mass an input, AMBER). Every random periodic phase field on a 48×48 torus has total winding 0: vortices come in ± pairs. Known-bad: n = ½ and a lone vortex. <span class="lit">LIT · 31</span></div>
+<div class="card"><h2>Riemann zeros as energy levels</h2>First 400 zeros, unfolded: spacing variance <b>0.138</b>, gaps below 0.25 only <b>0.5%</b>. Chaotic quantum levels (GUE): ~0.178 and ~0.5%. Random points (Poisson): 1.0 and 22%. Known-bad: a Poisson sample fails. <span class="lit">LIT · 4</span> <span class="amber">evidence, not proof</span></div>
+<div class="card"><h2>Classical vs quantum Kelvin</h2>v0+2: classical circulation fades smoothly, 8·e<sup>−2νt</sup>. v0+3: quantum circulation cannot fade; it is a whole number of h/m and changes only by jumps (a vortex leaving). Yang–Mills on the lattice was already the quantum theory; v0 checked its symmetry only.</div>
+</div>
+<script>
+(()=>{const cv=document.getElementById('qphase'),g=cv.getContext('2d');let W,H;const rs=()=>{W=cv.width=cv.clientWidth*devicePixelRatio;H=cv.height=cv.clientHeight*devicePixelRatio};addEventListener('resize',rs);rs();
+const R=1,r=0.42,T=Math.PI*2,P=(a,b)=>[(R+r*Math.cos(b))*Math.cos(a),(R+r*Math.cos(b))*Math.sin(a),r*Math.sin(b)];
+const qn=document.getElementById('qn'),qm=document.getElementById('qm'),nv=document.getElementById('qnv'),mv=document.getElementById('qmv'),ok=document.getElementById('qok');
+let ya=Math.random()*T,tilt=0.9,t=0,jit=Math.random()*T;
+const pr=p=>{let[x,y,z]=p;const c=Math.cos(ya),s=Math.sin(ya);[x,y]=[x*c-y*s,x*s+y*c];const cb=Math.cos(tilt),sb=Math.sin(tilt);[y,z]=[y*cb-z*sb,y*sb+z*cb];const k=Math.min(W,H)*0.62/(3.2-y);return[W/2+x*k,H/2-z*k,y]};
+function fr(){t+=0.016;ya+=0.004;const n=+qn.value,m=+qm.value;nv.textContent=n;mv.textContent=m;
+ const whole=Number.isInteger(n)&&Number.isInteger(m);ok.innerHTML=whole?'<span class="lit">single-valued: closes up</span>':'<span class="amber">not single-valued: seam at θ = 0 / φ = 0</span>';
+ g.fillStyle='rgba(11,14,22,0.9)';g.fillRect(0,0,W,H);const N=72,M=30,q=[];
+ for(let i=0;i<N;i++)for(let j=0;j<M;j++){const a0=i/N*T,a1=(i+1)/N*T,b0=j/M*T,b1=(j+1)/M*T;const ps=[P(a0,b0),P(a1,b0),P(a1,b1),P(a0,b1)].map(pr);
+  const ph=n*(a0+a1)/2+m*(b0+b1)/2+t*1.2+jit;q.push([ps.reduce((s,p)=>s+p[2],0)/4,ps,ph,i==N-1||j==M-1])}
+ q.sort((u,v)=>v[0]-u[0]);
+ for(const[d,ps,ph,edge]of q){g.beginPath();g.moveTo(ps[0][0],ps[0][1]);for(const p of ps.slice(1))g.lineTo(p[0],p[1]);g.closePath();
+  const hue=((ph%T)+T)%T/T*360;const sh=0.45+0.35*(1-(d+1.5)/3);g.fillStyle=`hsl(${hue},75%,${Math.round(30+30*sh)}%)`;g.fill();
+  if(edge&&!whole){g.strokeStyle='rgba(255,255,255,0.9)';g.lineWidth=2*devicePixelRatio;g.stroke()}}
+ requestAnimationFrame(fr)}fr()})();
+</script>
 <footer>Ornament: the colours, the glow and the drifting boats are decoration; the surface colour is the Taylor–Green speed |u| at t = 0, mapped θ = x, φ = y. Boat starting places are random on every load. Repository: DavidWise01/claude-geometria · .dlw</footer>
 <script>
 const cv=document.getElementById('stage'),cx=cv.getContext('2d');
