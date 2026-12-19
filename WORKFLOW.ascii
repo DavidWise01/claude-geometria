@@ -383,3 +383,17 @@ SCOREBOARD v0+28  caught by a control: three predictions, each by the threshold 
 RETRACTED         none of last turn's LIT stamps; H036's cutoff value moves from "the cutoff" to "the cutoff at core 2
                   with the half-peak cut" (its page already called the cut AMBER)
 CANNOT SEE        the core-1.5 line (needs gap <= 8); whether any choice-free measure of a ring makes the line sharp
+
+==== v0+29 · 2026-12-19 · the thinner core's line, a ruler with no setting, the late call, the line pinned
+TRACK predictions brace/fluid/PREDICTIONS-v0+29.txt written before any run (R1-R4)
+TRACK core 1.5    gaps 6, 7, 8 merge LIT ~~> boundary between gaps 8 and 9 LIT ~~> half-peak inverts by 0.03 cells
+                  ~~> R1 line-below DEAD (tombstone 115) ~~> 2 short reruns for the cut-free values ~~> it separates
+TRACK cut-free    swirl^2 over each ring's share, no threshold ~~> 10 short reruns repeat exactly LIT ~~> R2 LIT on
+                  the ten ~~> the stronger ring at gap 10 breaks it (5.085 > 5.072) [nobody asked]
+TRACK late call   no compute ~~> 10 of 15 ~~> R3 DEAD (tombstone 116) ~~> 4 calls at the outcome sample, flagged
+                  ~~> advance calls 6 of 6
+TRACK pin         stronger ring gap 10 and equal gap 9.5 both merge inside ~~> line 4.675-4.822 LIT
+SCOREBOARD v0+29  caught by a control: R1 and R3 by their written thresholds; the cut-free measure by the 11th event
+                  · by a person (me): the narrowing step kept the last merge instead of the largest (fixed); an
+                  import that would have rewritten an evidence file (inlined); a garbled sentence in H045
+CANNOT SEE        a measure that separates every event on record; whether one exists at this lattice resolution

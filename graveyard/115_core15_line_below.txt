@@ -1,0 +1,9 @@
+WHAT IT WAS   R1 (v0+29): core 1.5 merges at one or more of gaps 6-8, and its line, measured with the half-peak cut,
+              lies wholly below core 2's (0.460-0.482 R).
+KILLED BY     H043: gaps 6, 7, 8 merge (that half LIT), but gap 8 merges with 0.461 R and gap 9 passes with 0.458 R. The
+              half-peak measure does not separate the classes at core 1.5 at all: inverted by 0.03 cells.
+CAUSE         the same as 113: near the line the classes are fractions of a cell apart, and the half-peak cut's choice
+              is enough to swap them.
+REPLACED BY   at core 1.5 the cut-free weighting (swirl squared, H044) does separate: merges <= 0.449 R, passes >= 0.494
+              R. The outcome boundary is between gaps 8 and 9 (core 2: between 9 and 10).
+WHY IT'S KEPT a measure that works on one ring and not the next is a measure, not a law.

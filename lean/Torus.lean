@@ -394,4 +394,14 @@ theorem forecast_short : 10 < 12 ∧ 10 + 5 = 15 := by decide
 /-- H042 · the stronger ring at gap 11 lands inside the gap and narrows it: 4603 < 4822 < 4983 -/
 theorem narrowed : 4603 < 4822 ∧ 4822 < 4983 ∧ 4822 - 4603 < 4983 - 4603 := by decide
 
+/-! ## v0+29 — the thinner core's line, a ruler with no setting, the late call, the line pinned (H043–H046) -/
+/-- H043 · half-peak at core 1.5 inverts: merge 4610 above pass 4579 (thousandths of a cell); cut-free separates: 4490 < 4938 -/
+theorem core15 : 4610 > 4579 ∧ 4490 < 4938 := by decide
+/-- H044 · the cut-free weighting: ten separate (4938 < 5072), the eleventh breaks it (5085 > 5072) -/
+theorem w2_eleventh : 4938 < 5072 ∧ 5085 > 5072 := by decide
+/-- H045 · calls made: 10, before the outcome: 6, all right; 10 < 13 -/
+theorem late_call : 10 < 13 ∧ 10 - 4 = 6 := by decide
+/-- H046 · the half-peak line now 4675–4822 (narrowed from 4603) -/
+theorem pinned : 4603 < 4675 ∧ 4675 < 4822 := by decide
+
 end Torus

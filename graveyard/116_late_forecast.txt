@@ -1,0 +1,9 @@
+WHAT IT WAS   R3 (v0+29): the forecast called late, at an axial gap of 2 or less, with threshold 4.71 cells x R/10,
+              right for at least 13 of the same 15 approaches.
+KILLED BY     H045: 10 of 15. Every call it made was right, but five approaches never came within 2 on a sample: three
+              merges (gap 7, gap 8, both 128^3 second approaches) and one pass stepped over by the 40-step sampling
+              (gap 14). And four of its ten calls fell on the same sample as the outcome, so they were not forecasts.
+CAUSE         merges happen before the gap closes; a forecast at a gap of 2 is a forecast of passes only.
+REPLACED BY   counting only calls made strictly before the outcome: 6 of 6 right. The early call (H041) is wrong near
+              the line; the late call is right but too late to be made for merges. Neither is a forecast of both.
+WHY IT'S KEPT "never wrong" and "never called" can look the same on a scoreboard that only counts misses.

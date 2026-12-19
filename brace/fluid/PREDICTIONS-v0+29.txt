@@ -1,0 +1,9 @@
+Written 2026-12-19, before any v0+29 run.
+R1 (H043) Core 1.5 merges at one or more of gaps 6, 7, 8; and its line (between the largest merge and the smallest pass
+   head start, as fractions of R, half-peak cut) lies wholly below core 2's (0.460-0.482 R).
+R2 (H044) The cut-free weighting (swirl squared over each ring's whole half-plane share) separates the ten v0+27 events
+   with one threshold.
+R3 (H045) Forecast called late: at the first two-ring sample where the axial gap |dZ| is 2 or less, call MERGE if the head
+   start is under 4.71 cells x R/10 (the middle of 4.60-4.82), else PASS. Right for at least 13 of the same 15 approaches.
+R4 (H046) The stronger rear ring at gap 10 and equal rings at gap 9.5 each land outside 4.60-4.82 on the side that matches
+   their outcome; any that lands inside narrows the line instead.
