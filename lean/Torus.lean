@@ -353,4 +353,15 @@ theorem pred_a_dead : ¬ (4 ≤ 3) ∧ 2 ≤ 2 := by decide
 /-- lamps unchanged (38); brace-c now required -/
 theorem lamps_v0_24 : 38 = 37 + 1 := by decide
 
+/-! ## v0+25 — twelve apart, where the ring went, the boundary holds, the counter fixed (H031–H033) -/
+/-- H032 · circulation bookkeeping, in units of 1e-5: what one ring lost the other gained (to 0.01 = 1000 units) -/
+theorem absorbed : (149965 - 91867) - (69636 - 11525) = -13 ∧ 13 < 1000 := by decide
+/-- H033 · the fixed counter: a crossing sampled at 0 is seen by comparing the nearest NONZERO neighbours,
+    signs +2 and −2 differ, so one pass; the old counter compared 2 with 0 and 0 with −2 and saw no flip of nonzero signs -/
+theorem through_zero : (2 : Int) > 0 ∧ (-2 : Int) < 0 ∧ ¬ ((0 : Int) > 0 ∨ (0 : Int) < 0) := by decide
+/-- H031 · the wider start delays both events: pass 475 → 675, one ring 1025 → 1425 -/
+theorem later : 475 < 675 ∧ 1025 < 1425 := by decide
+/-- H031 · the rear ring's head start in radius: 8 cells the first time, at most 2 the second -/
+theorem head_start : 2 < 8 := by decide
+
 end Torus

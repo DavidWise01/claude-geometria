@@ -110,3 +110,8 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H029 — The Boundary, Located](../docs/h029-boundary-located.html) · gaps 7, 8, 9 merge; 10 and 14 pass: the switch lies between 9 and 10
 - [H030 — Two Waves](../docs/h030-two-waves.html) · a second stirring shape; Life follows the shear at strong stirring, not at weak (tombstone 107)
 - `brace-c` is now a required check (38)
+
+## v0+25 · twelve apart, where the ring went, the boundary holds (H031–H033)
+- [H031 — Twelve Apart](../docs/h031-gap-twelve.html) · 128³ started 12 apart: same story 200–400 steps later; the second pass fails because the new rear ring is only 1–2 cells smaller (8–9 the first time)
+- [H032 — Where the Ring Went](../docs/h032-where-it-went.html) · circulation 0.92 + 0.70 → 1.50 + 0.12, total held: absorbed, not died out
+- [H033 — The Boundary Holds, the Counter Fixed](../docs/h033-boundary-and-counter.html) · Re 300 gives the same 9/10 line; rings_run counts passes through 0 (passes.py, tombstone 108)

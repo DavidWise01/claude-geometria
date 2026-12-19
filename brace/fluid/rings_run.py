@@ -2,7 +2,7 @@
 #   python3 rings_run.py NAME N R a Gamma d tau steps every
 import sys, os, json, time, numpy as np
 HERE=os.path.dirname(os.path.abspath(__file__)); EV=os.path.join(os.path.dirname(HERE),'evidence'); sys.path.insert(0,HERE)
-import lbm, lbmc; from analyze import Analyzer
+import lbm, lbmc; from analyze import Analyzer; from passes import threads
 name=sys.argv[1]; N=int(sys.argv[2]); R,A,G,D,TAU=map(float,sys.argv[3:8]); STEPS,EVERY=int(sys.argv[8]),int(sys.argv[9]); NU=(TAU-0.5)/3
 Z1=N*0.4; u0=lbm.velocity_from_vorticity(lbm.ring_vorticity(N,R,A,G,Z1)+lbm.ring_vorticity(N,R,A,G,Z1-D)); an=Analyzer(N)
 rows=[]; prev=None; t0=time.time()
@@ -16,11 +16,11 @@ for t,u in lbmc.run(u0,TAU,STEPS,EVERY):
 ts=np.array([r['t'] for r in rows]); st=np.array([[r['rings'][0][2],r['rings'][1][2]] for r in rows]); two=(st.min(1)>0.25*np.maximum(st.max(1),1e-12))  # weaker peak at least a quarter of the stronger (order-free)
 za=np.unwrap(np.array([r['rings'][0][1] for r in rows])*2*np.pi/N)*N/(2*np.pi); zb=np.unwrap(np.array([r['rings'][1][1] for r in rows])*2*np.pi/N)*N/(2*np.pi)
 ra=np.array([r['rings'][0][0] for r in rows]); rb=np.array([r['rings'][1][0] for r in rows]); dZ=za-zb; dR=ra-rb
-passes=int(np.sum((np.sign(dZ[1:])!=np.sign(dZ[:-1]))&two[1:]&two[:-1]&(np.sign(dZ[1:])!=0)&(np.sign(dZ[:-1])!=0)))
+th=threads(ts.tolist(),dZ.round(3).tolist(),two.tolist()); passes=len(th)  # v0+25: counted through exact zeros (tombstone 108)
 E=np.array([r['E'] for r in rows]); Om=np.array([r['Omega'] for r in rows]); dE=np.gradient(E,ts); ratio=(-dE/(NU*Om))[2:-2]
 Tsum=[r['closure'] for r in rows[1:]]
 out={'name':name,'N':N,'R':R,'a':A,'Gamma':G,'d0':D,'tau':TAU,'nu':NU,'Re':G/NU,'steps':STEPS,'every':EVERY,'umax':float(max(r['umax'] for r in rows)),
-  't':ts.tolist(),'dZ':dZ.round(3).tolist(),'dR':dR.round(3).tolist(),'two':two.tolist(),'strengths':st.round(5).tolist(),'two_fraction':float(two.mean()),'passes':passes,
+  't':ts.tolist(),'dZ':dZ.round(3).tolist(),'dR':dR.round(3).tolist(),'two':two.tolist(),'strengths':st.round(5).tolist(),'two_fraction':float(two.mean()),'passes':passes,'threads':th,
   'first_single':next((int(t) for t,v in zip(ts,two) if not v),None),'balance_ratio_mean':float(ratio.mean()),'balance_ratio_min':float(ratio.min()),'balance_ratio_max':float(ratio.max()),
   'transfer_closure_max':float(max(Tsum)),'transfer_closure_median':float(np.median(Tsum)),'Pi_max':[float(max(r['Pi'])) for r in rows],'shell':[r['shell'] for r in rows][::4],'T':[r['T'] for r in rows][::4],'Pi':[r['Pi'] for r in rows][::4],'shell_t':ts[::4].tolist(),
   'energy':E.round(8).tolist(),'seconds':round(time.time()-t0,1)}

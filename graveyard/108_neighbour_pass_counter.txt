@@ -1,0 +1,11 @@
+WHAT IT WAS   rings_run.py's pass counter (v0+23, v0+24): a pass was a sign change of the axial separation dZ between
+              NEIGHBOURING samples, both nonzero, both rings present.
+KILLED BY     every real pass in the record: at 64^3 gap 10, 96^3 and 128^3 the separation was sampled at exactly 0 on
+              its way through, so the counter reported 0 passes for all three. Caught first by boundary.py (v0+23) and
+              boundary2.py (v0+24), which were written around it rather than fixing it.
+CAUSE         a crossing sampled at its zero is two half-crossings, and the counter only looked one step apart.
+REPLACED BY   brace/fluid/passes.py: compare the nearest NONZERO samples. rings_run.py now uses it and stores the pass
+              times. Lamp brace-c checks it on a pass through 0 (must count 1), on the old counter (must count 0), on a
+              ring that is gone (0) and on an approach that turns back (0). Re-run over all seven stored runs it gives
+              exactly the post-processors' answers.
+WHY IT'S KEPT Two turns of working around a bug is two turns of the bug. Fix it where it lives.
