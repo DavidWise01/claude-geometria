@@ -264,4 +264,18 @@ theorem blinker_survivors : 42 + 12 + 56 + 1 + 0 = 111 ∧ 22 + 5 + 0 + 0 + 0 = 
 /-- lamps: 33 + ca-reopen -/
 theorem lamps_v0_18 : 33 + 1 = 34 := by decide
 
+/-! ## v0+19 — {brace[box(torroid)]}: self, time, others -/
+/-- box · a turn has 360 * 60 * 60 = 1,296,000 arcseconds -/
+theorem arcsec_turn : 360 * 60 * 60 = 1296000 := by decide
+/-- box · one cell of the 96-torus is 13,500 arcseconds = 3°45'00" exactly -/
+theorem cell96 : 1296000 / 96 = 13500 ∧ 1296000 % 96 = 0 ∧ 3 * 3600 + 45 * 60 = 13500 := by decide
+/-- box · the 28-torus does not land on a whole arcsecond -/
+theorem cell28_not_whole : 1296000 % 28 ≠ 0 := by decide
+/-- box · a ship (1 cell per 4 steps) needs 4 * 96 = 384 steps for one full turn of the 96-torus -/
+theorem one_turn : 4 * 96 = 384 := by decide
+/-- torroid · others as not-self: Day&Night 23 → 16, HighLife 7 → 13, Life 18 → 18, one tie; 48 games both ways -/
+theorem others_tables : 18 + 7 + 23 + 0 = 48 ∧ 1 + 18 + 13 + 16 + 0 = 48 := by decide
+/-- lamps: + ca-brace -/
+theorem lamps_v0_19 : 34 + 1 = 35 := by decide
+
 end Torus

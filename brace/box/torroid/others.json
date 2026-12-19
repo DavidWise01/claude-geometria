@@ -1,0 +1,1 @@
+{"complement_symmetric": {"Life": false, "HighLife": false, "DayNight": true, "Morley": false}, "law": {"wins": {"none": 0, "Life": 18, "HighLife": 7, "DayNight": 23, "Morley": 0}, "alive_hist": [0, 0, 0, 0, 48]}, "others_as_not_self": {"wins": {"none": 1, "Life": 18, "HighLife": 13, "DayNight": 16, "Morley": 0}, "alive_hist": [0, 0, 0, 0, 48]}, "seconds": 26.3}
