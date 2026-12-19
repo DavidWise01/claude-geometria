@@ -333,3 +333,10 @@ Boltzmann on a 3-torus): [H011](docs/h011-nineteen-velocities.html) · [H012](do
 Viscosity obeys (τ−½)/3; a vortex ring moves at Kelvin's speed once its core growth and the box's backflow are
 counted; a twin ring behind widens it and its negation narrows it. 31 identities, 29 LIT, 2 DEAD (predictions that
 failed, tombstones 103–104). New lamp `brace-fluid`.
+
+## v0+22 — Navier–Stokes in Hilbert and Jacobi space (H021–H023)
+
+Two coaxial vortex rings on a 64³ torus, read in Jacobi coordinates (the pair's middle and difference) and in Hilbert
+space (energy = ½‖u‖²): [H021](docs/h021-leapfrog-jacobi.html) · [H022](docs/h022-hilbert-balance.html) ·
+[H023](docs/h023-fourier-shells.html). The energy identity dE/dt = −ν‖ω‖² holds to 1% on average; at Reynolds number
+200 the rings merge rather than leapfrog (a first reading of a leapfrog was the detector's own mask edge: tombstone 105).

@@ -1,0 +1,64 @@
+[
+ {
+  "n": 21,
+  "title": "Leapfrog, in Jacobi Coordinates",
+  "ids": [
+   [
+    "before the merge the rings separate in size (\u0394R 0 \u2192 4) while the gap closes (7 \u2192 5)",
+    true
+   ],
+   [
+    "the rings merge: from the merge on, one ring in most samples",
+    true
+   ],
+   [
+    "a full leapfrog cycle (\u0394Z changes sign with two rings present on both sides)",
+    false
+   ]
+  ]
+ },
+ {
+  "n": 22,
+  "title": "Energy Balance in Hilbert Space",
+  "ids": [
+   [
+    "the mean ratio \u2212(dE/dt)/(\u03bd\u2016\u03c9\u2016\u00b2) is within 2% of 1",
+    true
+   ],
+   [
+    "every sample within 15%",
+    true
+   ],
+   [
+    "Parseval: real-space and Fourier energy agree to 1e-14",
+    true
+   ],
+   [
+    "energy never increases",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 23,
+  "title": "Fourier Shells",
+  "ids": [
+   [
+    "the shells sum to the total energy (Parseval, shells 0\u201323) within 0.1%",
+    true
+   ],
+   [
+    "the share above shell 6 starts above 8%",
+    true
+   ],
+   [
+    "and ends below 2%",
+    true
+   ],
+   [
+    "it never rises (no forward cascade at Re 200)",
+    true
+   ]
+  ]
+ }
+]

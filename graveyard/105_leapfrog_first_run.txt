@@ -1,0 +1,9 @@
+WHAT IT WAS   the first leapfrog run's reading: the rear ring threads the front ring once (relative separation crosses
+              zero near step 200), then the two lock at a fixed separation of -5 for 2,000 steps.
+KILLED BY     the rerun with a stricter ring test (a peak counts only if it is a strict local maximum of the
+              angle-averaged swirl field): from step 120 on there is one ring, not two, in 88% of samples.
+CAUSE         The peak finder masked +-4 cells around the first peak and took the largest value outside the mask; one
+              merged core always has a value just past the mask edge, so a "second ring" appeared at exactly 5.
+REPLACED BY   at Reynolds number 200 with cores 2 cells thick and 7 apart, the rings MERGE during the first approach;
+              no leapfrog cycle occurs. The energy balance (H022) does not depend on tracking and stands.
+WHY IT'S KEPT A plateau sitting exactly on a parameter of the detector is the detector, not the flow.
