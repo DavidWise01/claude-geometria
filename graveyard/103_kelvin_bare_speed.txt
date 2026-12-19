@@ -1,0 +1,8 @@
+WHAT IT WAS   the expectation that the lattice vortex ring (R 9, Gaussian core 2.5, 48^3 torus, nu 0.01) would move at
+              Kelvin's thin-ring speed for a Gaussian core, U = G/(4 pi R)(ln(8R/a) - 0.558), within 15%.
+KILLED BY     brace/fluid/measure_fluid.py h017: measured 0.0180 against 0.0248, 27% slow.
+CAUSE         The bare formula is for a fixed core in unbounded fluid. Here the core spreads (a^2 -> a^2 + 4 nu t) and,
+              on a periodic box with zero mean flow, the ring sits in a uniform backflow G pi R^2 / L^3 = 0.0023.
+REPLACED BY   the formula with both effects, averaged over the measurement window: 0.0182, within 1.1%. Added after
+              the miss, so AMBER as a method; neither effect was fitted.
+WHY IT'S KEPT A famous formula applied outside its conditions misses by a quarter, and the miss names the conditions.

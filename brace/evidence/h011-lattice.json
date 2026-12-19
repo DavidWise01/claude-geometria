@@ -1,0 +1,1 @@
+{"sum_w": "1", "moment0": true, "moment1_zero": true, "moment2_cs2_third": true, "moment4_isotropic": true, "bad_weights": {"w": ["1/3", "1/12", "1/72"], "sum": "1", "isotropic": false}, "mass_rel_drift": 2.3534850374431724e-14, "momentum_abs_drift": 5.5067062021407764e-14, "steps": 300, "N": 16}

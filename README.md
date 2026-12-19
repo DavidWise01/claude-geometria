@@ -322,3 +322,14 @@ single page: [H001](docs/h001-define-self.html) · [H002](docs/h002-refine-self.
 [H010](docs/h010-the-reckoning.html). Index and evidence: [brace/README.md](brace/README.md).
 39 identities, 38 LIT, 1 DEAD (a recorded break), 2 corrections. New lamp `brace-evidence`; `q-ring-split` gained the
 planted bad input it lacked.
+
+## v0+21 — the brace in 3D, Navier–Stokes: the fluid arc (H011–H020)
+
+The same nine sections, now for a cellular automaton whose averages obey the Navier–Stokes equations (D3Q19 lattice
+Boltzmann on a 3-torus): [H011](docs/h011-nineteen-velocities.html) · [H012](docs/h012-viscosity.html) ·
+[H013](docs/h013-negative-viscosity.html) · [H014](docs/h014-taylor-green.html) · [H015](docs/h015-isotropy.html) ·
+[H016](docs/h016-arrow-of-time.html) · [H017](docs/h017-vortex-ring.html) · [H018](docs/h018-ring-and-mirror.html) ·
+[H019](docs/h019-others-not-self-fluid.html) · [H020](docs/h020-the-fluid-reckoning.html).
+Viscosity obeys (τ−½)/3; a vortex ring moves at Kelvin's speed once its core growth and the box's backflow are
+counted; a twin ring behind widens it and its negation narrows it. 31 identities, 29 LIT, 2 DEAD (predictions that
+failed, tombstones 103–104). New lamp `brace-fluid`.

@@ -296,4 +296,22 @@ theorem h010_totals : 38 + 1 = 39 := by decide
 /-- lamps: 35 + brace-evidence -/
 theorem lamps_v0_20 : 35 + 1 = 36 := by decide
 
+/-! ## v0+21 — the fluid arc, H011–H020: a lattice automaton whose averages obey Navier–Stokes -/
+/-- H011 · the D3Q19 weights, in 36ths: one rest (12), six faces (2 each), twelve edges (1 each) sum to 36 -/
+theorem d3q19_weights : 12 + 6 * 2 + 12 * 1 = 36 := by decide
+/-- H011 · second moment: the six faces and eight of the twelve edges move along any one axis; 2·2 + 8·1 = 12 = 36/3 -/
+theorem d3q19_second_moment : 2 * 2 + 8 * 1 = 36 / 3 := by decide
+/-- H012 · viscosity nu = (tau - 1/2)/3; at tau = 1, 6·nu = 1 (nu = 1/6), in sixths: (6·1 - 3)/3 · 2 = 2 -/
+theorem nu_at_tau_one : (2 * 1 - 1) * 2 = 2 := by decide
+/-- H013 · below tau = 1/2 the viscosity is negative: 2·tau - 1 < 0 at tau = 0.45 (in hundredths: 90 < 100) -/
+theorem negative_viscosity_edge : 2 * 45 < 100 := by decide
+/-- H014 · the 3D Taylor–Green mode has |k|² = 3 k², so energy decays at 2·3 = 6 ν k² -/
+theorem tg_rate : 2 * 3 = 6 := by decide
+/-- H018 · head-on twins: opposite circulations sum to zero net momentum -/
+theorem mirror_momentum : (1 : Int) + (-1) = 0 := by decide
+/-- H020 · 31 identities = 29 LIT + 2 DEAD -/
+theorem h020_totals : 29 + 2 = 31 := by decide
+/-- lamps: 36 + brace-fluid -/
+theorem lamps_v0_21 : 36 + 1 = 37 := by decide
+
 end Torus
