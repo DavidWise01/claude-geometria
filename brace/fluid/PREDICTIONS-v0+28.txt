@@ -1,0 +1,10 @@
+Written 2026-12-19, before any v0+28 run.
+Q1 (H039) With core 1.5 instead of 2 (same R 10, Re 200), the pass/merge cutoff in head start, as a fraction of R, still
+   lies between 0.46 and 0.50: every merge <= 0.46 R and every pass >= 0.50 R at closest approach (half-peak cut).
+Q2 (H040) Moving the cut from 0.5 to 0.3 or 0.7 shifts individual head starts, but at each cut one threshold still
+   separates the ten v0+27 events (8 equal, 2 unequal).
+Q3 (H041) Forecast rule, applied blind to every stored approach: at the first two-ring sample where the axial gap |dZ|
+   is 5 or less, call MERGE if the head start |dR| is under 4.6 cells (scaled by R/10 on other boards), else PASS.
+   The forecast is right for at least 12 of the 15 approaches on record (13 from H034, plus the two unequal runs).
+Q4 (H042) Stronger rear ring (1.3x) at gap 11: whichever way it goes, its head start at closest approach lands on the
+   matching side of the 4.60-4.98 gap. If it lands inside the gap, the test is inconclusive, and the gap is narrowed.

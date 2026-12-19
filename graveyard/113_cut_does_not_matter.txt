@@ -1,0 +1,9 @@
+WHAT IT WAS   Q2 (v0+28): moving the cut that defines a ring's extent from half the peak to 0.3 or 0.7 shifts head
+              starts but one threshold still separates the ten events at every cut.
+KILLED BY     H040: at 0.7 the gap 9 merge at Re 300 (4.707) sits above the gap 10 pass at Re 200 (4.607). At 0.3 and
+              0.5 a threshold separates them, at about 5.1 and 4.8 cells.
+CAUSE         a tight cut keeps only the core's top, whose centre jitters by a fraction of a cell; the margin between
+              classes is itself a fraction of a cell.
+REPLACED BY   the line exists for cuts 0.3-0.5 and its value depends on the cut. H036's "4.6-5.0" is a 0.5-cut number:
+              AMBER as a physical constant, LIT as a measurement with that cut.
+WHY IT'S KEPT my v0+27 page already called the cut a choice; now it is measured to be one that matters.

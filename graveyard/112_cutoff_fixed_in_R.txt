@@ -1,0 +1,8 @@
+WHAT IT WAS   Q1 (v0+28, written before the runs): with core 1.5 instead of 2 the cutoff stays at 0.46-0.50 of the ring
+              radius; every pass has a head start of at least 0.50 R.
+KILLED BY     H039: at core 1.5 every gap from 9 to 12 passes, and gap 9 passes with a head start of 0.458 R, below
+              the 0.46 R that core-2 rings merged with.
+CAUSE         a thinner ring needs less room to fit through. The cutoff is a property of the core as well as of R.
+REPLACED BY   "the cutoff moves down as the core thins"; at core 1.5 it is below 0.458 R and not yet located (no merge
+              among gaps 9-12; a gap of 8 or less is needed).
+WHY IT'S KEPT a line found on one core is that core's line.

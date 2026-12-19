@@ -127,3 +127,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H038 — The Flip, to 25 Steps](../docs/h038-flux-every-25.html) · ring-scale flux turns forward between 975 and 1,000; one ring left at 1,025
 - [H032](../docs/h032-where-it-went.html) gains a v0+2 flat cut at r = 16: two bumps at step 950
 - `analyze.py` now reports sub-cell ring positions; `rings_run.py` takes a rear-ring circulation ratio and `PI_EVERY`
+
+## v0+28 · a thinner core, the cut, the forecast, a stronger ring at eleven (H039–H042)
+- [H039 — A Thinner Core](../docs/h039-core-one-and-a-half.html) · core 1.5 passes at every gap 9–12, gap 9 with 0.458 R: the line moves with the core (tombstone 112)
+- [H040 — The Cut Matters](../docs/h040-the-cut.html) · the line exists at cuts 0.3 and 0.5 (≈5.1, ≈4.8 cells) and not at 0.7 (tombstone 113)
+- [H041 — The Forecast](../docs/h041-forecast.html) · called at a gap of 5: 10 of 15; right far from the line, wrong near it (tombstone 114)
+- [H042 — A Stronger Ring at Eleven](../docs/h042-stronger-at-eleven.html) · passes at 4.82: inside the gap, which narrows to 4.60–4.82
