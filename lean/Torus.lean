@@ -364,4 +364,14 @@ theorem later : 475 < 675 ∧ 1025 < 1425 := by decide
 /-- H031 · the rear ring's head start in radius: 8 cells the first time, at most 2 the second -/
 theorem head_start : 2 < 8 := by decide
 
+/-! ## v0+26 — what decides a pass, the swallow in the flux (H034–H035) -/
+/-- H034 · the 4-cell rule fails: a merge (gap 9) had a 5-cell head start, the same as a pass (gap 10) -/
+theorem four_cell_dead : ¬ (5 < 4) ∧ 5 ≥ 4 := by decide
+/-- H034 · head start as a fraction of the radius, in eighths: first crossings 4/8 = 0.5 of R, failed second approaches 1/8 -/
+theorem eighths : 8 * 16 = 128 ∧ 2 * 8 = 16 ∧ 1 < 4 := by decide
+/-- H034 · the gate: 0.5 for core 1.2 is not above 0.6 for core 2, so the 160³ run is not made -/
+theorem gate_closed : ¬ (50 > 60) := by decide
+/-- H035 · the swallow jump ranks second of 120; the first is the start-up step -/
+theorem rank_two : 2 ≠ 1 ∧ 2 ≤ 120 := by decide
+
 end Torus

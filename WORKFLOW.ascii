@@ -339,3 +339,17 @@ SCOREBOARD v0+25  caught by a control: H032's rerun-match identity failed on the
 CANNOT SEE        a second pass at a thinner core (needs a finer board); Reynolds numbers above 480
 CONTROL v0+25     the ocho gate's page rebuild (runs without numpy) failed on passes.py importing numpy ~~> made pure
                   Python ~~> lamp output byte-identical, pages unchanged LIT · caught by a control, not by me
+
+==== v0+26 · 2026-12-19 · what decides a pass, the swallow in the flux (H034–H035) =====================
+TRACK cutoff      gap 12 at 64^3 (47 s): passes once LIT ~~> 13 approaches lined up ~~> my second-approach window
+                  first caught the moment just after the pass (8 cells, wrong) ~~> fixed to start at the widest
+                  reopened gap ~~> 4-cell rule DEAD (tombstone 109) ~~> core radii do not separate either DEAD ~~>
+                  first crossings 0.5-0.6 R, failed second approaches 0.125 R LIT ~~> the cutoff itself AMBER
+TRACK gate        thinner cores widen the head start? 0.5-0.6 / 0.5 / 0.5: no ~~> 160^3 run NOT made (saved ~25 min)
+TRACK flux        no new run; H028's file ~~> swallow jump x2.35, rank 2 of 120 ~~> "largest of the run" DEAD as
+                  written (tombstone 110; the 1st is the start-up step) ~~> ring-scale flux backward 600-900, forward
+                  1000-1400 LIT ~~> sevenfold growth by 1200 LIT
+TRACK H032        zoomed drawing appended as v0+1 (the original block untouched)
+SCOREBOARD v0+26  caught by a control: the cutoff table (two of my predictions killed by their own written test) ·
+                  by a person (me): the second-approach window
+CANNOT SEE        radii below one cell, so where exactly passing begins; the flux between the 100-step snapshots
