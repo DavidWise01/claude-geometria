@@ -281,3 +281,17 @@ TRACK checks      3 required checks still wait on GitHub's Confirm access; brace
 SCOREBOARD v0+21  caught by a control: 103 (the bare formula vs the measurement), 104 (written prediction vs run), the
                   two blind pages (headless), the leaking tracker (start z 22.3, not 24) · by a person (me): N5
 CANNOT SEE        turbulence (Re <= 100 throughout); Mach > 0.12; global regularity of NS is not touched by any of this
+
+==== v0+22 · 2026-12-19 · Navier–Stokes in Hilbert and Jacobi space (H021–H023) ======================
+TRACK brief       "continue next ... still navier stokes, hilbert jacobi spaces" ~~> next = the leapfrog cycle ~~>
+                  terms flagged: Hilbert space = L2 (finite energy); Jacobi = pair coordinates + diagonalising basis
+TRACK run 1       64^3, Re 200, 2400 steps ~~> "one pass, then locked at dZ = -5" ~~> -5 = the +-4 mask edge
+                  ~~> suspected, not shipped
+TRACK run 2       strict local maxima only ~~> one ring from step 120: MERGE, no leapfrog LIT ~~> leapfrog DEAD (105)
+TRACK pages       my first H021 text read dR = 11 after the merge (junk second peak) ~~> caught by the page's own
+                  identity check ~~> corrected to the measured 0 -> 4 before the merge
+TRACK hilbert     dE/dt = -nu ||w||^2: ratio 1.006 mean, 0.92-1.11 range LIT ~~> Parseval 5e-16 LIT
+TRACK shells      small-scale share 8.9% -> 1%, monotone: no cascade at Re 200 LIT
+SCOREBOARD v0+22  caught by a control: 105 (the stricter detector), the dR misread (the headless identity check)
+                  · by a person (me): the -5 plateau sitting exactly on the mask width
+CANNOT SEE        a real leapfrog cycle (needs thinner cores / higher Re / a finer grid); turbulence; Mach > 0.17

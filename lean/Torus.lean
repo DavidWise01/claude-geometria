@@ -314,4 +314,15 @@ theorem h020_totals : 29 + 2 = 31 := by decide
 /-- lamps: 36 + brace-fluid -/
 theorem lamps_v0_21 : 36 + 1 = 37 := by decide
 
+/-! ## v0+22 — Navier–Stokes in Hilbert and Jacobi space (H021–H023) -/
+/-- H022 · the energy identity on the torus: the nonlinear term carries zero net energy (u·(u·∇)u integrates to 0),
+    so dE/dt = −ν‖ω‖² + 0. Stated here at its arithmetic core: transfer terms that sum to zero leave the balance. -/
+theorem transfer_conserves (a b : Int) (h : a + b = 0) (D : Int) : D + (a + b) = D := by omega
+/-- H022 · ν at τ = 0.515 is (0.515 − 0.5)/3 = 1/200: in thousandths, 15 / 3 = 5 -/
+theorem nu_leapfrog : 15 / 3 = 5 ∧ 1000 / 5 = 200 := by decide
+/-- H021 · Jacobi coordinates of two bodies: the pair (za, zb) ↦ (za + zb, za − zb) loses nothing; both are recovered -/
+theorem jacobi_invertible (za zb : Int) : ((za + zb) + (za - zb)) = 2 * za ∧ ((za + zb) - (za - zb)) = 2 * zb := by omega
+/-- H021 · before the merge: gap 7 → 5, radius difference 0 → 4 -/
+theorem h021_closing : 7 - 5 = 2 ∧ 4 - 0 = 4 := by decide
+
 end Torus

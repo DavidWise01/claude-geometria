@@ -91,3 +91,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [Instrument](../docs/h019-others-not-self-fluid.html) · [evidence](evidence/h019-others.json) · a twin behind widens the ring, its negation narrows it (tombstone 104)
 ## H020 — The Fluid Reckoning
 - [Instrument](../docs/h020-the-fluid-reckoning.html) · [arc index](evidence/pages_fluid.json) · 31 identities, 29 LIT, 2 DEAD, 3 corrections
+
+## v0+22 · Navier–Stokes in Hilbert and Jacobi space (H021–H023)
+- [H021 — Leapfrog, in Jacobi Coordinates](../docs/h021-leapfrog-jacobi.html) · two rings read as (mean, separation) and (mean radius, radius difference); at Re 200 with thick cores they close in and MERGE, no leapfrog (tombstone 105: the first run's leapfrog was a detector artifact)
+- [H022 — Energy Balance in Hilbert Space](../docs/h022-hilbert-balance.html) · dE/dt = −ν‖ω‖², measured/predicted 1.006 on average; Parseval to 1e-15
+- [H023 — Fourier Shells](../docs/h023-fourier-shells.html) · energy per |k| shell, the principal axes of the viscous form; the small-scale share falls 8.9% → 1%, no cascade at Re 200
+- [evidence](evidence/h021-leapfrog.json) · [tool](fluid/leapfrog.py)
