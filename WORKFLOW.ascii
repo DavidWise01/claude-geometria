@@ -337,3 +337,5 @@ TRACK Re 300      gaps 9 and 10 (44 s each) ~~> 9 merges, 10 passes: the line do
 SCOREBOARD v0+25  caught by a control: H032's rerun-match identity failed on the stored rounding (4 vs 5 decimals)
                   before shipping, and was rewritten to the rounding · by a person (me): none new
 CANNOT SEE        a second pass at a thinner core (needs a finer board); Reynolds numbers above 480
+CONTROL v0+25     the ocho gate's page rebuild (runs without numpy) failed on passes.py importing numpy ~~> made pure
+                  Python ~~> lamp output byte-identical, pages unchanged LIT · caught by a control, not by me
