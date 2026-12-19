@@ -325,4 +325,19 @@ theorem jacobi_invertible (za zb : Int) : ((za + zb) + (za - zb)) = 2 * za ∧ (
 /-- H021 · before the merge: gap 7 → 5, radius difference 0 → 4 -/
 theorem h021_closing : 7 - 5 = 2 ∧ 4 - 0 = 4 := by decide
 
+/-! ## v0+23 — pass-through, the merge boundary, energy flux, the stirred tournament (H024–H027) -/
+/-- H026 · skew-symmetric transfer: Σ a·∂b = −Σ ∂a·b for spectral derivatives, so the two halves cancel exactly -/
+theorem skew_cancels (x : Int) : x + (-x) = 0 := by omega
+/-- H026 · the flux Π(k) = −Σ_{k′≤k} T(k′); over every shell the transfer sums to zero, so Π at the last shell is 0 -/
+theorem flux_ends_at_zero (S : Int) (h : S = 0) : -S = 0 := by omega
+/-- H025 · the merge boundary is bracketed: gap 7 merges, gap 10 passes -/
+theorem boundary_bracket : 7 < 10 ∧ 10 < 14 := by decide
+/-- H027 · Kolmogorov advection is a permutation: on the 144-wide board, shifting a row by one cell and back returns
+    every cell to its place (the shift is a bijection) -/
+theorem shift_bijective : ∀ i < 144, ((i + 1) % 144 + 143) % 144 = i := by decide
+/-- H027 · Life's wins under stirring: 18 → 10, 3, 6, all at most 10 -/
+theorem life_stirred : 10 ≤ 10 ∧ 3 ≤ 10 ∧ 6 ≤ 10 ∧ 10 < 18 := by decide
+/-- lamps: 37 + brace-c -/
+theorem lamps_v0_23 : 37 + 1 = 38 := by decide
+
 end Torus

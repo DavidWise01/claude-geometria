@@ -97,3 +97,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H022 — Energy Balance in Hilbert Space](../docs/h022-hilbert-balance.html) · dE/dt = −ν‖ω‖², measured/predicted 1.006 on average; Parseval to 1e-15
 - [H023 — Fourier Shells](../docs/h023-fourier-shells.html) · energy per |k| shell, the principal axes of the viscous form; the small-scale share falls 8.9% → 1%, no cascade at Re 200
 - [evidence](evidence/h021-leapfrog.json) · [tool](fluid/leapfrog.py)
+
+## v0+23 · the four after H023 (H024–H027)
+- [H024 — Pass-Through](../docs/h024-pass-through.html) · 96³, Re 480, thin cores: the rear ring threads the front one once, then fades; no repeating leapfrog yet
+- [H025 — The Merge Boundary](../docs/h025-merge-boundary.html) · gap 7 merges; gaps 10 and 14 pass once (the wider later): the boundary lies between 7 and 10 at Re 200
+- [H026 — Energy Flux Between Scales](../docs/h026-energy-flux.html) · Π(k) > 0 at 82–95% of samples, peaking before the threading; transfer closes to 1e-15 (tombstone 106: H023's "no cascade")
+- [H027 — The Stirred Tournament](../docs/h027-stirred-tournament.html) · a Kolmogorov shear cuts Life 18 → 3–10 wins and lifts Day&Night 23 → 25–31; lone survivors appear
+- C solver: [fluid/lbm.c](fluid/lbm.c) (matches Python to 2e-10) · [fluid/analyze.py](fluid/analyze.py) · [fluid/rings_run.py](fluid/rings_run.py) · [fluid/boundary.py](fluid/boundary.py) · [fluid/kolmogorov_ca.py](fluid/kolmogorov_ca.py)
