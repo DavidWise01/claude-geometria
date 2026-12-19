@@ -51,3 +51,11 @@ a blinker's neighbourhood decides whether it lives.
 The release was published by the owner as tag `claude-geometria` (title "goemetria") at commit 090b608, the merge that
 closed this thread. The name `automata-v1` used above was the plan; this tag is the release. AUTOMATA.md is in the
 tagged tree.
+
+## v0+18 · 2026-12-18 · reopened for the two open questions (rev31)
+| ver | result | stamp |
+|---|---|---|
+| v0+18 | "B3/S234 withstands Day&Night" — it wins: Day&Night is extinct in 6 of 8 games, and B3/S234 freezes (99.8% unchanged over the last 100 steps) | DEAD (100) |
+| v0+18 | a lone blinker lives the same under Life and HighLife (54.5% vs 57.9%, p 0.84); with 3-5 neighbours, 41.2% vs 0 of 23 (p 2.4e-5) | LIT |
+| v0+18 | "crowding explains the blinker gap" — re-weighted to Life's crowd mix HighLife reaches 22.3%, no closer to 39.9% | DEAD (101) |
+| v0+18 | what the neighbours ARE, not how many, decides; which kinds is not yet measured | OPEN |

@@ -289,3 +289,12 @@ Lamp `ca-record` (automata/record_lamp.py): AUTOMATA.md cites only tombstones th
 | 4 | close the thread | release `automata-v1`, AUTOMATA.md as its notes | LIT |
 
 Lamp `ca-close` (automata/close_lamp.py): the blinker is identical under Life and HighLife; a HighLife that births on 2 changes it (known-bad); B/S scores 1 in both v4 arenas; the 2D cut digit for digit.
+
+## v0+18 — reopened: the rule that won, the blinker's neighbours (rev31-1218)
+
+| question | found | stamp |
+|---|---|---|
+| why B3/S234 cannot be killed by Day&Night | it is not holding out, it wins: Day&Night is extinct in 6 of 8 games (steps 518–1032); B3/S234 freezes into still lifes (99.8% unchanged, cells at 2–4 neighbours). The extinction-only score had no way to say "won" (tombstone 100). | LIT |
+| what around a blinker decides whether it lives | alone, the same under both rules (54.5% vs 57.9%, p 0.84). With 3–5 live neighbours, Life 41.2% (56/136), HighLife 0/23 (p 2.4×10⁻⁵). The number of neighbours does not explain it (re-weighted: 22.3%); what they are must (tombstone 101). | LIT / OPEN |
+
+Lamp `ca-reopen` (automata/reopen_lamp.py): the blinker finder sees straight triples and not an L (a finder that takes any 3 cells is the known-bad); crowd counts on a hand-built board; a block is still under B3/S234.

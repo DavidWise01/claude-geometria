@@ -1,0 +1,9 @@
+WHAT IT WAS   v0+17's reading of the gate failure: B3/S234 "cannot be killed by Day&Night", a rule that holds out
+              under attack.
+KILLED BY     automata/immortal_dn.py: over the same 8 mixed-arena games Day&Night goes extinct in 6 (steps 518 to
+              1032) and keeps 2 or 3 cells in the other 2. automata/immortal.py: at step 3000 B3/S234 is 99.8% frozen,
+              its cells sit at 2-4 total neighbours, and at most 5 of about 2075 touch Day&Night.
+CAUSE         The score asked only "when do you die?". A rule that wins never dies, so it waits out the cap; the
+              score had no way to say "won".
+REPLACED BY   B3/S234 beats Day&Night and freezes into still lifes.
+WHY IT'S KEPT A test that cannot report the outcome that happened will report a different one.

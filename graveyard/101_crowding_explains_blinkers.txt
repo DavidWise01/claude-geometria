@@ -1,0 +1,8 @@
+WHAT IT WAS   the obvious reading of "same blinker, worse survival": HighLife's blinkers sit in bigger crowds.
+KILLED BY     automata/blinkers.py: they do sit in bigger crowds (mean 3.64 vs 2.97 live cells in the 7x7 box), but
+              HighLife's own survival rates, re-weighted to Life's mix of crowds, give 22.3%: no closer to Life's
+              39.9% than its actual 25.0%. The gap is inside one band: with 3-5 neighbours Life's blinkers live
+              41.2% (56 of 136), HighLife's 0 of 23 (Fisher p = 2.4e-5). Alone, they live the same (54.5% vs 57.9%).
+CAUSE         Counting neighbours treats a block and a dying fragment as the same thing.
+REPLACED BY   what the neighbours are, not how many: open (recommendation 1 of v0+18).
+WHY IT'S KEPT A count can match while the things counted differ.

@@ -1,0 +1,1 @@
+{"bands": [[0, 0], [1, 2], [3, 5], [6, 9], [10, 49]], "by_band": {"Life": [[77, 42], [42, 12], [136, 56], [16, 1], [7, 0]], "HighLife": [[38, 22], [12, 5], [23, 0], [29, 0], [6, 0]]}, "mean_crowd": {"Life": 2.97, "HighLife": 3.64}, "n": {"Life": 278, "HighLife": 108}, "survival": {"Life": 0.399, "HighLife": 0.25}, "highlife_rates_on_life_mix": 0.223}
