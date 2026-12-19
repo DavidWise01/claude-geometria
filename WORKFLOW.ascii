@@ -221,3 +221,5 @@ TRACK close       AUTOMATA.md updated to v0+17 ~~> release automata-v1
 SCOREBOARD v0+17  caught by a control: 99 (the 2D cut), the v4 gate (refused to rank), the headless run (a known-bad
                   that altered nothing) · by a person (me): none this turn
 CANNOT SEE        why the mechanism flips with dimension; why B3/S234 cannot be killed; a blinker's killers
+TRACK release     planned as automata-v1 (the session could not tag) ~~> published by the owner as tag
+                  claude-geometria at 090b608 LIT ~~> earlier lines naming automata-v1 are the plan, kept as written
