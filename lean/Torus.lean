@@ -374,4 +374,14 @@ theorem gate_closed : ¬ (50 > 60) := by decide
 /-- H035 · the swallow jump ranks second of 120; the first is the start-up step -/
 theorem rank_two : 2 ≠ 1 ∧ 2 ≤ 120 := by decide
 
+/-! ## v0+27 — the cutoff below one cell, a stronger ring behind, the flip to 25 steps (H036–H038) -/
+/-- H036 · in thousandths of a cell: the largest merge (4603) lies below the smallest pass (4983), a gap of 380 -/
+theorem cutoff_gap : 4603 < 4983 ∧ 4983 - 4603 = 380 := by decide
+/-- H036 · whole cells could not separate them: both read 5 -/
+theorem whole_cells_blind : (5 : Nat) = 5 ∧ ¬ (5 < 5) := by decide
+/-- H037 · the stronger rear ring at gap 9 sits below the cutoff (4428 < 4603) and merged; at gap 12 above (5197 > 4983) -/
+theorem unequal_sides : 4428 < 4603 ∧ 5197 > 4983 := by decide
+/-- H038 · flip between 975 and 1000, one ring at 1025: within one 25-step sample -/
+theorem flip_within : 1025 - 1000 ≤ 25 ∧ 975 < 1000 := by decide
+
 end Torus

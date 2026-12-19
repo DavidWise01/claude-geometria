@@ -369,3 +369,10 @@ line stays between gaps 9 and 10 at Reynolds number 300. The runner's pass count
 kills the "4 cells smaller" rule: the decision sits inside one lattice cell (tombstone 109). Thinner cores do not give a
 bigger head start, so the 160³ run was gated out. At the swallow the ring-scale energy flux turns from backward to
 forward; my prediction that it was the run's largest jump failed on its wording (tombstone 110). H032 gains a zoomed drawing.
+
+## v0+27 — the cutoff below one cell, a stronger ring behind, the flip to 25 steps (H036–H038)
+
+[H036](docs/h036-sub-cell-cutoff.html) · [H037](docs/h037-unequal-rings.html) · [H038](docs/h038-flux-every-25.html).
+Measured to a fraction of a cell, the rear ring's head start separates passes (≥ 4.98 cells) from merges (≤ 4.60).
+A stronger rear ring is faster at both closing the gap and shrinking, and at gap 9 the closing wins (tombstone 111).
+Sampled every 25 steps, the ring-scale energy flux turns forward one sample before the swallowed ring is gone.
