@@ -32,3 +32,38 @@ The gates that keep a self honest: every lamp has a known-bad that must fail
 
 **Open (AMBER):** Day&Night has a period-16 small self, and 38 of the 120 long 2D games loop with period 16. Whether
 those loops are Day&Night's oscillator is not checked.
+
+## v0+20 · the series, built out (cern form)
+Ten instruments, one per section of the brace brief, each a single page with its evidence embedded, every identity
+re-checked in the browser, a planted bad value that must break a claim, a 3D view, and the ELI5.
+
+## H001 — Define Self
+- [Instrument](../docs/h001-define-self.html) · [evidence](evidence/h001-selves4.json) · [tool](tools/selves4.js)
+- every pattern in a 4×4 box (65,535), each rule alone: still shapes up to symmetry Life 13, HighLife 12, Morley 9, Day&Night 2
+## H002 — Refine Self
+- [Instrument](../docs/h002-refine-self.html) · [evidence](evidence/h002-refine.json) · [tool](tools/measure.py)
+- one-digit flips: B1 or B2 erase every rule's still selves; without S2 Life keeps 1 of 13
+## H003 — Fine Self
+- [Instrument](../docs/h003-fine-self.html) · [evidence](evidence/h003-fine.json)
+- 26 CI lamps, all with a planted bad input (q-ring-split had none; one appended: correction N1); 38 tombstones
+## H004 — Period Sixteen
+- [Instrument](../docs/h004-period-sixteen.html) · [evidence](evidence/h004-period16.json)
+- in all 38 period-16 long games, Day&Night alone carries the 16 (joins H001's period-16 selves to the long games)
+## H005 — A Cell Is an Angle
+- [Instrument](../docs/h005-cell-is-an-angle.html) · [evidence](box/time.json) · [tool](box/time.py)
+- 96 → 3°45′00″; the 28-torus alone misses a whole arcsecond; 384 steps = one turn
+## H006 — Append Only
+- [Instrument](../docs/h006-append-only.html) · [evidence](evidence/h006-append-only.json)
+- pages and tombstones written once; AUTOMATA.md lost 6 lines in v0+17 (correction N2, tombstone 102)
+## H007 — Owed to Others
+- [Instrument](../docs/h007-owed-to-others.html) · [evidence](evidence/h007-owed.json)
+- others decide 0.5–1.9% of survivals and 0.9–1.6% of deaths per step; Morley owes most, Day&Night least
+## H008 — Mirror
+- [Instrument](../docs/h008-mirror.html) · [evidence](evidence/h008-mirror.json)
+- mirror, transpose, half-turn, shift: 40 of 40 each, bit for bit; the same-rule null is fair
+## H009 — Others ≠ Not Self
+- [Instrument](../docs/h009-others-not-self.html) · [evidence](evidence/h009-others3d.json)
+- 3-torus: Day&Night 48 → 9 wins when each rule counts only its own cells; HighLife takes 39
+## H010 — The Reckoning
+- [Instrument](../docs/h010-the-reckoning.html) · [series index](evidence/pages.json) · [tool](tools/build_reckoning.py)
+- 10 instruments · 39 identities · 38 LIT · 1 DEAD (a recorded break) · 2 corrections

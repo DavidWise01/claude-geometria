@@ -1,0 +1,1 @@
+{"mirror_lr": 40, "transpose": 40, "rotate180": 40, "shift": 40, "trials": 40, "null_wins": {"none": 0, "L1": 109, "L2": 115, "L3": 121, "L4": 135}, "real_wins": {"none": 2, "Life": 291, "HighLife": 166, "DayNight": 21, "Morley": 0}}

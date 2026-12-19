@@ -248,3 +248,19 @@ TRACK checks      ca-reopen's required-check save hit GitHub's Confirm access; l
 SCOREBOARD v0+19  caught by a control: none needed · by a person (me): the 3x3 box misses larger selves (beehive,
                   loaf), written into the fence
 CANNOT SEE        whether Day&Night's period-16 self makes the period-16 loops; the others variant in 3D
+
+==== v0+20 · 2026-12-18 · the brace series, built out (cern form) =====================================
+TRACK brief       "build it completely out and dont use the ocho framing, use more of a cern style" ~~> read his cern
+                  repo: hNNN pages, README section per instrument, evidence + tool + limits ~~> 9 instruments (3 tiers
+                  x 3 sections) + H010 reckoning  AMBER (my reading of "cern style")
+TRACK self        H001 4x4 enumeration in Node; its 3x3 subset reproduces the Python count exactly LIT ~~> H002 flips
+TRACK fine        H003 counted the gates ~~> q-ring-split had no planted bad input ~~> one appended, lamp rerun,
+                  passes, 26/26 LIT (correction N1)
+TRACK time        H004: 38/38 period-16 games carried by Day&Night alone LIT ~~> the OPEN link closed
+                  H006: git audit ~~> AUTOMATA.md lost 6 lines at v0+17 DEAD (102, correction N2)
+TRACK others      H007 per-step owed share LIT ~~> H008 symmetries 40/40 LIT ~~> H009 3D own-count: DN 48 -> 9 LIT
+TRACK pages       one generator, ten pages; every identity re-checked in the browser; planted bad value per page;
+                  headless: H003's ELI5 was too short (caught by the test), lengthened
+SCOREBOARD v0+20  caught by a control: N1 (H003's own count), N2 (H006's git audit), the short ELI5 (headless)
+                  · by a person (me): none
+CANNOT SEE        squash merges hide edits inside one pull request; 'cern style' is read from his repo, not stated

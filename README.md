@@ -312,3 +312,13 @@ applied to the competing automata. Nothing was moved. One new measurement per ti
 | (torroid) others | only Day&Night is complement-symmetric (its not-self behaves as its self); counting others as not-self moves the 2D tournament: Day&Night 23 → 16, HighLife 7 → 13, Life 18 → 18 | LIT counts, AMBER effect |
 
 Lamp `ca-brace` (brace/lamp.py): every link in the three READMEs resolves (a missing one is caught); Day&Night complement-symmetric and Life not (known-bad); exact angle arithmetic; Life's 8 still selves.
+
+## v0+20 — the brace series, built out in cern form (H001–H010)
+
+The `{brace[box(torroid)]}` overlay is now ten instruments, one per section of the brief plus a reckoning, each a
+single page: [H001](docs/h001-define-self.html) · [H002](docs/h002-refine-self.html) · [H003](docs/h003-fine-self.html) ·
+[H004](docs/h004-period-sixteen.html) · [H005](docs/h005-cell-is-an-angle.html) · [H006](docs/h006-append-only.html) ·
+[H007](docs/h007-owed-to-others.html) · [H008](docs/h008-mirror.html) · [H009](docs/h009-others-not-self.html) ·
+[H010](docs/h010-the-reckoning.html). Index and evidence: [brace/README.md](brace/README.md).
+39 identities, 38 LIT, 1 DEAD (a recorded break), 2 corrections. New lamp `brace-evidence`; `q-ring-split` gained the
+planted bad input it lacked.

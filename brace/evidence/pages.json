@@ -1,0 +1,257 @@
+[
+ {
+  "n": 1,
+  "slug": "define-self",
+  "title": "Define Self",
+  "tier": "{brace \u00b7 i} \u00b7 sec 1 define self",
+  "eq": "Life 13 \u00b7 HighLife 12 \u00b7 Morley 9 \u00b7 Day&Night 2 still selves",
+  "start": 1,
+  "file": "h001-define-self.html",
+  "ids": [
+   [
+    "Life has 13 still shapes (up to symmetry)",
+    true
+   ],
+   [
+    "HighLife has 12; it loses one of Life's to its sixth birth",
+    true
+   ],
+   [
+    "Day&Night has 2 still shapes",
+    true
+   ],
+   [
+    "Morley has 9",
+    true
+   ],
+   [
+    "every rule's smallest still self is 4 cells",
+    true
+   ],
+   [
+    "Day&Night oscillates with periods 2, 4 and 16",
+    true
+   ],
+   [
+    "Life and HighLife oscillate only with period 2 (inside 4\u00d74)",
+    true
+   ],
+   [
+    "the 3\u00d73 subset reproduces the Python count",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 2,
+  "slug": "refine-self",
+  "title": "Refine Self",
+  "tier": "{brace \u00b7 i} \u00b7 sec 2 refine self",
+  "eq": "B1 or B2 erases every still self; S2 leaves one",
+  "start": 9,
+  "file": "h002-refine-self.html",
+  "ids": [
+   [
+    "B1 and B2 erase all 13 of Life's still shapes",
+    true
+   ],
+   [
+    "removing S2 leaves Life exactly 1 still shape",
+    true
+   ],
+   [
+    "11 of Life's 18 flips keep every still shape",
+    true
+   ],
+   [
+    "every rule loses all its still selves under B1",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 3,
+  "slug": "fine-self",
+  "title": "Fine Self",
+  "tier": "{brace \u00b7 i} \u00b7 sec 3 fine self",
+  "eq": "26 lamps \u00b7 26 planted bad inputs (25 before this build) \u00b7 38 tombstones",
+  "start": 13,
+  "file": "h003-fine-self.html",
+  "ids": [
+   [
+    "every CI lamp carries a planted bad input",
+    true
+   ],
+   [
+    "26 lamps",
+    true
+   ],
+   [
+    "every headless page test plants at least 3 bad inputs",
+    true
+   ],
+   [
+    "38 tombstones",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 4,
+  "slug": "period-sixteen",
+  "title": "Period Sixteen",
+  "tier": "[box \u00b7 id] \u00b7 sec 1 define time related to self",
+  "eq": "38 of 38 period-16 games: Day&Night alone carries the 16",
+  "start": 17,
+  "file": "h004-period-sixteen.html",
+  "ids": [
+   [
+    "38 period-16 games",
+    true
+   ],
+   [
+    "in all 38, Day&Night is the only species with period 16",
+    true
+   ],
+   [
+    "no other species ever has period 16 in them",
+    true
+   ],
+   [
+    "every other species' period divides 4",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 5,
+  "slug": "cell-is-an-angle",
+  "title": "A Cell Is an Angle",
+  "tier": "[box \u00b7 id] \u00b7 sec 2 {{year,month,day[[hour,minute,second((degree,arcminute,arcsecond))]]}}",
+  "eq": "96 \u2192 3\u00b045\u203200\u2033 \u00b7 28 \u2192 12\u00b051\u203225 5/7\u2033 \u00b7 384 steps = 360\u00b0",
+  "start": 21,
+  "file": "h005-cell-is-an-angle.html",
+  "ids": [
+   [
+    "one cell of the 96-torus is exactly 13,500\u2033 (3\u00b045\u203200\u2033)",
+    true
+   ],
+   [
+    "the 28-torus does not land on a whole arcsecond",
+    true
+   ],
+   [
+    "every other board used does",
+    true
+   ],
+   [
+    "a ship (1 cell per 4 steps) needs 384 steps for one turn of the 96-torus",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 6,
+  "slug": "append-only",
+  "title": "Append Only",
+  "tier": "[box \u00b7 id] \u00b7 sec 3 past lives, present reads, future writes",
+  "eq": "11/11 pages, 38/38 tombstones written once \u00b7 AUTOMATA.md lost 6 lines",
+  "start": 25,
+  "file": "h006-append-only.html",
+  "ids": [
+   [
+    "every frozen page written exactly once",
+    true
+   ],
+   [
+    "every tombstone written exactly once",
+    true
+   ],
+   [
+    "WORKFLOW.ascii and the Lean file never lost a line",
+    true
+   ],
+   [
+    "AUTOMATA.md is append-only",
+    false
+   ]
+  ]
+ },
+ {
+  "n": 7,
+  "slug": "owed-to-others",
+  "title": "Owed to Others",
+  "tier": "(torroid \u00b7 sid) \u00b7 sec 1 self to others",
+  "eq": "others decide 0.5\u20131.9% of survivals and 0.9\u20131.6% of deaths",
+  "start": 29,
+  "file": "h007-owed-to-others.html",
+  "ids": [
+   [
+    "for every rule, under 2% of survivals depend on others",
+    true
+   ],
+   [
+    "Morley owes the most survivals to others",
+    true
+   ],
+   [
+    "Day&Night owes the fewest",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 8,
+  "slug": "mirror",
+  "title": "Mirror",
+  "tier": "(torroid \u00b7 sid) \u00b7 sec 2 receive, deceive (mirror), reflect",
+  "eq": "mirror \u00b7 transpose \u00b7 turn \u00b7 shift: 40 of 40 each, bit for bit",
+  "start": 32,
+  "file": "h008-mirror.html",
+  "ids": [
+   [
+    "all four symmetries hold on all 40 boards",
+    true
+   ],
+   [
+    "the same-rule null is fair (\u03c7\u00b2 < 7.81)",
+    true
+   ],
+   [
+    "the real tournament is not fair (Life 291 vs Morley 0)",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 9,
+  "slug": "others-not-self",
+  "title": "Others \u2260 Not Self",
+  "tier": "(torroid \u00b7 sid) \u00b7 sec 3 others != not self",
+  "eq": "3D: Day&Night 48 \u2192 9 when others become not-self",
+  "start": 35,
+  "file": "h009-others-not-self.html",
+  "ids": [
+   [
+    "3D under the law: Day&Night wins 48 of 48",
+    true
+   ],
+   [
+    "3D with others as not-self: Day&Night wins 9",
+    true
+   ],
+   [
+    "\u2026and HighLife takes 39",
+    true
+   ],
+   [
+    "2D: Day&Night 23 \u2192 16",
+    true
+   ],
+   [
+    "only Day&Night is complement-symmetric",
+    true
+   ]
+  ]
+ }
+]

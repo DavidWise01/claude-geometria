@@ -26,6 +26,8 @@ jobs:
           node tools/headless_rev30.js docs/rev30-1218.html
           node tools/headless_rev31.js docs/rev31-1218.html
           node tools/headless_rev32.js docs/rev32-1218.html
+          node tools/headless_brace.js
       - name: the page in the repo is the page the generator builds (no hand edits)
         run: |
           for n in 23 24 25 26 27 28 29 30 31 32; do cp docs/rev$n-1218.html /tmp/committed.html; python tools/build_rev$n.py; cmp docs/rev$n-1218.html /tmp/committed.html; done
+          mkdir -p /tmp/h && cp docs/h0*.html /tmp/h/ && python brace/tools/build_pages.py && python brace/tools/build_reckoning.py && for f in /tmp/h/*.html; do cmp "$f" docs/$(basename "$f"); done

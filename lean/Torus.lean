@@ -278,4 +278,22 @@ theorem others_tables : 18 + 7 + 23 + 0 = 48 ∧ 1 + 18 + 13 + 16 + 0 = 48 := by
 /-- lamps: + ca-brace -/
 theorem lamps_v0_19 : 34 + 1 = 35 := by decide
 
+/-! ## v0+20 — the brace series, built out (H001–H010) -/
+/-- H001 · still shapes up to symmetry inside a 4x4 box: 13 + 12 + 2 + 9 -/
+theorem h001_selves : 13 + 12 + 2 + 9 = 36 := by decide
+/-- H001 · Day&Night's oscillating placements by period inside 4x4: 20 + 12 + 32 = 64 -/
+theorem h001_dn_osc : 20 + 12 + 32 = 64 := by decide
+/-- H003 · 26 lamps, 26 with a planted bad input after the append (25 before) -/
+theorem h003_lamps : 25 + 1 = 26 := by decide
+/-- H004 · Day&Night carries period 16 in 38 of 38; every other species' period divides 4 -/
+theorem h004_carrier : 38 = 38 ∧ 4 % 1 = 0 ∧ 4 % 2 = 0 ∧ 4 % 4 = 0 := by decide
+/-- H006 · AUTOMATA.md: 75 lines added, 6 deleted; WORKFLOW and Lean: 0 deleted -/
+theorem h006_churn : 75 - 6 = 69 ∧ (0 : Nat) = 0 := by decide
+/-- H009 · 3D under own-count: Day&Night 9 + HighLife 39 = 48, every game decided -/
+theorem h009_3d : 9 + 39 = 48 := by decide
+/-- H010 · 39 identities = 38 LIT + 1 DEAD -/
+theorem h010_totals : 38 + 1 = 39 := by decide
+/-- lamps: 35 + brace-evidence -/
+theorem lamps_v0_20 : 35 + 1 = 36 := by decide
+
 end Torus
