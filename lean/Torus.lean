@@ -252,4 +252,16 @@ theorem osc_totals : 447 + 384 + 8 = 839 ∧ 180 + 141 + 6 + 6 = 333 := by decid
 /-- lamps: 32 + ca-close -/
 theorem lamps_v0_17 : 32 + 1 = 33 := by decide
 
+/-! ## v0+18 — the thread reopened: the rule that won, the blinker's neighbours -/
+/-- Day&Night is extinct in 6 of the 8 games and keeps 2 or 3 cells in the other 2 -/
+theorem dn_extinct : 6 + 2 = 8 ∧ 2 + 3 < 2075 := by decide
+/-- B3/S234 frozen: 16,571 of 16,608 cells (all 8 games) unchanged over the last 100 steps -/
+theorem s234_frozen : 2074 + 2063 + 2065 + 2059 + 2079 + 2077 + 2068 + 2086 = 16571 ∧ 2075 + 2070 + 2077 + 2061 + 2082 + 2081 + 2076 + 2086 = 16608 := by decide
+/-- blinker bands add up: Life 77 + 42 + 136 + 16 + 7 = 278, HighLife 38 + 12 + 23 + 29 + 6 = 108 -/
+theorem blinker_bands : 77 + 42 + 136 + 16 + 7 = 278 ∧ 38 + 12 + 23 + 29 + 6 = 108 := by decide
+/-- survivors add up: Life 42 + 12 + 56 + 1 + 0 = 111, HighLife 22 + 5 + 0 + 0 + 0 = 27 -/
+theorem blinker_survivors : 42 + 12 + 56 + 1 + 0 = 111 ∧ 22 + 5 + 0 + 0 + 0 = 27 := by decide
+/-- lamps: 33 + ca-reopen -/
+theorem lamps_v0_18 : 33 + 1 = 34 := by decide
+
 end Torus

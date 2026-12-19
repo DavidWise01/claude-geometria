@@ -223,3 +223,14 @@ SCOREBOARD v0+17  caught by a control: 99 (the 2D cut), the v4 gate (refused to 
 CANNOT SEE        why the mechanism flips with dimension; why B3/S234 cannot be killed; a blinker's killers
 TRACK release     planned as automata-v1 (the session could not tag) ~~> published by the owner as tag
                   claude-geometria at 090b608 LIT ~~> earlier lines naming automata-v1 are the plan, kept as written
+
+==== v0+18 · 2026-12-18 · reopened for the two open questions =========================================
+TRACK reading     "continue on" read as: reopen for the two OPEN lines of AUTOMATA.md  AMBER (my reading)
+TRACK s234        end state: 99.8% frozen, totals 2-4, <=5 cells touching DN ~~> looked like a fortress ~~> checked
+                  whether DN was there at all: extinct in 6/8 LIT ~~> "withstands" DEAD (100): it won
+TRACK blinkers    alone: 54.5% vs 57.9% (p 0.84) LIT ~~> 3-5 neighbours: 56/136 vs 0/23 (p 2.4e-5) LIT ~~>
+                  re-weighted by crowd: 22.3% DEAD (101) ~~> the kind of neighbour OPEN
+TRACK ocho        rev31: a p-value printed as 0.0000238 where the test expected 2.38e-05; formatted as 2.4e-5
+SCOREBOARD v0+18  caught by a control: 101 (the re-weighting) · by a person (me): 100 (the fortress reading, checked
+                  before it was written) · the headless run (the number format)
+CANNOT SEE        which neighbours kill a blinker; whether B3/S234 beats the other three rules too
