@@ -278,3 +278,14 @@ Lamp `ca-match` (automata/match_lamp.py): glider period 64 found with window 100
 | 4 | one record | [AUTOMATA.md](AUTOMATA.md): v0+12 to v0+16, every result stamped, every tombstone cited (the lamp checks the citations exist) | LIT |
 
 Lamp `ca-record` (automata/record_lamp.py): AUTOMATA.md cites only tombstones that exist (a fake citation is caught); B/S scores 1; B0 scores exactly Life's score; the 3D cut digit for digit.
+
+## v0+17 — the cut flips, the blinker's neighbours, the gate that refused; thread closed (rev30-1218)
+
+| # | asked | found | stamp |
+|---|---|---|---|
+| 1 | the 3D cut on the flat board | the opposite answer: with Life's survival set Day&Night wins 46 of 48 (base 23), with Life's births 0. It wins 2D by birth, 3D by survival (tombstone 99). | LIT |
+| 2 | persistence free of area, cap 3000 | two arenas declared in order; both rank 18 of 19 rules below the cap, but B3/S234 is never killed in either. The gate refused, so the evolution was not run. | AMBER (honest stop) |
+| 3 | which oscillators | every one is a blinker (period 2). The identical blinker keeps 45% of its cells for Life, about 31% for HighLife: the neighbourhood decides, not the shape. | LIT |
+| 4 | close the thread | release `automata-v1`, AUTOMATA.md as its notes | LIT |
+
+Lamp `ca-close` (automata/close_lamp.py): the blinker is identical under Life and HighLife; a HighLife that births on 2 changes it (known-bad); B/S scores 1 in both v4 arenas; the 2D cut digit for digit.
