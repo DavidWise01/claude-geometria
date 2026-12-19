@@ -15,4 +15,10 @@ v=lbm.velocity_from_vorticity(lbm.ring_vorticity(16,5,1.5,1,8))+0.01*rng.standar
 check(a(v,False)['closure']<1e-12,'skew-symmetric transfer closes exactly on a non-solenoidal field')
 uh=np.fft.fftn(v,axes=(1,2,3)); K=a.K; adv=np.stack([sum(v[j]*np.real(np.fft.ifftn(1j*K[j]*uh[i])) for j in range(3)) for i in range(3)])
 Tadv=-np.real(np.conj(uh)*np.fft.fftn(adv,axes=(1,2,3))).sum(0); check(abs(Tadv.sum())/np.abs(Tadv).sum()>1e-3,'KNOWN-BAD: the advective form does not close on it')
+from passes import threads, old_counter
+tt=list(range(0,200,25)); dz=[8,5,2,0,-2,-5,-7,-7]; tw=[True]*8
+check(len(threads(tt,dz,tw))==1,'a pass sampled through an exact 0 is counted once')
+check(old_counter(dz,tw)==0,'KNOWN-BAD: the old counter misses it')
+check(len(threads(tt,dz,[True]*3+[False]*5))==0,'no pass is counted once a ring is gone')
+check(len(threads(tt,[8,6,4,3,3,4,6,8],tw))==0,'an approach that turns back is not a pass')
 print({'assertions':n_})

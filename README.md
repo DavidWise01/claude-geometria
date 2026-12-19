@@ -355,3 +355,10 @@ Stirring the four-rule board with a Kolmogorov flow costs Life most of its wins.
 On a 128³ board with thinner cores the rings complete one full pass with both surviving, swap roles, and begin a
 second pass that ends in one ring. The merge/pass switch lies between gaps 9 and 10. A second stirring shape shows
 Life follows the shear at strong stirring but not at weak (tombstone 107). `brace-c` is now required: 38 checks.
+
+## v0+25 — twelve apart, where the ring went, the boundary holds, the counter fixed (H031–H033)
+
+[H031](docs/h031-gap-twelve.html) · [H032](docs/h032-where-it-went.html) · [H033](docs/h033-boundary-and-counter.html).
+A wider start delays the dance but does not finish it: the second rear ring never gets small enough to thread.
+The vanished ring was absorbed: its circulation moved into the survivor and the total held to 0.2%. The merge/pass
+line stays between gaps 9 and 10 at Reynolds number 300. The runner's pass counter is fixed (tombstone 108).

@@ -324,3 +324,18 @@ TRACK two waves   predictions written first ~~> (a) equal shear within 3 wins DE
 SCOREBOARD v0+24  caught by a control: the pass recount (boundary2 vs the runner's counter), prediction (a) by its own
                   written threshold · by a person (me): none new
 CANNOT SEE        how the second ring went (peak tracker only); whether a finer board completes the second pass
+
+==== v0+25 · 2026-12-19 · twelve apart, where the ring went, the boundary holds (H031–H033) =========
+TRACK counter     passes.py: nearest-nonzero sign test ~~> rings_run uses it ~~> brace-c: pass through 0 counts 1, old
+                  counter counts 0 (known-bad), lost ring 0, turn-back 0 LIT ~~> agrees with all 7 stored runs LIT
+                  ~~> the neighbour counter DEAD (tombstone 108)
+TRACK gap 12      128^3, 612 s ~~> pass at 675-700 LIT ~~> one ring at 1425 LIT ~~> second pass DEAD again ~~> why:
+                  rear ring 8-9 cells smaller the first time, 1-2 the second LIT
+TRACK snapshots   H028 rerun to 1150 (176 s) ~~> matches H028 at step 1000 LIT ~~> circulation 0.92+0.70 -> 1.50+0.12,
+                  total held 0.2% ~~> absorbed LIT (written first) ~~> H028's AMBER resolved
+TRACK Re 300      gaps 9 and 10 (44 s each) ~~> 9 merges, 10 passes: the line does not move LIT
+SCOREBOARD v0+25  caught by a control: H032's rerun-match identity failed on the stored rounding (4 vs 5 decimals)
+                  before shipping, and was rewritten to the rounding · by a person (me): none new
+CANNOT SEE        a second pass at a thinner core (needs a finer board); Reynolds numbers above 480
+CONTROL v0+25     the ocho gate's page rebuild (runs without numpy) failed on passes.py importing numpy ~~> made pure
+                  Python ~~> lamp output byte-identical, pages unchanged LIT · caught by a control, not by me
