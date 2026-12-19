@@ -207,3 +207,17 @@ TRACK ocho        rev29: the live crowded-board score first compared browser see
 SCOREBOARD v0+16  caught by a control: 98 (solo curves), the headless test (a seed comparison that could never hold)
                   · by a person (me): the pasted list was a repeat; not rerun
 CANNOT SEE        whether survival wins in 2D too; which oscillators HighLife makes; a persistence free of area
+
+==== v0+17 · 2026-12-18 · the closing four ======================================================
+TRACK cut 2D      v0+16's cut on 144^2 ~~> DN with Life's S 46/48, with Life's B 0/48 ~~> opposite of 3D LIT
+                  ~~> "survival wins" as a law DEAD (99) ~~> per dimension: 2D birth, 3D survival; why OPEN
+TRACK persist     extinction only, cap 3000, arenas declared in order ~~> quadrant: B3/S234 at cap, FAIL ~~> mixed:
+                  B3/S234 at cap, FAIL ~~> no evolution, as declared  AMBER (honest stop)
+TRACK blinkers    every census oscillator is a blinker (p2) ~~> same shape keeps 45% Life, ~31% HighLife ~~>
+                  identical under both rules (lamp) ~~> the neighbourhood decides LIT
+TRACK ocho        rev30: a known-bad's text replacement hit nothing (searched for "const HIGH", which is not in the
+                  page) and passed as a failure; caught by the headless run, fixed to match the real text
+TRACK close       AUTOMATA.md updated to v0+17 ~~> release automata-v1
+SCOREBOARD v0+17  caught by a control: 99 (the 2D cut), the v4 gate (refused to rank), the headless run (a known-bad
+                  that altered nothing) · by a person (me): none this turn
+CANNOT SEE        why the mechanism flips with dimension; why B3/S234 cannot be killed; a blinker's killers

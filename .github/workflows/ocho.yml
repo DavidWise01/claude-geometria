@@ -23,6 +23,7 @@ jobs:
           node tools/headless_rev27.js docs/rev27-1218.html
           node tools/headless_rev28.js docs/rev28-1218.html
           node tools/headless_rev29.js docs/rev29-1218.html
+          node tools/headless_rev30.js docs/rev30-1218.html
       - name: the page in the repo is the page the generator builds (no hand edits)
         run: |
-          for n in 23 24 25 26 27 28 29; do cp docs/rev$n-1218.html /tmp/committed.html; python tools/build_rev$n.py; cmp docs/rev$n-1218.html /tmp/committed.html; done
+          for n in 23 24 25 26 27 28 29 30; do cp docs/rev$n-1218.html /tmp/committed.html; python tools/build_rev$n.py; cmp docs/rev$n-1218.html /tmp/committed.html; done

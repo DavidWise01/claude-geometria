@@ -1,7 +1,7 @@
-# Competing automata on tori — the record, v0+12 to v0+16
+# Competing automata on tori — the record, v0+12 to v0+17 (closed; release automata-v1)
 
 A single record of the automata thread. Every line carries a stamp: **LIT** = measured, **AMBER** = a choice made,
-**DEAD** = tested and disproven (tombstone number in brackets). Pages: rev25 to rev29 at
+**DEAD** = tested and disproven (tombstone number in brackets). Pages: rev25 to rev30 at
 https://davidwise01.github.io/claude-geometria/.
 
 ## The law (fixed since v0+12)
@@ -28,15 +28,21 @@ The brief "4 quads, 3 sectors, 2 cells, 1 automata" was read as 4 x 3 x 2 x 1 = 
 | v0+15 | "Life takes HighLife's ground" — 0.6% does; 89.1% goes empty | DEAD (97) |
 | v0+15 | Day&Night wins 48 of 48 on the 3-torus under all three matchings | LIT |
 | v0+16 | "solo strength explains Day&Night in 3D" — alone, solo densities name the wrong winner in 3D and 4D | DEAD (98) |
-| v0+16 | Day&Night owns 3D through its SURVIVAL set (with Life's S it wins 0 of 48; with Life's B, 48 of 48) | LIT |
+| v0+16 | Day&Night owns 3D through its SURVIVAL set (with Life's S it wins 0 of 48; with Life's B, 48 of 48) | LIT (3D only) |
 | v0+16 | the retention gap is two-thirds composition: HighLife's own per-class rates on Life's mix of shapes give 16.6% (actual 10.3%, Life 19.7%) | LIT |
-| v0+16 | persistence with a tie-break at the cap ranks all 19 rules (18 distinct); evolution under it | see rev29 |
+| v0+16 | persistence with a tie-break at the cap ranks 18 of 19; evolution under it adds survival and birth digits (S0, S5, S6, S7 in all three lineages) | LIT; cells held = area AMBER |
+| v0+17 | "survival wins" as a general law — on the 2-torus the same cut gives the opposite: with Life's S Day&Night wins 46 of 48, with Life's B 0 | DEAD (99) |
+| v0+17 | Day&Night wins 2D by its births and 3D by its survival; why the mechanism flips is not measured | LIT / OPEN |
+| v0+17 | every oscillator in the open-space census is a blinker (period 2); the identical blinker keeps 45% for Life, about 31% for HighLife: its neighbourhood, not its shape | LIT |
+| v0+17 | extinction-only persistence (cap 3000), two declared arenas: 18 of 19 rank below the cap, but B3/S234 is never killed in either, so the gate refused and the evolution was not run | AMBER (honest stop) |
 
 ## How the instruments were kept honest
 Every lamp has a known-bad input that must fail: a biased tie rule (ca-compete), a zero-neighbour birth (ca-depth),
-a plain labeller that splits a seam block (ca-sweep), the old 12-step loop window (ca-match).
+a plain labeller that splits a seam block (ca-sweep), the old 12-step loop window (ca-match), a fake tombstone
+citation (ca-record), a HighLife that births on 2 (ca-close).
 Every page replays the engine in the browser and checks its numbers against the files.
 
 ## What the record cannot see
 Other neighbourhoods; other board sizes beyond one per dimension; any rule outside the four and their one-digit
-mutants; why Day&Night's high-count survival band wins in 3D but not in 2D.
+mutants; why Day&Night wins by birth in 2D and by survival in 3D; why B3/S234 cannot be killed by Day&Night; what in
+a blinker's neighbourhood decides whether it lives.

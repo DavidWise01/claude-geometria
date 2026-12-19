@@ -240,4 +240,16 @@ theorem kept_totals : 1267 + 377 + 5 + 407 + 217 = 2273 ∧ 635 + 105 + 3 + 523 
 /-- lamps: 31 + ca-record -/
 theorem lamps_v0_16 : 31 + 1 = 32 := by decide
 
+/-! ## v0+17 — the cut flips, the blinker's neighbours, the gate that refused (thread closed) -/
+/-- the 2D cut: with Life's survival set Day&Night wins 46 of 48 (base 23); with Life's births 0 -/
+theorem dn2d_flip : 46 > 23 ∧ 0 < 46 := by decide
+/-- a blinker: no empty cell next to it has 6 live neighbours (at most 3 live cells exist), so B6 never fires -/
+theorem blinker_no_b6 : 3 < 6 := by decide
+/-- the same blinker keeps 203 of 447 and 174 of 384 cells under Life, 48 of 180 and 51 of 141 under HighLife -/
+theorem blinker_gap : (203 + 174) * (180 + 141) > (48 + 51) * (447 + 384) := by decide
+/-- oscillators add back to v0+16: 447 + 384 + 8 = 839 and 180 + 141 + 6 + 6 = 333 -/
+theorem osc_totals : 447 + 384 + 8 = 839 ∧ 180 + 141 + 6 + 6 = 333 := by decide
+/-- lamps: 32 + ca-close -/
+theorem lamps_v0_17 : 32 + 1 = 33 := by decide
+
 end Torus

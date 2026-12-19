@@ -1,0 +1,7 @@
+WHAT IT WAS   v0+16's mechanism read as a law: "Day&Night owns the board through its survival set, not its births".
+KILLED BY     automata/dn2d.py: the same cut on the 2-torus (144^2, 48 games, the v0+14 seeds). With Life's survival
+              set Day&Night wins 46 of 48 (base 23); with Life's birth set it wins 0 of 48. In 2D its births win it.
+CAUSE         The v0+16 cut was run in one dimension and its answer was written as a property of the rule.
+REPLACED BY   a per-dimension statement: Day&Night wins 3D by survival and 2D by birth. Why the mechanism flips is
+              not measured.
+WHY IT'S KEPT A mechanism found in one world is a fact about that world until it is tested in another.
