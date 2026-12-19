@@ -310,3 +310,17 @@ TRACK stirring    prediction written first: shear hurts Life most ~~> Life 18 ->
 SCOREBOARD v0+23  caught by a control: the transfer closure (twice), 106 (the flux meter vs H023's reading)
                   · by a person (me): the order-dependent two-ring test, the zero-skipping pass counter
 CANNOT SEE        a repeating leapfrog (needs 128^3 or finer); compressible pressure work; other flow shapes
+
+==== v0+24 · 2026-12-19 · the next four (H028–H030) ===================================================
+TRACK protection  brace-c added as a required check through Chrome ~~> verified by API: 38 required LIT
+TRACK leapfrog    128^3, Re 480, core 1.2, 3,000 steps (765 s) ~~> rings_run's own counter said 0 passes (it skips
+                  flips through an exact 0, known since v0+23) ~~> boundary2 recount: one pass at 475-525 LIT ~~> both
+                  rings survive at 75-90% LIT ~~> roles swap, second approach starts LIT ~~> second pass DEAD (one ring
+                  by 1025) ~~> absorbed or dissipated AMBER
+TRACK boundary    gaps 8 and 9 ~~> both merge (200, 320) ~~> switch between 9 and 10 LIT
+TRACK two waves   predictions written first ~~> (a) equal shear within 3 wins DEAD by one (gaps 4,2,2; tombstone 107)
+                  ~~> (b) same speed hurts at least as much LIT (a tie, 3 and 3) ~~> Day&Night loses ground at a gentle
+                  two-wave stir [nobody asked]
+SCOREBOARD v0+24  caught by a control: the pass recount (boundary2 vs the runner's counter), prediction (a) by its own
+                  written threshold · by a person (me): none new
+CANNOT SEE        how the second ring went (peak tracker only); whether a finer board completes the second pass

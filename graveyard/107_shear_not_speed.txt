@@ -1,0 +1,10 @@
+WHAT IT WAS   H030's prediction (a), written before running: in the stirred tournament Life's wins follow how hard the
+              board is torn (the shear), not how fast it moves; two waves at half speed (same shear as one wave at full
+              speed) would land within 3 wins of one wave, at each of the three stirring strengths.
+KILLED BY     the run itself: gaps of 4, 2, 2 wins. At the weakest stirring two waves left Life 14 wins against one
+              wave's 10.
+CAUSE         at weak stirring the shape matters as well as the shear: two waves move half as many rows per step at the
+              same shear, so fewer still selves are torn per step. The prediction held at the two stronger strengths.
+REPLACED BY   "Life follows the shear at strong stirring (within 2 wins); at weak stirring the flow shape matters too."
+              Measured, LIT, on this one board, this one pair of shapes.
+WHY IT'S KEPT A prediction written down first can fail by one game, and then it has failed. The threshold was mine.

@@ -340,4 +340,17 @@ theorem life_stirred : 10 ≤ 10 ∧ 3 ≤ 10 ∧ 6 ≤ 10 ∧ 10 < 18 := by dec
 /-- lamps: 37 + brace-c -/
 theorem lamps_v0_23 : 37 + 1 = 38 := by decide
 
+/-! ## v0+24 — the second approach, the boundary located, two waves (H028–H030) -/
+/-- H029 · the merge/pass switch lies between neighbouring whole gaps: 9 merges, 10 passes -/
+theorem boundary_located : 9 + 1 = 10 ∧ 7 < 8 ∧ 8 < 9 := by decide
+/-- H029 · merges come later as the gap widens: steps 120 < 200 < 320 -/
+theorem merge_later : 120 < 200 ∧ 200 < 320 := by decide
+/-- H030 · equal shear: two waves at half speed have the same steepest slope as one wave
+    (slope ∝ U·k; in thousandths of a cell per step: 25·2 = 50·1, 100·2 = 200·1, 250·2 = 500·1) -/
+theorem equal_shear : 25 * 2 = 50 * 1 ∧ 100 * 2 = 200 * 1 ∧ 250 * 2 = 500 * 1 := by decide
+/-- H030 · prediction (a) failed by one: the gaps were 4, 2, 2 against a bound of 3 -/
+theorem pred_a_dead : ¬ (4 ≤ 3) ∧ 2 ≤ 2 := by decide
+/-- lamps unchanged (38); brace-c now required -/
+theorem lamps_v0_24 : 38 = 37 + 1 := by decide
+
 end Torus
