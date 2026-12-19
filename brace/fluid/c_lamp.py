@@ -1,0 +1,18 @@
+# CI lamp brace-c: the C solver is the Python rule, and the energy-transfer meter closes, each with a known-bad.
+import sys, os, numpy as np
+HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE); import lbm, lbmc; from analyze import Analyzer
+n_=0
+def check(c,label):
+    global n_
+    if not c: raise AssertionError(label)
+    n_+=1
+rng=np.random.default_rng(5); N=16; u=0.03*rng.standard_normal((3,N,N,N)); f=lbm.init(u)
+for _ in range(50): f=lbm.step(f,0.7)
+_,up=lbm.moments(f); uc=[x for t,x in lbmc.run(u,0.7,50,50)][-1]; ub=[x for t,x in lbmc.run(u,0.75,50,50)][-1]
+check(np.abs(uc-up).max()<1e-8,'C solver = Python solver after 50 steps (to float32 output rounding)')
+check(np.abs(ub-up).max()>1e-5,'KNOWN-BAD: the C solver at the wrong tau is caught')
+v=lbm.velocity_from_vorticity(lbm.ring_vorticity(16,5,1.5,1,8))+0.01*rng.standard_normal((3,16,16,16)); a=Analyzer(16)
+check(a(v,False)['closure']<1e-12,'skew-symmetric transfer closes exactly on a non-solenoidal field')
+uh=np.fft.fftn(v,axes=(1,2,3)); K=a.K; adv=np.stack([sum(v[j]*np.real(np.fft.ifftn(1j*K[j]*uh[i])) for j in range(3)) for i in range(3)])
+Tadv=-np.real(np.conj(uh)*np.fft.fftn(adv,axes=(1,2,3))).sum(0); check(abs(Tadv.sum())/np.abs(Tadv).sum()>1e-3,'KNOWN-BAD: the advective form does not close on it')
+print({'assertions':n_})

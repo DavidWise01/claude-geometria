@@ -42,6 +42,7 @@ jobs:
           - { id: ca-brace, path: brace/lamp }
           - { id: brace-evidence, path: brace/tools/evidence_lamp }
           - { id: brace-fluid, path: brace/fluid/lamp }
+          - { id: brace-c, path: brace/fluid/c_lamp }
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5

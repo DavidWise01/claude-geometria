@@ -1,0 +1,10 @@
+WHAT IT WAS   H023's reading: "at Re 200 ... no forward cascade is visible", drawn from the small-scale energy share
+              (shells above 6) falling monotonically from 8.9% to 1%.
+KILLED BY     H026, the scale-by-scale transfer Pi(k) in skew-symmetric form (closure to 1e-15): on the same kind of
+              run the flux toward small scales is positive at 82-95% of samples and scales, and peaks just before the
+              rings thread (96^3: step 200 vs threading at 280-320; gap 10: step 280 vs 320).
+CAUSE         A falling share was read as no transfer. Energy does flow to small scales; viscosity removes it there
+              faster than it arrives, so it never accumulates.
+REPLACED BY   forward transfer present, dissipated as fast as delivered. H023's measured identity (the share never
+              rises) stands; only its interpretation dies. H023 is frozen and left as written.
+WHY IT'S KEPT A stock that never grows says nothing about the flow through it. Measure the flow.

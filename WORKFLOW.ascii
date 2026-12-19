@@ -295,3 +295,18 @@ TRACK shells      small-scale share 8.9% -> 1%, monotone: no cascade at Re 200 L
 SCOREBOARD v0+22  caught by a control: 105 (the stricter detector), the dR misread (the headless identity check)
                   · by a person (me): the -5 plateau sitting exactly on the mask width
 CANNOT SEE        a real leapfrog cycle (needs thinner cores / higher Re / a finer grid); turbulence; Mach > 0.17
+
+==== v0+23 · 2026-12-19 · the four after H023 (H024–H027) ============================================
+TRACK solver      D3Q19 ported to C + OpenMP ~~> equals Python to 2e-10, wrong tau caught LIT ~~> 96^3 at 0.07 s/step
+TRACK leapfrog    96^3, Re 480, core 1.5: ~~> tracker's two-ring test was order-dependent (passed trivially after a
+                  swap) ~~> fixed to weaker/stronger ~~> one pass-through at 280-320 LIT ~~> threader fades ~~> repeat
+                  not reached AMBER
+TRACK boundary    gaps 7/10/14 at Re 200 ~~> pass counter skipped flips through an exact 0 and missed all ~~> fixed
+                  ~~> 7 merges, 10 and 14 pass once LIT
+TRACK flux        advective transfer closed only to 54% (N6) ~~> skew-symmetric ~~> still 9%: corner shells above N/2
+                  dropped ~~> all shells: 1e-15 LIT ~~> forward flux 82-95% LIT ~~> H023's "no cascade" DEAD (106)
+TRACK stirring    prediction written first: shear hurts Life most ~~> Life 18 -> 10/3/6 LIT ~~> lone survivors appear
+                  under stirring (0 of 960 on a still board) LIT
+SCOREBOARD v0+23  caught by a control: the transfer closure (twice), 106 (the flux meter vs H023's reading)
+                  · by a person (me): the order-dependent two-ring test, the zero-skipping pass counter
+CANNOT SEE        a repeating leapfrog (needs 128^3 or finer); compressible pressure work; other flow shapes

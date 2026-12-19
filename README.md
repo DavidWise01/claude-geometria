@@ -340,3 +340,11 @@ Two coaxial vortex rings on a 64³ torus, read in Jacobi coordinates (the pair's
 space (energy = ½‖u‖²): [H021](docs/h021-leapfrog-jacobi.html) · [H022](docs/h022-hilbert-balance.html) ·
 [H023](docs/h023-fourier-shells.html). The energy identity dE/dt = −ν‖ω‖² holds to 1% on average; at Reynolds number
 200 the rings merge rather than leapfrog (a first reading of a leapfrog was the detector's own mask edge: tombstone 105).
+
+## v0+23 — pass-through, merge boundary, energy flux, the stirred tournament (H024–H027)
+
+[H024](docs/h024-pass-through.html) · [H025](docs/h025-merge-boundary.html) · [H026](docs/h026-energy-flux.html) ·
+[H027](docs/h027-stirred-tournament.html). A C port of the lattice fluid (equal to the Python one to 2e-10) reached a
+96³ board: the rear ring threads the front once, then fades. The merge/pass boundary lies between gaps 7 and 10.
+The energy flux toward small scales is on nearly all the time (tombstone 106 retires H023's "no cascade").
+Stirring the four-rule board with a Kolmogorov flow costs Life most of its wins. New lamp `brace-c`.
