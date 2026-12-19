@@ -120,3 +120,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H034 — What Decides a Pass](../docs/h034-what-decides-a-pass.html) · 13 approaches: no 4-cell rule (tombstone 109); first crossings always 0.5–0.6 R ahead, failed second approaches 0.125 R; the 160³ run gated out
 - [H035 — The Swallow in the Flux](../docs/h035-swallow-in-the-flux.html) · the ring-scale flux turns from backward to forward at the swallow; my "largest jump" prediction died on its wording (tombstone 110)
 - [H032](../docs/h032-where-it-went.html) gains an appended v0+1 zoomed drawing (z 55–85)
+
+## v0+27 · the cutoff below one cell, a stronger ring behind, the flip to 25 steps (H036–H038)
+- [H036 — The Cutoff, Below One Cell](../docs/h036-sub-cell-cutoff.html) · swirl-weighted radii: every merge ≤ 4.60 cells ahead, every pass ≥ 4.98; cutoff ≈ 0.48 R
+- [H037 — A Stronger Ring Behind](../docs/h037-unequal-rings.html) · 1.3× rear circulation merges sooner at gap 9 (tombstone 111), passes sooner at gap 12
+- [H038 — The Flip, to 25 Steps](../docs/h038-flux-every-25.html) · ring-scale flux turns forward between 975 and 1,000; one ring left at 1,025
+- [H032](../docs/h032-where-it-went.html) gains a v0+2 flat cut at r = 16: two bumps at step 950
+- `analyze.py` now reports sub-cell ring positions; `rings_run.py` takes a rear-ring circulation ratio and `PI_EVERY`

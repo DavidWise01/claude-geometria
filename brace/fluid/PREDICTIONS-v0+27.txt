@@ -1,0 +1,8 @@
+Written 2026-12-19, before any v0+27 run.
+P1 (H036) With sub-cell (swirl-weighted) ring radii, one threshold in the rear ring's head start at closest approach
+   separates every pass from every merge among the eight 64^3 runs (gaps 7, 8, 9, 10, 12, 14 at Re 200; 9, 10 at Re 300).
+P2 (H037) A rear ring with 1.3x the circulation passes at gap 9, where equal rings merged (it is faster and stretches the
+   front ring wider, so it builds a head start sooner).
+P3 (H037) With the stronger ring ahead after the first pass, a second pass still does not happen at 64^3.
+P4 (H038) With Pi(k) stored every 25 steps, the ring-scale flux (shells 2-4) changes sign within 25 steps of the swallow
+   (the step at which one ring is left).

@@ -33,4 +33,13 @@ class Analyzer:
                 r,z=np.unravel_index(np.argmax(Mc),Mc.shape); v=float(Mc[r,z]); pk.append([float(r),float(z),v if np.isfinite(v) else 0.0])
                 for dz in range(-4,5): Mc[max(0,r-4):r+5,(z+dz)%N]=-np.inf
             out['rings']=pk
+            # v0+27: sub-cell ring positions. For each peak, the swirl-weighted centroid of the cells nearer that peak
+            # (periodic in z) whose swirl is at least half the peak's. Whole-cell peaks could not see the cutoff (109).
+            rr=np.arange(N//2+1)[:,None]; zz=np.arange(N)[None,:]; dz=[((zz-p[1]+N/2)%N-N/2) for p in pk]
+            d2=[(rr-p[0])**2+dz[i]**2 for i,p in enumerate(pk)]; rc=[]
+            for i,p in enumerate(pk):
+                sel=(d2[i]<=d2[1-i])&(M>=0.5*max(p[2],1e-30))&np.isfinite(M)
+                w=np.where(sel,M,0.0); W=w.sum()
+                rc.append([float((w*rr).sum()/W),float((p[1]+(w*dz[i]).sum()/W)%N)] if W>0 and p[2]>0 else [p[0],p[1]])
+            out['rings_c']=rc
         return out

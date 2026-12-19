@@ -1,0 +1,8 @@
+WHAT IT WAS   prediction P2 (v0+27, written before the runs): a rear ring with 1.3x the circulation passes at gap 9,
+              where equal rings merged, because it is faster and stretches the front ring wider sooner.
+KILLED BY     H037: at gap 9 the stronger rear ring merges, and sooner (one ring at step 280 against 320). At gap 12
+              it passes, at step 360-400 against 440-520 for equal rings.
+CAUSE         a stronger rear ring closes the gap faster as well as building its head start faster, and the closing
+              won: at closest approach its head start was 4.43 cells, below the 4.6-5.0 cutoff H036 measured.
+REPLACED BY   the cutoff stands for unequal rings too: the merge sits below it (4.43), the pass above it (5.20).
+WHY IT'S KEPT making a ring stronger makes it faster at both jobs. Which one wins is what the cutoff decides.

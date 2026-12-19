@@ -353,3 +353,18 @@ TRACK H032        zoomed drawing appended as v0+1 (the original block untouched)
 SCOREBOARD v0+26  caught by a control: the cutoff table (two of my predictions killed by their own written test) ·
                   by a person (me): the second-approach window
 CANNOT SEE        radii below one cell, so where exactly passing begins; the flux between the 100-step snapshots
+
+==== v0+27 · 2026-12-19 · the cutoff below one cell, a stronger ring behind, the flip to 25 steps ======
+TRACK predictions written to brace/fluid/PREDICTIONS-v0+27.txt before any run (P1-P4)
+TRACK sub-cell    analyze.py: swirl-weighted ring centroids ~~> a 32^3 smoke test was too short for the balance
+                  step (3 samples), not a fault ~~> 8 reruns at 64^3 repeat the stored runs exactly LIT ~~> P1: merges
+                  <= 4.60, passes >= 4.98 LIT ~~> the 4.6-5.0 cutoff LIT, the half-peak cut AMBER
+TRACK unequal     rear ring 1.3x ~~> P2 gap 9 passes DEAD (merges sooner; tombstone 111) ~~> gap 12 passes sooner LIT
+                  ~~> P3 no second pass LIT ~~> both on the matching side of the cutoff LIT
+TRACK flux        H028 rerun with Pi every 25 steps (242 s) ~~> repeats H028 exactly LIT ~~> P4 flip 975->1000,
+                  one ring at 1025 LIT
+TRACK H032        v0+2 flat cut at r = 16 appended ~~> my draft caption said "one bump after the swallow"; the
+                  numbers showed a fading remnant beside it ~~> caption corrected before shipping
+SCOREBOARD v0+27  caught by a control: none new · by a person (me): the H032 caption, the evidence-file name in the
+                  page builder
+CANNOT SEE        the cutoff at other cores and Reynolds numbers; whether the half-peak cut moves the line
