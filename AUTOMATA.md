@@ -59,3 +59,11 @@ tagged tree.
 | v0+18 | a lone blinker lives the same under Life and HighLife (54.5% vs 57.9%, p 0.84); with 3-5 neighbours, 41.2% vs 0 of 23 (p 2.4e-5) | LIT |
 | v0+18 | "crowding explains the blinker gap" — re-weighted to Life's crowd mix HighLife reaches 22.3%, no closer to 39.9% | DEAD (101) |
 | v0+18 | what the neighbours ARE, not how many, decides; which kinds is not yet measured | OPEN |
+
+## v0+19 · 2026-12-18 · the {brace[box(torroid)]} overlay (rev32)
+| ver | result | stamp |
+|---|---|---|
+| v0+19 | self: Life has the most still selves in a 3×3 box (8; HighLife 6, Morley 5, Day&Night 1) | LIT |
+| v0+19 | time: a torus cell is an angle; only the 28-torus misses whole arcseconds; a period-384 loop is one full turn of the 96-torus | LIT |
+| v0+19 | others: only Day&Night is complement-symmetric; with others counted as not-self it falls 23 → 16 of 48 in 2D | LIT / AMBER |
+| v0+19 | Day&Night's period-16 small self and the 38 long games looping at period 16: not joined | OPEN |

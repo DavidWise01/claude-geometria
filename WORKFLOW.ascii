@@ -234,3 +234,17 @@ TRACK ocho        rev31: a p-value printed as 0.0000238 where the test expected 
 SCOREBOARD v0+18  caught by a control: 101 (the re-weighting) · by a person (me): 100 (the fortress reading, checked
                   before it was written) · the headless run (the number format)
 CANNOT SEE        which neighbours kill a blinker; whether B3/S234 beats the other three rules too
+
+==== v0+19 · 2026-12-18 · {brace[box(torroid)]} ==================================================
+TRACK brief       "the git should be a {brace[box(torroid)]} and how it applies to cellular automata"
+                  ~~> read with the brace tiers (i self · id time · sid others) ~~> built as a nested OVERLAY,
+                  nothing moved (freeze)  AMBER (my choice of form)
+TRACK self        511 patterns x 4 rules alone ~~> still selves Life 8, HighLife 6, Morley 5, Day&Night 1 LIT
+TRACK time        exact fractions ~~> 96: 3°45'00"; 28: 12°51'25 5/7", the only non-whole board LIT ~~> 384 = 360° LIT
+TRACK others      complement test: Day&Night only LIT ~~> law control reproduces v0+14 2D (18/7/23/0) exactly LIT
+                  ~~> others = not self: 18/13/16/0 + 1 tie  LIT counts, AMBER effect (48 games)
+TRACK ocho        rev32: the game drawn live on a real 3D torus (u = column angle, v = row angle)
+TRACK checks      ca-reopen's required-check save hit GitHub's Confirm access; left for the owner's GitHub Mobile tap
+SCOREBOARD v0+19  caught by a control: none needed · by a person (me): the 3x3 box misses larger selves (beehive,
+                  loaf), written into the fence
+CANNOT SEE        whether Day&Night's period-16 self makes the period-16 loops; the others variant in 3D

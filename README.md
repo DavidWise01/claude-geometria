@@ -298,3 +298,17 @@ Lamp `ca-close` (automata/close_lamp.py): the blinker is identical under Life an
 | what around a blinker decides whether it lives | alone, the same under both rules (54.5% vs 57.9%, p 0.84). With 3–5 live neighbours, Life 41.2% (56/136), HighLife 0/23 (p 2.4×10⁻⁵). The number of neighbours does not explain it (re-weighted: 22.3%); what they are must (tombstone 101). | LIT / OPEN |
 
 Lamp `ca-reopen` (automata/reopen_lamp.py): the blinker finder sees straight triples and not an L (a finder that takes any 3 cells is the known-bad); crowd counts on a hand-built board; a block is still under B3/S234.
+
+## v0+19 — {brace[box(torroid)]}: the repo as self, time, others (rev32-1218)
+
+The repo now carries a nested overlay, [brace/](brace/README.md) ⊃ [brace/box/](brace/box/README.md) ⊃
+[brace/box/torroid/](brace/box/torroid/README.md), read with the brace tiers (`i` self · `id` time · `sid` others) and
+applied to the competing automata. Nothing was moved. One new measurement per tier:
+
+| tier | found | stamp |
+|---|---|---|
+| {brace} self | in a 3×3 box, Life has 8 still selves, HighLife 6, Morley 5, Day&Night 1 (but 35 oscillating, periods 2, 4, 16) | LIT |
+| [box] time | a torus cell is an angle: 3°45'00" on the 96-torus; every board lands on whole arcseconds except the 3-torus of side 28 (12°51'25 5/7"); 384 steps = one full turn | LIT |
+| (torroid) others | only Day&Night is complement-symmetric (its not-self behaves as its self); counting others as not-self moves the 2D tournament: Day&Night 23 → 16, HighLife 7 → 13, Life 18 → 18 | LIT counts, AMBER effect |
+
+Lamp `ca-brace` (brace/lamp.py): every link in the three READMEs resolves (a missing one is caught); Day&Night complement-symmetric and Life not (known-bad); exact angle arithmetic; Life's 8 still selves.
