@@ -104,3 +104,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H026 — Energy Flux Between Scales](../docs/h026-energy-flux.html) · Π(k) > 0 at 82–95% of samples, peaking before the threading; transfer closes to 1e-15 (tombstone 106: H023's "no cascade")
 - [H027 — The Stirred Tournament](../docs/h027-stirred-tournament.html) · a Kolmogorov shear cuts Life 18 → 3–10 wins and lifts Day&Night 23 → 25–31; lone survivors appear
 - C solver: [fluid/lbm.c](fluid/lbm.c) (matches Python to 2e-10) · [fluid/analyze.py](fluid/analyze.py) · [fluid/rings_run.py](fluid/rings_run.py) · [fluid/boundary.py](fluid/boundary.py) · [fluid/kolmogorov_ca.py](fluid/kolmogorov_ca.py)
+
+## v0+24 · the next four (H028–H030)
+- [H028 — The Second Approach](../docs/h028-second-pass.html) · 128³, core 1.2: a full pass with both rings surviving (75–90% strength), the roles swap, the second pass begins and ends in one ring
+- [H029 — The Boundary, Located](../docs/h029-boundary-located.html) · gaps 7, 8, 9 merge; 10 and 14 pass: the switch lies between 9 and 10
+- [H030 — Two Waves](../docs/h030-two-waves.html) · a second stirring shape; Life follows the shear at strong stirring, not at weak (tombstone 107)
+- `brace-c` is now a required check (38)

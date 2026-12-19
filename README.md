@@ -348,3 +348,10 @@ space (energy = ½‖u‖²): [H021](docs/h021-leapfrog-jacobi.html) · [H022](d
 96³ board: the rear ring threads the front once, then fades. The merge/pass boundary lies between gaps 7 and 10.
 The energy flux toward small scales is on nearly all the time (tombstone 106 retires H023's "no cascade").
 Stirring the four-rule board with a Kolmogorov flow costs Life most of its wins. New lamp `brace-c`.
+
+## v0+24 — the second approach, the boundary located, two waves (H028–H030)
+
+[H028](docs/h028-second-pass.html) · [H029](docs/h029-boundary-located.html) · [H030](docs/h030-two-waves.html).
+On a 128³ board with thinner cores the rings complete one full pass with both surviving, swap roles, and begin a
+second pass that ends in one ring. The merge/pass switch lies between gaps 9 and 10. A second stirring shape shows
+Life follows the shear at strong stirring but not at weak (tombstone 107). `brace-c` is now required: 38 checks.
