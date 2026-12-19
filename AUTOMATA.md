@@ -46,3 +46,8 @@ Every page replays the engine in the browser and checks its numbers against the 
 Other neighbourhoods; other board sizes beyond one per dimension; any rule outside the four and their one-digit
 mutants; why Day&Night wins by birth in 2D and by survival in 3D; why B3/S234 cannot be killed by Day&Night; what in
 a blinker's neighbourhood decides whether it lives.
+
+## v0+17+1 · 2026-12-18 · the release, as published
+The release was published by the owner as tag `claude-geometria` (title "goemetria") at commit 090b608, the merge that
+closed this thread. The name `automata-v1` used above was the plan; this tag is the release. AUTOMATA.md is in the
+tagged tree.
