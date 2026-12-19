@@ -1,0 +1,10 @@
+WHAT IT WAS   Q3 (v0+28): at the first sample with the axial gap 5 or less, call MERGE if the head start is under 4.6
+              cells x R/10, else PASS; right for at least 12 of 15 approaches.
+KILLED BY     H041: 10 of 15. Wrong at gap 10 and at gap 9 Re 300 (the two closest to the cutoff), on both larger
+              boards' first passes (threshold scaled by R too high: 5.52 and 7.36 against head starts of 4 and 7 at the
+              call), and no call at gap 7 (it merged before the gap reached 5).
+CAUSE         the head start keeps growing after the gap reaches 5, by up to a cell before the crossing; and the
+              cutoff does not scale with R alone (tombstone 112).
+REPLACED BY   what the rule does do: it calls both failed second passes right with a wide margin (head start 2
+              against a threshold of 7.36). Far from the line it works, near the line it does not.
+WHY IT'S KEPT a forecast must be made before the thing it forecasts; made 80 steps early, this one was too early.

@@ -384,4 +384,14 @@ theorem unequal_sides : 4428 < 4603 ∧ 5197 > 4983 := by decide
 /-- H038 · flip between 975 and 1000, one ring at 1025: within one 25-step sample -/
 theorem flip_within : 1025 - 1000 ≤ 25 ∧ 975 < 1000 := by decide
 
+/-! ## v0+28 — a thinner core, the cut, the forecast, a stronger ring at eleven (H039–H042) -/
+/-- H039 · in thousandths of R: core 1.5 passed at 458, below the 460 core-2 rings merged at -/
+theorem thinner_passes_lower : 458 < 460 ∧ 458 < 500 := by decide
+/-- H040 · at cut 0.7 the classes overlap: a merge at 4707 above a pass at 4607 (thousandths of a cell) -/
+theorem cut_overlap : 4707 > 4607 := by decide
+/-- H041 · ten of fifteen is short of twelve -/
+theorem forecast_short : 10 < 12 ∧ 10 + 5 = 15 := by decide
+/-- H042 · the stronger ring at gap 11 lands inside the gap and narrows it: 4603 < 4822 < 4983 -/
+theorem narrowed : 4603 < 4822 ∧ 4822 < 4983 ∧ 4822 - 4603 < 4983 - 4603 := by decide
+
 end Torus

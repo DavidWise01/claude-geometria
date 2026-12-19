@@ -376,3 +376,10 @@ forward; my prediction that it was the run's largest jump failed on its wording 
 Measured to a fraction of a cell, the rear ring's head start separates passes (≥ 4.98 cells) from merges (≤ 4.60).
 A stronger rear ring is faster at both closing the gap and shrinking, and at gap 9 the closing wins (tombstone 111).
 Sampled every 25 steps, the ring-scale energy flux turns forward one sample before the swallowed ring is gone.
+
+## v0+28 — a thinner core, the cut, the forecast, a stronger ring at eleven (H039–H042)
+
+[H039](docs/h039-core-one-and-a-half.html) · [H040](docs/h040-the-cut.html) · [H041](docs/h041-forecast.html) ·
+[H042](docs/h042-stronger-at-eleven.html). Three of four predictions died: the line moves with the core, it depends on
+the cut that defines a ring, and a forecast made at a gap of 5 is right only far from the line (tombstones 112–114).
+The fourth narrowed the line to 4.60–4.82 cells (core 2, half-peak cut).

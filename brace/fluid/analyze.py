@@ -36,10 +36,14 @@ class Analyzer:
             # v0+27: sub-cell ring positions. For each peak, the swirl-weighted centroid of the cells nearer that peak
             # (periodic in z) whose swirl is at least half the peak's. Whole-cell peaks could not see the cutoff (109).
             rr=np.arange(N//2+1)[:,None]; zz=np.arange(N)[None,:]; dz=[((zz-p[1]+N/2)%N-N/2) for p in pk]
-            d2=[(rr-p[0])**2+dz[i]**2 for i,p in enumerate(pk)]; rc=[]
-            for i,p in enumerate(pk):
-                sel=(d2[i]<=d2[1-i])&(M>=0.5*max(p[2],1e-30))&np.isfinite(M)
-                w=np.where(sel,M,0.0); W=w.sum()
-                rc.append([float((w*rr).sum()/W),float((p[1]+(w*dz[i]).sum()/W)%N)] if W>0 and p[2]>0 else [p[0],p[1]])
-            out['rings_c']=rc
+            d2=[(rr-p[0])**2+dz[i]**2 for i,p in enumerate(pk)]
+            def cent(cut):
+                rc=[]
+                for i,p in enumerate(pk):
+                    sel=(d2[i]<=d2[1-i])&(M>=cut*max(p[2],1e-30))&np.isfinite(M)
+                    w=np.where(sel,M,0.0); W=w.sum()
+                    rc.append([float((w*rr).sum()/W),float((p[1]+(w*dz[i]).sum()/W)%N)] if W>0 and p[2]>0 else [p[0],p[1]])
+                return rc
+            out['rings_c']=cent(0.5)
+            out['rings_cuts']={'0.3':cent(0.3),'0.7':cent(0.7)}   # v0+28: is the half-peak cut a choice that matters?
         return out

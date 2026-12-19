@@ -368,3 +368,18 @@ TRACK H032        v0+2 flat cut at r = 16 appended ~~> my draft caption said "on
 SCOREBOARD v0+27  caught by a control: none new · by a person (me): the H032 caption, the evidence-file name in the
                   page builder
 CANNOT SEE        the cutoff at other cores and Reynolds numbers; whether the half-peak cut moves the line
+
+==== v0+28 · 2026-12-19 · a thinner core, the cut, the forecast, a stronger ring at eleven (H039–H042) ===
+TRACK predictions brace/fluid/PREDICTIONS-v0+28.txt written before any run (Q1-Q4)
+TRACK core 1.5    gaps 9-12 (45 s each) ~~> all pass ~~> gap 9 at 0.458 R ~~> Q1 DEAD (tombstone 112) ~~> the
+                  core-1.5 line below 0.458 R, unlocated AMBER
+TRACK cuts        10 short reruns to step 920 (all repeat the full runs exactly LIT) ~~> 0.3 and 0.5 separate LIT
+                  ~~> 0.7 does not ~~> Q2 DEAD (tombstone 113) ~~> "4.6-5.0" demoted to a half-peak measurement
+TRACK forecast    no new compute ~~> 10 of 15 ~~> Q3 DEAD (tombstone 114) ~~> second passes called right LIT
+TRACK gap 11      stronger rear ring passes at 4.82 ~~> inside the gap ~~> Q4 inconclusive by its own rule ~~> line
+                  narrowed to 4.60-4.82 LIT
+SCOREBOARD v0+28  caught by a control: three predictions, each by the threshold written before the run · by a person
+                  (me): none new
+RETRACTED         none of last turn's LIT stamps; H036's cutoff value moves from "the cutoff" to "the cutoff at core 2
+                  with the half-peak cut" (its page already called the cut AMBER)
+CANNOT SEE        the core-1.5 line (needs gap <= 8); whether any choice-free measure of a ring makes the line sharp
