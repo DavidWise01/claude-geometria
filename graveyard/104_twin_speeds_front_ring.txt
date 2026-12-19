@@ -1,0 +1,9 @@
+WHAT IT WAS   my prediction, written into H019 before its data: a co-rotating twin ring behind would speed the front
+              ring up, and the counter-rotating (negated) ring would slow it.
+KILLED BY     brace/fluid/measure_fluid.py h019 (rings 14 apart, +-4 tracking window): alone 0.01671, with the twin
+              0.01616 (slower) while its radius grew 9.92 -> 10.72; with the negation 0.01665 and the radius shrank to
+              9.50. A first run (8 apart, +-7 window) was discarded: the rear ring leaked into the front ring's track.
+CAUSE         The twin's flow at the front ring points outward as well as forward; a wider ring is a slower ring
+              (the start of leapfrogging). The radius, not the speed, carries the effect.
+REPLACED BY   others != not self, measured on the radius: the twin widens the front ring, its negation narrows it.
+WHY IT'S KEPT A prediction written down before the data is the only kind that can die; this one did.

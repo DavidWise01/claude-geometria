@@ -264,3 +264,20 @@ TRACK pages       one generator, ten pages; every identity re-checked in the bro
 SCOREBOARD v0+20  caught by a control: N1 (H003's own count), N2 (H006's git audit), the short ELI5 (headless)
                   · by a person (me): none
 CANNOT SEE        squash merges hide edits inside one pull request; 'cern style' is read from his repo, not stated
+
+==== v0+21 · 2026-12-18 · the brace in 3D, Navier–Stokes (H011–H020) =================================
+TRACK brief       "make it 3d and navier stokish" ~~> read as: the brace series continues as a 3D fluid arc  AMBER
+                  ~~> term flagged: lattice-gas / lattice Boltzmann automaton (a CA whose averages obey NS)
+TRACK self        D3Q19 from first principles; exact moments LIT ~~> nu=(tau-1/2)/3: 0.1% to tau 1, 0.65% at tau 2 LIT
+                  (drafted "0.1% everywhere" corrected before shipping, N5) ~~> tau 0.45 blows up at step 70 LIT
+TRACK time        3D Taylor-Green 1.4% LIT ~~> axis vs diagonal 0.02% LIT ~~> energy monotone LIT
+TRACK rings       H017 Kelvin bare: 27% off DEAD (103) ~~> re-examined: core growth + box backflow, first principles,
+                  1.1% (method AMBER, post hoc) ~~> H018 mirror 2.5e-14 LIT ~~> H019 first run's tracking leaked
+                  (8 apart, +-7 window) ~~> discarded ~~> 14 apart, +-4 ~~> twin speeds front ring DEAD (104) ~~>
+                  twin widens / negation narrows LIT
+TRACK pages       headless found two blind pages (H012, H017 checked stored errors, so the plant broke nothing) ~~>
+                  both now recompute from raw values
+TRACK checks      3 required checks still wait on GitHub's Confirm access; brace-fluid joins them
+SCOREBOARD v0+21  caught by a control: 103 (the bare formula vs the measurement), 104 (written prediction vs run), the
+                  two blind pages (headless), the leaking tracker (start z 22.3, not 24) · by a person (me): N5
+CANNOT SEE        turbulence (Re <= 100 throughout); Mach > 0.12; global regularity of NS is not touched by any of this

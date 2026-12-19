@@ -1,0 +1,1 @@
+{"tg_energy_monotone_decreasing": true, "tg_KE_first_last": [1.6383999999999987, 0.001497340045465415], "knownbad_tau0.45": {"amp_first": 0.010000000000000002, "amp_max": 0.13007315380972923, "blew_up_at_step": 70}, "knownbad_grows": true}

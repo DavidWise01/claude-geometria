@@ -1,0 +1,225 @@
+[
+ {
+  "n": 11,
+  "slug": "nineteen-velocities",
+  "title": "Nineteen Velocities",
+  "tier": "{brace \u00b7 i} \u00b7 sec 1 define self",
+  "eq": "\u03a3w = 1 \u00b7 \u03a3w e = 0 \u00b7 \u03a3w ee = \u03b4/3 \u00b7 \u03a3w eeee isotropic",
+  "start": 40,
+  "file": "h011-nineteen-velocities.html",
+  "ids": [
+   [
+    "the weights sum to exactly 1",
+    true
+   ],
+   [
+    "first moment zero, second moment \u03b4/3",
+    true
+   ],
+   [
+    "fourth moment isotropic (exact fractions)",
+    true
+   ],
+   [
+    "a wrong weight set summing to 1 is NOT isotropic",
+    true
+   ],
+   [
+    "mass conserved to 1e-12 over 300 steps",
+    true
+   ],
+   [
+    "momentum conserved to 1e-12",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 12,
+  "slug": "viscosity",
+  "title": "Viscosity",
+  "tier": "{brace \u00b7 i} \u00b7 sec 2 refine self",
+  "eq": "\u03bd = (\u03c4 \u2212 \u00bd)/3: within 0.1% up to \u03c4 = 1, 0.65% at \u03c4 = 2",
+  "start": 46,
+  "file": "h012-viscosity.html",
+  "ids": [
+   [
+    "six settings of \u03c4 measured",
+    true
+   ],
+   [
+    "measured \u03bd within 0.1% of (\u03c4\u2212\u00bd)/3 for every \u03c4 \u2264 1",
+    true
+   ],
+   [
+    "within 1% at every \u03c4 (0.65% at \u03c4 = 2)",
+    true
+   ],
+   [
+    "\u03bd grows with \u03c4",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 13,
+  "slug": "negative-viscosity",
+  "title": "Negative Viscosity",
+  "tier": "{brace \u00b7 i} \u00b7 sec 3 fine self",
+  "eq": "\u03c4 = \u00bd: no decay \u00b7 \u03c4 = 0.45: blow-up by step 70",
+  "start": 50,
+  "file": "h013-negative-viscosity.html",
+  "ids": [
+   [
+    "at \u03c4 = \u00bd the wave keeps over 99.9% of its amplitude",
+    true
+   ],
+   [
+    "at \u03c4 = 0.45 the wave grows past 10\u00d7 before blowing up",
+    true
+   ],
+   [
+    "\u2026and blows up (step recorded)",
+    true
+   ],
+   [
+    "at \u03c4 = 1 it decays",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 14,
+  "slug": "taylor-green",
+  "title": "Taylor\u2013Green",
+  "tier": "[box \u00b7 id] \u00b7 sec 1 define time related to self",
+  "eq": "energy decays at 6\u03bdk\u00b2, measured in 3D",
+  "start": 54,
+  "file": "h014-taylor-green.html",
+  "ids": [
+   [
+    "energy decay rate within 2% of 6\u03bdk\u00b2",
+    true
+   ],
+   [
+    "energy never increases",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 15,
+  "slug": "isotropy",
+  "title": "Isotropy",
+  "tier": "[box \u00b7 id] \u00b7 sec 2 {{year,month,day[[hour,minute,second((degree,arcminute,arcsecond))]]}}",
+  "eq": "a wave along an axis and one along a diagonal feel the same \u03bd",
+  "start": 56,
+  "file": "h015-isotropy.html",
+  "ids": [
+   [
+    "axis and diagonal agree within 1% of \u03bd",
+    true
+   ],
+   [
+    "both within 1% of (\u03c4\u2212\u00bd)/3",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 16,
+  "slug": "arrow-of-time",
+  "title": "Arrow of Time",
+  "tier": "[box \u00b7 id] \u00b7 sec 3 past lives, present reads, future writes",
+  "eq": "energy only falls \u00b7 the \u03c4 = 0.45 fluid runs time backwards and explodes",
+  "start": 58,
+  "file": "h016-arrow-of-time.html",
+  "ids": [
+   [
+    "energy never increases in the decaying flow",
+    true
+   ],
+   [
+    "the negative-viscosity fluid gains energy (the known-bad makes noise)",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 17,
+  "slug": "vortex-ring",
+  "title": "Vortex Ring",
+  "tier": "(torroid \u00b7 sid) \u00b7 sec 1 self to others",
+  "eq": "Kelvin's bare formula: 27% too fast \u00b7 with core growth and backflow: within 1.1%",
+  "start": 60,
+  "file": "h017-vortex-ring.html",
+  "ids": [
+   [
+    "Kelvin's thin-ring formula alone predicts the speed within 15% (it does not: 27%)",
+    false
+   ],
+   [
+    "with the core spreading (a\u00b2+4\u03bdt) and the box backflow (\u0393\u03c0R\u00b2/L\u00b3), within 2%",
+    true
+   ],
+   [
+    "Mach number below 0.15 (measured 0.12)",
+    true
+   ],
+   [
+    "momentum conserved to 1e-10",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 18,
+  "slug": "ring-and-mirror",
+  "title": "Ring and Mirror",
+  "tier": "(torroid \u00b7 sid) \u00b7 sec 2 receive, deceive (mirror), reflect",
+  "eq": "a ring meets its mirror image and the mirror holds",
+  "start": 64,
+  "file": "h018-ring-and-mirror.html",
+  "ids": [
+   [
+    "mirror symmetry holds to 1e-9 of the flow's size",
+    true
+   ],
+   [
+    "net momentum stays below 1e-10",
+    true
+   ],
+   [
+    "the ring spreads as it meets its image",
+    true
+   ]
+  ]
+ },
+ {
+  "n": 19,
+  "slug": "others-not-self-fluid",
+  "title": "Others \u2260 Not Self (Fluid)",
+  "tier": "(torroid \u00b7 sid) \u00b7 sec 3 others != not self",
+  "eq": "a twin behind widens and slows the ring; its negation narrows it",
+  "start": 67,
+  "file": "h019-others-not-self-fluid.html",
+  "ids": [
+   [
+    "a twin behind speeds the front ring up (my prediction; it does not)",
+    false
+   ],
+   [
+    "a twin behind widens the front ring and slows it",
+    true
+   ],
+   [
+    "its negation behind narrows it",
+    true
+   ],
+   [
+    "others \u2260 not self: the twin widens, the negation narrows",
+    true
+   ]
+  ]
+ }
+]

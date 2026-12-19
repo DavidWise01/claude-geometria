@@ -67,3 +67,27 @@ re-checked in the browser, a planted bad value that must break a claim, a 3D vie
 ## H010 — The Reckoning
 - [Instrument](../docs/h010-the-reckoning.html) · [series index](evidence/pages.json) · [tool](tools/build_reckoning.py)
 - 10 instruments · 39 identities · 38 LIT · 1 DEAD (a recorded break) · 2 corrections
+
+## v0+21 · the fluid arc, H011–H020: the brace in 3D, Navier–Stokes
+A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 lattice Boltzmann on a 3-torus
+([fluid/lbm.py](fluid/lbm.py), measurements [fluid/measure_fluid.py](fluid/measure_fluid.py)).
+## H011 — Nineteen Velocities
+- [Instrument](../docs/h011-nineteen-velocities.html) · [evidence](evidence/h011-lattice.json) · exact isotropic weights; mass and momentum conserved to 1e-13
+## H012 — Viscosity
+- [Instrument](../docs/h012-viscosity.html) · [evidence](evidence/h012-viscosity.json) · ν = (τ−½)/3 within 0.1% up to τ = 1, 0.65% at τ = 2
+## H013 — Negative Viscosity
+- [Instrument](../docs/h013-negative-viscosity.html) · [evidence](evidence/h013-negative.json) · τ = ½ holds still; τ = 0.45 grows 13× and blows up at step 70
+## H014 — Taylor–Green
+- [Instrument](../docs/h014-taylor-green.html) · [evidence](evidence/h014-taylor-green.json) · 3D energy decay at 6νk² within 1.4%
+## H015 — Isotropy
+- [Instrument](../docs/h015-isotropy.html) · [evidence](evidence/h015-isotropy.json) · axis and diagonal waves agree to 0.02%
+## H016 — Arrow of Time
+- [Instrument](../docs/h016-arrow-of-time.html) · [evidence](evidence/h016-arrow.json) · energy only falls; negative viscosity runs it backwards
+## H017 — Vortex Ring
+- [Instrument](../docs/h017-vortex-ring.html) · [evidence](evidence/h017-ring.json) · Kelvin bare: 27% off (tombstone 103); with core growth and backflow: within 1.1%
+## H018 — Ring and Mirror
+- [Instrument](../docs/h018-ring-and-mirror.html) · [evidence](evidence/h018-mirror.json) · head-on twins stay mirror-exact to 2.5e-14; the ring spreads 9.4 → 11.9
+## H019 — Others ≠ Not Self (Fluid)
+- [Instrument](../docs/h019-others-not-self-fluid.html) · [evidence](evidence/h019-others.json) · a twin behind widens the ring, its negation narrows it (tombstone 104)
+## H020 — The Fluid Reckoning
+- [Instrument](../docs/h020-the-fluid-reckoning.html) · [arc index](evidence/pages_fluid.json) · 31 identities, 29 LIT, 2 DEAD, 3 corrections
