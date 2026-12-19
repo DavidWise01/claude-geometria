@@ -1,0 +1,10 @@
+WHAT IT WAS   H035's prediction, written before looking: "the 25-step jump in the largest energy flux at the swallow
+              (step 1,000 -> 1,025) is the largest of the whole run".
+KILLED BY     H035: it ranks 2nd of 120 (x2.35). The 1st is the first step of the run (x16,698), when the flux starts
+              from a field that had no transfer at all.
+CAUSE         I wrote "the whole run" without excluding the start-up, where a ratio from near zero is meaningless.
+              The ruling stands as written: DEAD. Rewriting the claim after seeing the answer would be moving the
+              goalposts.
+REPLACED BY   the stated observation, not a prediction: apart from the start-up step, no 25-step jump is larger.
+              Logged as an observation in the page's text, with no stamp of its own.
+WHY IT'S KEPT a prediction is only as good as its wording. The wording failed, not the physics; both are recorded.

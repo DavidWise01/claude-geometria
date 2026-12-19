@@ -1,0 +1,11 @@
+WHAT IT WAS   my v0+25 recommendation and H034's prediction: "a ring passes if it is at least about 4 cells smaller"
+              at the crossing; every pass >= 4, every merge < 4.
+KILLED BY     H034 over all 13 approaches on record: gap 9 merges with a 5-cell head start at its closest approach,
+              gap 10 passes with 5. Measured in grown core radii it does not separate either (passes from 1.43,
+              merges up to 1.80).
+CAUSE         ring radii are read as whole-cell peak positions, so near the boundary every case reads 4, 5 or 6 and
+              the decision sits inside one cell. A head start that matters at the 1-cell level cannot be measured
+              with a 1-cell ruler.
+REPLACED BY   what does hold: the first crossings all have a head start of 0.5-0.6 of the ring radius, the failed
+              second approaches only 0.125. The cutoff itself is AMBER until radii are measured below one cell.
+WHY IT'S KEPT the number 4 came from eyeballing the 128^3 runs; the board said no as soon as all runs were lined up.

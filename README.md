@@ -362,3 +362,10 @@ Life follows the shear at strong stirring but not at weak (tombstone 107). `brac
 A wider start delays the dance but does not finish it: the second rear ring never gets small enough to thread.
 The vanished ring was absorbed: its circulation moved into the survivor and the total held to 0.2%. The merge/pass
 line stays between gaps 9 and 10 at Reynolds number 300. The runner's pass counter is fixed (tombstone 108).
+
+## v0+26 — what decides a pass, the swallow in the flux (H034–H035)
+
+[H034](docs/h034-what-decides-a-pass.html) · [H035](docs/h035-swallow-in-the-flux.html). Lining up all 13 ring approaches
+kills the "4 cells smaller" rule: the decision sits inside one lattice cell (tombstone 109). Thinner cores do not give a
+bigger head start, so the 160³ run was gated out. At the swallow the ring-scale energy flux turns from backward to
+forward; my prediction that it was the run's largest jump failed on its wording (tombstone 110). H032 gains a zoomed drawing.

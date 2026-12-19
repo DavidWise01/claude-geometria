@@ -115,3 +115,8 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H031 — Twelve Apart](../docs/h031-gap-twelve.html) · 128³ started 12 apart: same story 200–400 steps later; the second pass fails because the new rear ring is only 1–2 cells smaller (8–9 the first time)
 - [H032 — Where the Ring Went](../docs/h032-where-it-went.html) · circulation 0.92 + 0.70 → 1.50 + 0.12, total held: absorbed, not died out
 - [H033 — The Boundary Holds, the Counter Fixed](../docs/h033-boundary-and-counter.html) · Re 300 gives the same 9/10 line; rings_run counts passes through 0 (passes.py, tombstone 108)
+
+## v0+26 · what decides a pass, the swallow in the flux (H034–H035)
+- [H034 — What Decides a Pass](../docs/h034-what-decides-a-pass.html) · 13 approaches: no 4-cell rule (tombstone 109); first crossings always 0.5–0.6 R ahead, failed second approaches 0.125 R; the 160³ run gated out
+- [H035 — The Swallow in the Flux](../docs/h035-swallow-in-the-flux.html) · the ring-scale flux turns from backward to forward at the swallow; my "largest jump" prediction died on its wording (tombstone 110)
+- [H032](../docs/h032-where-it-went.html) gains an appended v0+1 zoomed drawing (z 55–85)
