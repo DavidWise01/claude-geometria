@@ -383,3 +383,10 @@ Sampled every 25 steps, the ring-scale energy flux turns forward one sample befo
 [H042](docs/h042-stronger-at-eleven.html). Three of four predictions died: the line moves with the core, it depends on
 the cut that defines a ring, and a forecast made at a gap of 5 is right only far from the line (tombstones 112–114).
 The fourth narrowed the line to 4.60–4.82 cells (core 2, half-peak cut).
+
+## v0+29 — the thinner core's line, a ruler with no setting, the late call, the line pinned (H043–H046)
+
+[H043](docs/h043-core-15-line.html) · [H044](docs/h044-cut-free.html) · [H045](docs/h045-late-forecast.html) ·
+[H046](docs/h046-line-pinned.html). Core 1.5's outcome boundary is between gaps 8 and 9. Neither way of measuring a
+ring separates every event on record: the half-peak cut fails at core 1.5, the cut-free weighting fails on one core-2
+event. A late forecast is never wrong but cannot call most merges (tombstones 115–116). Line (core 2, half-peak): 4.675–4.822.

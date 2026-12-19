@@ -133,3 +133,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H040 — The Cut Matters](../docs/h040-the-cut.html) · the line exists at cuts 0.3 and 0.5 (≈5.1, ≈4.8 cells) and not at 0.7 (tombstone 113)
 - [H041 — The Forecast](../docs/h041-forecast.html) · called at a gap of 5: 10 of 15; right far from the line, wrong near it (tombstone 114)
 - [H042 — A Stronger Ring at Eleven](../docs/h042-stronger-at-eleven.html) · passes at 4.82: inside the gap, which narrows to 4.60–4.82
+
+## v0+29 · the thinner core's line, a ruler with no setting, the late call, the line pinned (H043–H046)
+- [H043 — The Thinner Core's Line](../docs/h043-core-15-line.html) · core 1.5 merges at 6–8, passes from 9; half-peak inverts there, cut-free separates (tombstone 115)
+- [H044 — A Ruler With No Setting](../docs/h044-cut-free.html) · swirl² weighting separates the ten, broken by the eleventh; half-peak survives all twelve core-2 events
+- [H045 — The Late Call](../docs/h045-late-forecast.html) · called at a gap of 2: never wrong, 10 of 15 called, 4 at the outcome itself (tombstone 116)
+- [H046 — The Line, Pinned Tighter](../docs/h046-line-pinned.html) · two more merges inside the gap: line now 4.675–4.822 cells

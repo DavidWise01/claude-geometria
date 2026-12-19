@@ -19,7 +19,7 @@ ts=np.array([r['t'] for r in rows]); st=np.array([[r['rings'][0][2],r['rings'][1
 za=np.unwrap(np.array([r['rings'][0][1] for r in rows])*2*np.pi/N)*N/(2*np.pi); zb=np.unwrap(np.array([r['rings'][1][1] for r in rows])*2*np.pi/N)*N/(2*np.pi)
 zca=np.unwrap(np.array([r['rc'][0][1] for r in rows])*2*np.pi/N)*N/(2*np.pi); zcb=np.unwrap(np.array([r['rc'][1][1] for r in rows])*2*np.pi/N)*N/(2*np.pi); dZc=zca-zcb; dRc=np.array([r['rc'][0][0]-r['rc'][1][0] for r in rows])
 CUTS={}
-for k in ('0.3','0.7'):
+for k in ('0.3','0.7','w2'):
     a_=np.unwrap(np.array([r['rcs'][k][0][1] for r in rows])*2*np.pi/N)*N/(2*np.pi); b_=np.unwrap(np.array([r['rcs'][k][1][1] for r in rows])*2*np.pi/N)*N/(2*np.pi)
     CUTS[k]={'dZc':(a_-b_).round(3).tolist(),'dRc':np.array([r['rcs'][k][0][0]-r['rcs'][k][1][0] for r in rows]).round(3).tolist()}
 ra=np.array([r['rings'][0][0] for r in rows]); rb=np.array([r['rings'][1][0] for r in rows]); dZ=za-zb; dR=ra-rb

@@ -46,4 +46,11 @@ class Analyzer:
                 return rc
             out['rings_c']=cent(0.5)
             out['rings_cuts']={'0.3':cent(0.3),'0.7':cent(0.7)}   # v0+28: is the half-peak cut a choice that matters?
+            # v0+29: no cut at all. Each ring is weighted by its swirl SQUARED over every positive cell nearer its peak
+            # (its whole half-plane share), so there is no threshold to choose.
+            w2=[]
+            for i,p in enumerate(pk):
+                sel=(d2[i]<=d2[1-i])&(M>0)&np.isfinite(M); w=np.where(sel,M,0.0)**2; W=w.sum()
+                w2.append([float((w*rr).sum()/W),float((p[1]+(w*dz[i]).sum()/W)%N)] if W>0 and p[2]>0 else [p[0],p[1]])
+            out['rings_cuts']['w2']=w2
         return out
