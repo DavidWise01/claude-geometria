@@ -67,3 +67,10 @@ tagged tree.
 | v0+19 | time: a torus cell is an angle; only the 28-torus misses whole arcseconds; a period-384 loop is one full turn of the 96-torus | LIT |
 | v0+19 | others: only Day&Night is complement-symmetric; with others counted as not-self it falls 23 → 16 of 48 in 2D | LIT / AMBER |
 | v0+19 | Day&Night's period-16 small self and the 38 long games looping at period 16: not joined | OPEN |
+
+## v0+20 · 2026-12-18 · the brace series built out (H001–H010)
+| ver | result | stamp |
+|---|---|---|
+| v0+20 | Day&Night's period-16 small selves carry the period of all 38 period-16 long games (H004) | LIT |
+| v0+20 | on the 3-torus, Day&Night's wins fall 48 → 9 when each rule counts only its own cells (H009) | LIT |
+| v0+20 | this record was not append-only: 6 lines deleted at v0+17 (H006) | DEAD (102) |

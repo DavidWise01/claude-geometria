@@ -31,3 +31,7 @@ check(all(abs(r[2][0]-r[2][1])<=0.1*max(r[2]) for r in rows if r[1]==2),'the two
 check(t_join is not None and all(r[1]==1 for r in rows if r[0]>=t_join),'the halves rejoin into one ring and stay one')
 res={'assertions':n_,'grid':'64^3','split_t':t_split,'rejoin_t':t_join,'halves_equal_within':'10%'}
 print(res); json.dump({'rows':rows,'frames':frames},open('/tmp/split64.json','w'))
+# v0+20 (appended): the planted bad input this lamp lacked (found by brace/tools/measure.py h003).
+bad=[list(r) for r in rows]; i=next(j for j,r in enumerate(bad) if t_split<=r[0]<t_join); bad[i][1]=1
+check(not all(r[1]==2 for r in bad if t_split<=r[0]<t_join),'KNOWN-BAD: one sample showing a single ring inside the split window is caught')
+print({'known_bad':'a one-ring sample inside the split window is caught'})

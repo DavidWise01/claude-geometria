@@ -1,0 +1,9 @@
+WHAT IT WAS   the standing claim that the automata record, AUTOMATA.md, is append-only (the house rule: freeze, then
+              append).
+KILLED BY     brace/tools/measure.py h006, from git history: AUTOMATA.md shows 75 lines added and 6 deleted. The six
+              were rows restated in place at v0+17 (the 3D survival row narrowed, the persistence row rewritten, the
+              closing paragraphs extended). Every ocho page and all 38 tombstones were written exactly once;
+              WORKFLOW.ascii and lean/Torus.lean never lost a line.
+CAUSE         Correcting a row felt like keeping the record true; the rule says to append the correction instead.
+REPLACED BY   H006 states the break; the edits stay as they are (undoing them would be a second edit).
+WHY IT'S KEPT A rule is only kept if something checks it. Now something does.
