@@ -1,0 +1,9 @@
+Written 2026-12-20, before any v0+31 run.
+T1 (H051) Across gaps 8.5 to 11 in steps of 0.25 (core 2, Re 200, 10-step sampling), penetration rises with the gap, and
+   the partial zone (penetration between -1 and +1 cells) spans at most 1.0 in starting gap.
+T2 (H052) Sampled every step through closest approach, the five events whose label changed at 10-step sampling keep
+   their 10-step label, and their penetration moves by less than 0.3 cells.
+T3 (H053) At 10-step sampling the switch (first gap with penetration > 0) still moves up with the core: core 1.5 at or
+   below gap 9, core 2 at 10 or below, core 2.5 at 11, in that order (non-decreasing).
+T4 (lamp brace-c) The tracker refuses positions from the first of three lost samples; the known-bad (an unrefused,
+   wrapped 133.7) must be caught. Checked before the runs: 12 assertions pass.

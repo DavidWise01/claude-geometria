@@ -1,0 +1,12 @@
+WHAT IT WAS   T1 (v0+31): across gaps 8.5-11 in quarter steps, penetration rises with the gap, and the partial zone
+              (-1 to +1 cells) spans at most 1.0 in gap. Behind it, H050's picture of a smooth slope.
+KILLED BY     H051: four reversals in eleven steps, and the partial zone spans 1.75 (gaps 9 to 10.75). What the
+              eleven runs show is steps: up to 8.75 the rear ring never reaches the front ring's plane (about -4.6
+              cells); from 9 to 9.75 it reaches the plane and stops (-0.6 to 0); from 10 to 11 it gets barely
+              through (+0.3 to +1.1). The first two transitions are each sharp to a quarter of a cell of gap.
+CAUSE         "how far through" is not one smooth quantity near the line: reaching the plane and crossing it are
+              separate events, each with its own threshold, and between them the value sits within its own
+              measurement scatter (H052: up to 0.47 cells).
+REPLACED BY   three regimes and two thresholds, core 2, Re 200: reach the plane between gaps 8.75 and 9 (head start
+              4.23 | 4.57 cells); cross it between 9.75 and 10 (4.94 | 5.07). AMBER: one board, one Reynolds number.
+WHY IT'S KEPT last turn I called it a slope; finer gaps show two steps and a flat between.

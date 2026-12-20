@@ -21,4 +21,11 @@ check(len(threads(tt,dz,tw))==1,'a pass sampled through an exact 0 is counted on
 check(old_counter(dz,tw)==0,'KNOWN-BAD: the old counter misses it')
 check(len(threads(tt,dz,[True]*3+[False]*5))==0,'no pass is counted once a ring is gone')
 check(len(threads(tt,[8,6,4,3,3,4,6,8],tw))==0,'an approach that turns back is not a pass')
+from passes import refuse_from, refused
+two=[True,True,False,False,False,True,True]; zs=[-3.0,-1.0,0.4,2.0,40.0,133.7,135.0]
+stop=refuse_from(two); kept=refused(zs,stop)
+check(stop==2 and kept[:2]==[-3.0,-1.0] and all(v is None for v in kept[2:]),'positions refused from the first of three lost samples')
+check(max(zs)>100,'KNOWN-BAD: without refusal a wrapped position (133.7) is readable')
+check(refuse_from([True,False,False,True,True])==5,'two lost samples then found again is not a loss')
+check(len(threads([0,10,20,30],[2,None,None,-2],[True,True,True,True]))==1,'refused (None) samples are skipped, not counted')
 print({'assertions':n_})

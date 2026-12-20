@@ -145,3 +145,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H048 — What a Ring Carries](../docs/h048-circulation-share.html) · circulation share does not decide (tombstone 118)
 - [H049 — A Fatter Core](../docs/h049-core-two-and-a-half.html) · core 2.5 switches between gaps 10 and 11: one gap per 0.5 of core
 - [H050 — Not a Line: a Band](../docs/h050-the-band.html) · the reckoning of H036–H049
+
+## v0+31 · steps, not a slope (H051–H054)
+- [H051 — Steps, Not a Slope](../docs/h051-quarter-gaps.html) · gaps 8.5–11 by quarters: never reaches (≤ 8.75), reaches and stops (9–9.75), barely through (≥ 10) (tombstone 119)
+- [H052 — Every Step](../docs/h052-every-step.html) · near-line values move up to 0.47 cells; one label flips back (tombstone 120)
+- [H053 — The Cores, by Crossing](../docs/h053-core-switches.html) · order kept (1.5 at 9, 2 at 10, 2.5 above 11); H049/H050 step size retracted (tombstone 121)
+- [H054 — The Tracker Refuses](../docs/h054-tracker-refuses.html) · no position after three lost samples; known-bad in lamp brace-c

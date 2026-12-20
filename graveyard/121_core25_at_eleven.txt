@@ -1,0 +1,9 @@
+WHAT IT WAS   T3 (v0+31): at 10-step sampling the switch still moves up with the core, with core 2.5 switching at gap
+              11 (H049's 40-step result).
+KILLED BY     H053: at core 2.5 neither gap 10 (-0.39) nor gap 11 (-0.98) crosses the plane, though the whole-cell
+              label calls both passes. The order of the cores holds (1.5: 9, 2: 10, 2.5: above 11).
+CAUSE         H049's labels came from whole-cell peaks every 40 steps; the sub-cell centres never crossed.
+REPLACED BY   switch by sub-cell crossing: core 1.5 between gaps 8 and 9, core 2 between 9.75 and 10, core 2.5 above 11.
+              RETRACTED to AMBER: H049 "between 10 and 11", H050 "one gap per 0.5 of core" (the order is kept, the
+              step size is not known).
+WHY IT'S KEPT a label that two different rulers disagree on is not yet a result.

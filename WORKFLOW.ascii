@@ -411,3 +411,18 @@ RETRACTED         H046 "line pinned to 4.675-4.822" LIT -> AMBER; H042 narrowing
 SCOREBOARD v0+30  caught by a control: S1, S2 by their written thresholds; the label change by resampling · by a
                   person (me): the 133.7-cell wrap; a hard-coded "false" identity in H050 replaced by a computed one
 CANNOT SEE        the band's width in cells (needs many gaps at 10-step sampling); anything above one board size
+
+==== v0+31 · 2026-12-20 · steps, not a slope (H051–H054) ==============================================
+TRACK predictions brace/fluid/PREDICTIONS-v0+31.txt written before any run (T1-T4)
+TRACK tracker     passes.refuse_from / refused; rings_run stores null after 3 lost samples; SAMPLE_WINDOW for every-
+                  step windows ~~> lamp brace-c 12 assertions incl. the 133.7 known-bad LIT (T4)
+TRACK quarters    11 gaps 8.5-11 (about 27 s each) ~~> T1 DEAD (tombstone 119) ~~> two quarter-gap steps and a flat
+                  between LIT ~~> whole-cell label disagrees with sub-cell crossing at 9-9.75 [nobody asked]
+TRACK every step  5 windows ~~> T2 DEAD (tombstone 120) ~~> about +/-0.5 cells near the plane LIT
+TRACK cores       4 runs ~~> core 2.5 crosses at neither 10 nor 11 ~~> T3 DEAD (tombstone 121) ~~> order kept LIT
+RETRACTED         H049 "core 2.5 between 10 and 11" LIT -> AMBER; H050 "one gap per 0.5 of core" LIT -> AMBER;
+                  H050's "smooth slope" reading superseded by H051 (H050 kept as written)
+SCOREBOARD v0+31  caught by a control: T1, T2, T3 by their written thresholds; the lamp's known-bad · by a person
+                  (me): a drawing window that ran into refused samples (TypeError on null; window shortened)
+CANNOT SEE        the steps on another board size; whether the flat between them is a real regime or the ruler's
+                  half-cell blur
