@@ -5,3 +5,10 @@ D3  Re 300 (tau 0.51), 96^3, gap 8.5. Thin model (SMOOTH=0): 283.30 (its Re 200:
     and earlier than 96^3's Re 200 time (272.47) by 0 to 6 steps (the model: 1.8).
 D1  (appended below with the thick-core model's code, before that model is run)
 D4  (ring order) appended with the check.
+D1  (written after thick_model.py's thin limit was checked: C -> 0.5597 at a/R = 0.005 against 0.558, and before the
+    two-ring thick model is run.) The thick-core model: self-speed from the measured C(a/R) table (C rises from 0.56 to
+    1.17 as a/R goes to 0.8, so a fat ring is SLOWER), mutual velocity averaged over both Gaussian cores (8x8 each),
+    impulse-centroid motion, nothing fitted. Pass: crossing within 1.5% of 128^3 at gaps 14 (726.42) and 16 (947.27).
+    My expectation: it fails, and is later than the thin model, because the fat self-speed is slower. Sealed anyway.
+D4  ring order: every evidence file with radii lists the front ring first after ringorder.front_first, and a known
+    swapped input is reordered (it must not pass unchanged).
