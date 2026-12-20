@@ -1,0 +1,10 @@
+WHAT IT WAS   D1 (v0+40): the thin-ring formula is the cause of the lateness; a model whose cores are full Gaussians
+              (self-speed measured on a fine staggered grid, mutual field averaged over both cores, impulse-centroid
+              motion, nothing fitted) lands within 1.5% at gaps 14 and 16.
+KILLED BY     H086: 23% and 33% late. Both halves push the same way: fat self-speed alone 16-22% late, fat mutual field
+              alone 6-9% late. I expected it to fail and sealed it anyway.
+CAUSE         a fat round core moves slower than a thin one (C rises from 0.56 to 1.17 as a/R goes to 0.8). The lattice
+              rings are faster than even the thin model, so fat round cores are the wrong picture.
+REPLACED BY   H087: the cores are oval, and radially THINNER than diffusion alone gives.
+WHY IT'S KEPT on the way it caught two of my own construction errors (dropped self-terms: thin limit 1.9; missing
+              impulse term: thin limit 1.559, one unit off). Fixed, its thin limit is 0.5597 against 0.558.

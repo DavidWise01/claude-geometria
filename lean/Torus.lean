@@ -507,4 +507,16 @@ theorem radii_not_it : 288 > 150 := by decide
 /-- H085 · one Kelvin constant does not fit: the fitted constants span 0.4011 − (−0.0112) = 0.4123 > 0.05 (ten-thousandths) -/
 theorem constant_drifts : 4011 + 112 > 500 := by decide
 
+/-! ## v0+40 — the cores are oval (H086–H089) -/
+/-- H086 · thin limit of the thick construction: 0.5597 against 0.558, within 0.005 (ten-thousandths) -/
+theorem thin_limit_checks : 5597 - 5580 ≤ 50 := by decide
+/-- H086 · D1 DEAD: thick cores at gap 16 are 1260.42 against 947.27, more than 1.5% late (hundredths) -/
+theorem fat_is_slow : (126042 - 94727) * 1000 > 15 * 94727 := by decide
+/-- H087 · driven by measured radii and radial cores: 950.61 against 948.47 at gap 16, within 0.5% (AMBER) -/
+theorem oval_close : (95061 - 94847) * 200 ≤ 94847 := by decide
+/-- H088 · D3 DEAD: 267.30 is more than 5% below 283.30 -/
+theorem re300_85_miss : (28330 - 26730) * 20 > 28330 := by decide
+/-- H089 · ring order: swapping twice is the identity, so a reordered file is never swapped back -/
+theorem swap_swap (a b : Nat) : (b, a).swap = (a, b) := rfl
+
 end Torus

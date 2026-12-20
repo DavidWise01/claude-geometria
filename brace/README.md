@@ -182,6 +182,12 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+40 · the cores are oval (H086–H089)
+- [H086 — Fat Round Cores Are Slower](../docs/h086-thick-cores.html) · thick-core model 23–33% late (tombstone 144)
+- [H087 — The Cores Are Oval](../docs/h087-oval-cores.html) · measured radial core size closes the gap to 0.2% (AMBER); stretching DEAD (tombstone 145)
+- [H088 — Reynolds Number 300 at Gap 8.5](../docs/h088-reynolds-300-gap-85.html) · −5.65%, just outside 5% (tombstone 146)
+- [H089 — No Line Holds; The Front Ring First](../docs/h089-160-line-ring-order.html) · 160³ crosses at 5 (tombstone 147); ring-order gate
+
 ## v0+39 · three grids, a line found, Re 300, the lateness hunted (H082–H085)
 - [H082 — The Far End on a Third Grid](../docs/h082-160-far-curve.html) · 160³ within 5 steps of 128³ at gaps 14, 16
 - [H083 — Where 128³ Merges](../docs/h083-128-merges.html) · merges at 4 and 5; line 5|5.5

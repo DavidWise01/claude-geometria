@@ -1,0 +1,6 @@
+WHAT IT WAS   D2 (v0+40): 160^3 merges at gap 5 and crosses at 5.5, so the merge line has settled at 5|5.5.
+KILLED BY     H089: 160^3 crosses at gap 5 (closest approach 0.02 cells) and at 5.5.
+CAUSE         the line moved a fourth time: 64^3 7|8, 96^3 5.5|6, 128^3 5|5.5, 160^3 below 5. Each grid lets the rings
+              through from closer, and the passes get narrower (0.02 cells at the edge).
+REPLACED BY   at Reynolds number 200 no merge line has held on any grid; read as a grid property (AMBER) until one does.
+WHY IT'S KEPT the shrinking moves (1.75, 0.5) looked like settling. One more grid said otherwise.
