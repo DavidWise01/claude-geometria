@@ -423,3 +423,11 @@ Resolved (96³) rings always reach the front ring and switch to crossing between
 until scaled); 128³ shows 96³ is not yet converged at the larger gap. A one-sample loss could splice two rings into one
 penetration; the strict window changes 14 of 39 stored values (tombstones 125–127). **Standing rule: no threshold is
 stamped LIT unless it survived a scale-up**, checked on every page by the headless gate.
+
+## v0+34 — the blink (H063–H066)
+
+[H063](docs/h063-grid-160.html) · [H064](docs/h064-every-step-strict.html) · [H065](docs/h065-switch-through-rule.html) ·
+[H066](docs/h066-the-blink.html). The "one ring" dropouts were the ring detector going blind: two rings closer than its
+fixed 4-cell mask count as one. Last turn's strict window over-corrected 8 of 14 values (restored); H059's "it's the
+cells" goes back to AMBER; every penetration compared across grids is AMBER until the detector scales with the ring.
+Four grids at gap 10 have not settled; the first threshold tested under the scale rule failed it (tombstones 128–131).

@@ -1,0 +1,7 @@
+WHAT IT WAS   W2 (v0+34): with the strict window, H052's every-step windows agree with the 10-step values within 0.3 cells.
+KILLED BY     H064: gap 9.5 differs by 0.42, the stronger ring at gap 9 by 0.47 and changes regime (cross at 10-step,
+              reach every step). Three of five agree to 0.05.
+CAUSE         the half-cell scatter near the plane is not a window effect; and H066 locates its source: the detector
+              loses one ring inside 4 cells, so which samples see two rings changes with the sampling.
+REPLACED BY   near-plane values quoted +/- 0.5 cells, as H052 said.
+WHY IT'S KEPT the window was not the noise.

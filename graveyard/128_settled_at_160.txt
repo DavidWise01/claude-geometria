@@ -1,0 +1,6 @@
+WHAT IT WAS   W1 (v0+34): 160^3 at 2.5x gives gap 10 within 0.5 cells of 128^3 (+2.15), so the answer has settled.
+KILLED BY     H063: +2.76. Across four grids gap 10 reads +0.68, +4.18, +2.15, +2.76 (64, 96, 128, 160).
+CAUSE         partly unknown; H066 shows one cause for sure: the ring detector's exclusion mask is 4 cells on every
+              grid, so it hides a different fraction of a ring on each, at exactly the distance where crossing happens.
+REPLACED BY   no grid-converged value; penetration across grids is AMBER until the detector scales with the ring.
+WHY IT'S KEPT four grids and still no settling is a result about the instrument as much as the fluid.
