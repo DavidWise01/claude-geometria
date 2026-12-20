@@ -1,0 +1,7 @@
+WHAT IT WAS   V3 (v0+33): 96^3 is resolved enough; 128^3 at 2x (core 4) matches 96^3 at 1.5x within 0.5 cells
+              after scaling, at unscaled gaps 8.5 and 10.
+KILLED BY     H061: at gap 8.5 it matches (4.35 against 4.05); at gap 10 it does not (2.15 against 4.18, 2.0 apart).
+CAUSE         the answer still changes with grid size at the larger gap: 96^3 is not converged there.
+REPLACED BY   no grid-independent value yet. H060's resolved switch (6.67 | 7.33 unscaled) is AMBER until it
+              survives a scale-up (the v0+33 standing rule).
+WHY IT'S KEPT the grid that showed the 64^3 band was a lattice effect is itself not yet the last grid.

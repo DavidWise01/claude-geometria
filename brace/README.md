@@ -157,3 +157,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H056 — Not Pressed Flat](../docs/h056-flat-stretch-shape.html) · rear core stretched along the axis, as at gap 10 (tombstone 123)
 - [H057 — Fatter Rings, Further Out](../docs/h057-core-25-further.html) · core 2.5 no crossing through 12.5 (tombstone 124)
 - [H058 — The Centres Decide](../docs/h058-centres-decide.html) · pass counter now needs centres to cross; known-bad in lamp brace-c
+
+## v0+33 · Mach or cells; resolved rings; the strict window; the rule (H059–H062)
+- [H059 — Mach or Cells](../docs/h059-mach-or-cells.html) · two-thirds speed changes nothing: the 64³ band comes from a two-cell core (tombstone 125)
+- [H060 — Resolved Rings](../docs/h060-resolved-switch.html) · 96³: always reaches; switch between unscaled 6.67 and 7.33, AMBER until scaled
+- [H061 — Is 96³ Enough?](../docs/h061-128-check.html) · 128³ matches at gap 8.5, not at 10 (tombstone 126)
+- [H062 — The Strict Window, and the Rule](../docs/h062-strict-window.html) · penetration stops at the first lost sample; 14 of 39 values change (tombstone 127); the scale-run rule enforced by the headless gate

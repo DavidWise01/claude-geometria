@@ -1,0 +1,11 @@
+Written 2026-12-20, before any v0+33 run.
+V1 (H059) 64^3, core 2, with the 96^3 runs' velocities (Gamma 2/3, tau 0.51, Re 200; time stretched 1.5x): the two
+   steps survive. Gaps 8.5 never reaches the plane (penetration < -2) and gap 10 crosses (> 0). If so, the cause of the
+   64^3 band is the cell count across the core, not the Mach number.
+V2 (H060) Resolved rings (96^3, R 15, core 3) at scaled gaps 9, 10, 11, 12 (6, 6.67, 7.33, 8 unscaled): at least one
+   merges and at least one crosses, so the switch for resolved rings lies between unscaled gaps 6 and 8.
+V3 (H061) 128^3 at 2x (R 20, core 4) at gaps 17 and 20 (8.5 and 10 unscaled): penetration / 2 matches the 96^3
+   penetration / 1.5 at the same unscaled gap within 0.5 cells.
+V4 (rule) From v0+33 on, a page may stamp a threshold LIT only if it cites a scale run that the threshold survived.
+   The headless gate fails a page that does not; its own known-bad (a synthetic page stamping a threshold with no
+   scale run) must fail.

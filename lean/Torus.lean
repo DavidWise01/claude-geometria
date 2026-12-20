@@ -432,4 +432,14 @@ theorem stretched : 139 > 80 := by decide
 /-- H058 · peaks call 11 passes, centres 4, disagreeing on 7 -/
 theorem counters : 11 - 4 = 7 := by decide
 
+/-! ## v0+33 — Mach or cells, resolved rings, is 96³ enough, the strict window and the rule (H059–H062) -/
+/-- H059 · two-thirds speed at the same Reynolds number: Γ and ν both scale by 2/3, so Γ/ν is unchanged (200 = 200) -/
+theorem same_re : (2 * 300) / 3 = 200 ∧ 300 * 2 / 3 = 200 := by decide
+/-- H060 · resolved switch between unscaled 6667 and 7333 (thousandths): an interval, not a point -/
+theorem resolved_interval : 6667 < 7333 := by decide
+/-- H061 · at gap 10 the grids disagree by more than half a cell: 4181 - 2153 > 500 (thousandths) -/
+theorem not_converged : 4181 - 2153 > 500 := by decide
+/-- H062 · 14 of 39 values changed under the strict window -/
+theorem fourteen_of_39 : 14 < 39 ∧ 39 - 14 = 25 := by decide
+
 end Torus
