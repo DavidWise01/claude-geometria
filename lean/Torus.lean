@@ -504,7 +504,7 @@ theorem line_found : 10 < 11 ∧ 11 < 12 ∧ 12 < 14 ∧ (11 - 10) < (14 - 11) :
 theorem re300 : (53892 - 51982) * 20 ≤ 53892 ∧ 200 ≤ 52618 - 51982 ∧ 52618 - 51982 ≤ 1500 := by decide
 /-- H085 · C4 DEAD: driven by measured radii, gap 16 is still 2.88% late, over 1.5% (basis points) -/
 theorem radii_not_it : 288 > 150 := by decide
-/-- H085 · one Kelvin constant does not fit: fitted constants span 0.40 − (−0.01) > 0.05 (ten-thousandths, shifted by 112) -/
-theorem constant_drifts : (4011 + 112) - (0 + 0) > 500 := by decide
+/-- H085 · one Kelvin constant does not fit: the fitted constants span 0.4011 − (−0.0112) = 0.4123 > 0.05 (ten-thousandths) -/
+theorem constant_drifts : 4011 + 112 > 500 := by decide
 
 end Torus
