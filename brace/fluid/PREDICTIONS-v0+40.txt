@@ -1,0 +1,7 @@
+v0+40 · 2026-12-20 · D2 and D3 written and pushed before their runs start.
+D2  160^3 (core 5) at gaps 5 and 5.5 (64^3 units): 5 merges, 5.5 crosses, so 160^3's line equals 128^3's (5|5.5)
+    and the line has settled. If 5 crosses, it has not.
+D3  Re 300 (tau 0.51), 96^3, gap 8.5. Thin model (SMOOTH=0): 283.30 (its Re 200: 285.11). Measured within 5% of 283.30
+    and earlier than 96^3's Re 200 time (272.47) by 0 to 6 steps (the model: 1.8).
+D1  (appended below with the thick-core model's code, before that model is run)
+D4  (ring order) appended with the check.
