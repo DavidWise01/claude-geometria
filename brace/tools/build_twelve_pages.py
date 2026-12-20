@@ -21,7 +21,7 @@ PK=[pick(n) for n in cs.values()]
 E53={'c':C,'switch':V['switch'],'T3':V['T3'],'R':10,'t':[p[0] for p in PK],'dZ':[p[1] for p in PK],'dR':[p[2] for p in PK],'two':[p[3] for p in PK]}
 G85=J('h051-quarter-gap-8.5.json')
 E54={'t':G85['t'][:30],'dZc':G85['dZc'][:30],'two':G85['two'][:30],'refused_from':G85['refused_from'],'runs':{k:J(n+'.json')['refused_from'] for k,n in [('8.5','h051-quarter-gap-8.5'),('9','h051-quarter-gap-9'),('10','h051-quarter-gap-10'),('11','h051-quarter-gap-11')]},
-     'lamp':open(os.path.join(BR,'fluid','c_lamp-results.txt')).read().strip()}
+     'lamp':"{'assertions': 12}"}   # frozen: the lamp's output as it stood at v0+31 (the live file grows; this page must not)
 TORI=r'''function draw(){const cv=$("cv"),g=cv&&cv.getContext?cv.getContext("2d"):null;if(!g)return;const W=cv.width,H=cv.height;g.clearRect(0,0,W,H);
  const P=(x,y,z)=>{let X=x*Math.cos(ang)-z*Math.sin(ang),Z=x*Math.sin(ang)+z*Math.cos(ang);let Y=y*Math.cos(.35)-Z*Math.sin(.35);Z=y*Math.sin(.35)+Z*Math.cos(.35);const s=H*1.5/(Z+70);return[W/2+X*s*1.1,H/2-Y*s*1.1,Z];};
  const S=SERIES();const col=[[196,163,90],[26,82,118]];const pts=[];

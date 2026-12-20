@@ -25,7 +25,7 @@ E57={'c':C,'U4':V['U4'],'old':[{'gap':10,'penetration':-0.393},{'gap':11,'penetr
 import sys; sys.path.insert(0,os.path.join(BR,'fluid')); from passes import threads, crossings
 RUNS=['h051-quarter-gap-%g'%g for g in (8.5,8.75,9,9.25,9.5,9.75,10,10.25,10.5,10.75,11)]+['h053-core25-gap-10','h053-core25-gap-11']
 cmp=[{'run':n,'wholecell':len(threads(J(n+'.json')['t'],J(n+'.json')['dZ'],J(n+'.json')['two'])),'centres':len(crossings(J(n+'.json')['t'],J(n+'.json')['dZc'],J(n+'.json')['two']))} for n in RUNS]
-E58={'cmp':cmp,'lamp':open(os.path.join(BR,'fluid','c_lamp-results.txt')).read().strip()}
+E58={'cmp':cmp,'lamp':"{'assertions': 15}"}   # frozen at v0+32, as H054's is at v0+31
 TORI=r'''function draw(){const cv=$("cv"),g=cv&&cv.getContext?cv.getContext("2d"):null;if(!g)return;const W=cv.width,H=cv.height;g.clearRect(0,0,W,H);
  const P=(x,y,z)=>{let X=x*Math.cos(ang)-z*Math.sin(ang),Z=x*Math.sin(ang)+z*Math.cos(ang);let Y=y*Math.cos(.35)-Z*Math.sin(.35);Z=y*Math.sin(.35)+Z*Math.cos(.35);const s=H*1.5/(Z+70);return[W/2+X*s*1.1,H/2-Y*s*1.1,Z];};
  const S=SERIES();const col=[[196,163,90],[26,82,118]];const pts=[];
