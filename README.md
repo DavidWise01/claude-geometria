@@ -448,6 +448,16 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+38 — the curve from first principles (H078–H081)
+
+[H078](docs/h078-128-line.html) · [H079](docs/h079-curve-extended.html) · [H080](docs/h080-first-principles.html) · [H081](docs/h081-frozen-pages.html).
+**Two filament rings, Biot–Savart between them and Kelvin's self-speed with a diffusing core predict the crossing time,
+nothing fitted:** the version without core smoothing predicted gaps 14 and 16 (742.8, 982.6) before those runs finished;
+128³ measured 726.4 and 947.3 (−2.2%, −3.6%). The version I specified first (smoothed) missed by 14–18% (tombstone 140).
+96³ and 128³ agree at gaps 14 and 16 within 2.5 steps; the curve goes as gap^2.03 from 12 to 16. 128³ crosses at gaps
+5.5 and 6, so the merge line moved again (tombstone 139). A new required check keeps every published page byte-frozen
+unless an appended block is declared.
+
 ## v0+37 — the crossing curve (H075–H077)
 
 [H075](docs/h075-crossing-curve.html) · [H076](docs/h076-96-line.html) · [H077](docs/h077-every-step-crossing.html).

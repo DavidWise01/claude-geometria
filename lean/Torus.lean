@@ -482,4 +482,17 @@ theorem lines : 7 < 8 ∧ 11 < 12 ∧ 12 < 14 := by decide
 /-- H077 · every-step brackets nest inside the old ones (hundredths): 37000 ≤ 37300 ∧ 37400 ≤ 38000 -/
 theorem nested : 37000 ≤ 37300 ∧ 37400 ≤ 38000 ∧ 36444 ≤ 36711 ∧ 36756 ≤ 37333 := by decide
 
+/-! ## v0+38 — the line keeps moving, the curve extended, from first principles, frozen pages (H078–H081) -/
+/-- H078 · the merge line by grid, in halves of a 64³ cell: 64³ above 14, 96³ above 11, 128³ at or below 11 -/
+theorem line_keeps_moving : 11 < 14 ∧ 11 ≤ 11 := by decide
+/-- H079 · 96³ and 128³ agree within 5 steps at gaps 14 and 16 (hundredths: 72682, 72642; 94976, 94727) -/
+theorem grids_agree_far : 72682 - 72642 ≤ 500 ∧ 94976 - 94727 ≤ 500 := by decide
+/-- H080 · B5: the model's predictions are within 5% (hundredths of a step: 74283 vs 72642, 98258 vs 94727) -/
+theorem predicted_within_five : (74283 - 72642) * 20 ≤ 72642 ∧ (98258 - 94727) * 20 ≤ 94727 := by decide
+/-- H080 · B3 DEAD: the smoothed model missed gap 8.5 by more than 10% (32059 vs 27223) -/
+theorem smoothed_missed : (32059 - 27223) * 10 > 27223 := by decide
+/-- H081 · a page changes only if it is declared: an undeclared change is caught -/
+theorem frozen (changed declared : Bool) (h : changed = true) (d : declared = false) :
+    (changed && !declared) = true := by subst h; subst d; rfl
+
 end Torus
