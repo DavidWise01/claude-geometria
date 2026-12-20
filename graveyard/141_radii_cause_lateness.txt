@@ -1,0 +1,9 @@
+WHAT IT WAS   C4 (v0+39): the model's 2-5% lateness comes from its ring radii; drive it with the measured radii and the
+              crossing lands within 1.5%.
+KILLED BY     H085: with the measured centre radii the model is still 2.0% late (gap 14), 2.9% (gap 16) and 3.0%
+              (96^3, Re 300); its own radii gave 2.3-3.7%. The radii account for under a point.
+CAUSE         the model's rear ring does shrink too far (4.9 against 6.6 cells at gap 16), but correcting it barely moves
+              the crossing. Also found on the way: the detector's ring order is not fixed between runs; my first
+              labelling assumed it was and gave a run that never crossed.
+REPLACED BY   lateness unexplained; next candidate: the cores are not thin (a/R about 0.7 for the rear ring at crossing)
+WHY IT'S KEPT the obvious cause, tested and mostly cleared.

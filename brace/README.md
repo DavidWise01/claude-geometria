@@ -182,6 +182,12 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+39 · three grids, a line found, Re 300, the lateness hunted (H082–H085)
+- [H082 — The Far End on a Third Grid](../docs/h082-160-far-curve.html) · 160³ within 5 steps of 128³ at gaps 14, 16
+- [H083 — Where 128³ Merges](../docs/h083-128-merges.html) · merges at 4 and 5; line 5|5.5
+- [H084 — Reynolds Number 300, Forecast First](../docs/h084-reynolds-300.html) · −3.5% from the sealed forecast; 6.4 steps sooner (forecast 7.1)
+- [H085 — Hunting the Lateness](../docs/h085-lateness.html) · not the radii, not the box copies, not one constant (tombstones 141–143)
+
 ## v0+38 · the curve from first principles (H078–H081)
 - [H078 — The Line Keeps Moving](../docs/h078-128-line.html) · 128³ crosses at 5.5 and 6; lines 7|8, 5.5|6, below 5.5 (tombstone 139)
 - [H079 — The Curve, Extended](../docs/h079-curve-extended.html) · gaps 14, 16: 96³ and 128³ within 2.5 steps; exponent 2.03
