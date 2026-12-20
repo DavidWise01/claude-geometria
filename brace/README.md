@@ -139,3 +139,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H044 — A Ruler With No Setting](../docs/h044-cut-free.html) · swirl² weighting separates the ten, broken by the eleventh; half-peak survives all twelve core-2 events
 - [H045 — The Late Call](../docs/h045-late-forecast.html) · called at a gap of 2: never wrong, 10 of 15 called, 4 at the outcome itself (tombstone 116)
 - [H046 — The Line, Pinned Tighter](../docs/h046-line-pinned.html) · two more merges inside the gap: line now 4.675–4.822 cells
+
+## v0+30 · not a line but a band (H047–H050)
+- [H047 — Looking Four Times as Often](../docs/h047-every-ten-steps.html) · at 10-step sampling 5 of 12 labels change; penetration replaces pass/merge (tombstone 117; H046's line retracted to AMBER)
+- [H048 — What a Ring Carries](../docs/h048-circulation-share.html) · circulation share does not decide (tombstone 118)
+- [H049 — A Fatter Core](../docs/h049-core-two-and-a-half.html) · core 2.5 switches between gaps 10 and 11: one gap per 0.5 of core
+- [H050 — Not a Line: a Band](../docs/h050-the-band.html) · the reckoning of H036–H049

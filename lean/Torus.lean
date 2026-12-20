@@ -404,4 +404,12 @@ theorem late_call : 10 < 13 ∧ 10 - 4 = 6 := by decide
 /-- H046 · the half-peak line now 4675–4822 (narrowed from 4603) -/
 theorem pinned : 4603 < 4675 ∧ 4675 < 4822 := by decide
 
+/-! ## v0+30 — looking four times as often, what a ring carries, a fatter core, not a line but a band (H047–H050) -/
+/-- H047 · five of twelve labels changed when sampled four times as often -/
+theorem labels_moved : 5 ≤ 12 ∧ 40 / 10 = 4 := by decide
+/-- H048 · circulation share: passes from 0.4699 to 0.5485 overlap the merges' 0.5191–0.5231 (ten-thousandths) -/
+theorem share_overlaps : 4699 < 5231 ∧ 5485 > 5191 := by decide
+/-- H049/H050 · the switch moves one gap per half cell of core: core (in tenths) 15, 20, 25 → first passing gap 9, 10, 11 -/
+theorem one_gap_per_half_core : ∀ k : Nat, k < 3 → (9 + k) - 9 = (15 + 5 * k - 15) / 5 := by decide
+
 end Torus

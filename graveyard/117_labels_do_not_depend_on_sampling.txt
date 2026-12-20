@@ -1,0 +1,13 @@
+WHAT IT WAS   S1 (v0+30), and silently every page since H025: that "pass" and "merge" are two outcomes a run either
+              has or has not, so sampling every 40 steps reads them correctly. S1 said that at 10-step sampling the
+              half-peak line stays within 0.2 cells of 4.675-4.822.
+KILLED BY     H047: at 10-step sampling 5 of the 12 core-2 events change label from merge to pass (gap 9, gap 9.5, gap 9
+              at Re 300, the stronger ring at gaps 9 and 10). Measured as a number, near the line the rear ring
+              reaches the front ring's plane, sometimes crosses it by a fraction of a cell, and then they merge.
+CAUSE         near the line the outcome is continuous (how far through it gets), and a yes/no label read from samples
+              depends on where the samples fall. Two of the five "passes" are also whole-cell artifacts: the peak
+              cells swap, the sub-cell centres never cross (penetration -0.56 and -0.51).
+REPLACED BY   penetration (cells past the front ring's plane, sub-cell, while both rings are present), which rises with
+              head start (rank correlation 0.88). RETRACTED to AMBER: H046's "line pinned to 4.675-4.822" and the
+              narrowing in H042, which rest on 40-step labels.
+WHY IT'S KEPT the number I was pinning to two decimals was a label that moved when I looked more often.

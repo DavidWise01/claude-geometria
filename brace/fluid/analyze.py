@@ -53,4 +53,7 @@ class Analyzer:
                 sel=(d2[i]<=d2[1-i])&(M>0)&np.isfinite(M); w=np.where(sel,M,0.0)**2; W=w.sum()
                 w2.append([float((w*rr).sum()/W),float((p[1]+(w*dz[i]).sum()/W)%N)] if W>0 and p[2]>0 else [p[0],p[1]])
             out['rings_cuts']['w2']=w2
+            # v0+30: what each ring carries. Circulation share: the positive swirl summed over the cells nearer each
+            # peak (as H032 measured it), no threshold.
+            out['circ']=[float(np.where((d2[i]<=d2[1-i])&(M>0)&np.isfinite(M),M,0.0).sum()) for i in range(2)]
         return out

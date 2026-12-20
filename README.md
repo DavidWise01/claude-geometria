@@ -390,3 +390,11 @@ The fourth narrowed the line to 4.60–4.82 cells (core 2, half-peak cut).
 [H046](docs/h046-line-pinned.html). Core 1.5's outcome boundary is between gaps 8 and 9. Neither way of measuring a
 ring separates every event on record: the half-peak cut fails at core 1.5, the cut-free weighting fails on one core-2
 event. A late forecast is never wrong but cannot call most merges (tombstones 115–116). Line (core 2, half-peak): 4.675–4.822.
+
+## v0+30 — not a line but a band (H047–H050)
+
+[H047](docs/h047-every-ten-steps.html) · [H048](docs/h048-circulation-share.html) · [H049](docs/h049-core-two-and-a-half.html) ·
+[H050](docs/h050-the-band.html). **There is no sharp pass/merge line.** Near the switch the rear ring gets partway
+through before merging, further the bigger its head start (rank correlation 0.88). The switch moves one gap per 0.5 of
+core; its edges depend on the ruler; its yes/no labels depend on how often you sample (tombstones 117–118).
+H046's "line pinned to 4.675–4.822" is retracted to AMBER.
