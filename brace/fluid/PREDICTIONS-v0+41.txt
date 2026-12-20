@@ -1,0 +1,6 @@
+v0+41 · 2026-12-20 · E3 written and pushed before its run starts.
+E3  Re 300, 96^3, gap 8.5, every lattice step sampled from 540 to 660: the crossing is within 5% of the thin model's
+    283.30 (the v0+40 run, sampled every 20 steps, gave 267.30 with a bracket of 266.7-275.6, i.e. -5.65%). Expected:
+    it stays outside (I read the coarse interpolation as fair), but the threshold is unchanged.
+E1  (appended after the 160^3 gap-12 early third is in hand, before the full run finishes)
+E2  (appended with the oval-core model's code, before that model is run)
