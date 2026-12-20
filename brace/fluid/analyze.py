@@ -6,8 +6,39 @@
 #   transfer conserves energy even for the weakly compressible lattice field (the advective form did not: 54%, N6).
 #   Pi(k) = -sum_{k' <= k} T(k')   (energy flowing from scales larger than k to smaller ones: > 0 is a forward cascade)
 import numpy as np
+def detect(M,mode='basin',share=0.05):
+    """Two ring peaks in the angle-averaged swirl map M[r,z] (z periodic). Candidates: cells above all 8 neighbours.
+    mode='mask4' (to v0+34): the strongest, then the strongest outside +/-4 cells of it. Blind to two rings closer than 4
+    cells, the crossing distance at 64^3 (H066); the 4 is in cells, so it hides a different share of a ring on every grid.
+    mode='basin' (v0+35): every positive cell climbs to the neighbour with the most swirl until it reaches a peak (a
+    watershed); each peak gets the swirl that drains to it. The second ring is the strongest other peak whose basin holds
+    at least `share` (5%, my choice, AMBER) of the largest basin's swirl, so one noisy cell is not a ring. No length in it.
+    (mode='dip', a straight-path valley test, was tried first and missed gap 10's second ring, which sits on a ridge.)"""
+    # exact ties (a plateau of two equal cells) would leave no cell above all its neighbours: break them by a vanishing,
+    # fixed ramp (1e-12 of the peak per cell), so the peak lands on one of the tied cells, the same one every time
+    M=M+np.abs(M).max()*1e-12*np.arange(M.size).reshape(M.shape)/M.size
+    N=M.shape[1]; Mp=np.pad(M,((1,1),(0,0)),constant_values=-np.inf); offs=[(dr,dz) for dr in (-1,0,1) for dz in (-1,0,1)]
+    stack=np.stack([np.roll(Mp,(-dr,-dz),(0,1))[1:-1] for dr,dz in offs])     # value of neighbour (r+dr, z+dz)
+    nb=np.max(np.stack([stack[k] for k,o in enumerate(offs) if o!=(0,0)]),0)
+    Mc=np.where(M>nb,M,-np.inf); fin=lambda v:float(v) if np.isfinite(v) else 0.0
+    r,z=np.unravel_index(np.argmax(Mc),Mc.shape); pk=[[float(r),float(z),fin(Mc[r,z])]]
+    if mode=='mask4':
+        for dz in range(-4,5): Mc[max(0,r-4):r+5,(z+dz)%N]=-np.inf
+        r2,z2=np.unravel_index(np.argmax(Mc),Mc.shape); pk.append([float(r2),float(z2),fin(Mc[r2,z2])]); return pk
+    R=M.shape[0]; best=np.argmax(stack,0); rr,zz=np.mgrid[0:R,0:N]
+    tr=np.clip(rr+np.array([o[0] for o in offs])[best],0,R-1); tz=(zz+np.array([o[1] for o in offs])[best])%N
+    ptr=(tr*N+tz).ravel()
+    for _ in range(int(np.ceil(np.log2(R*N)))+2): ptr=ptr[ptr]                  # pointer jumping to each cell's peak
+    mass=np.bincount(ptr,weights=np.clip(M,0,None).ravel(),minlength=R*N)
+    peaks=[i for i in np.argsort(-M.ravel()) if np.isfinite(Mc.ravel()[i]) and i!=r*N+z]
+    top=mass[r*N+z]
+    for i in peaks:
+        if mass[i]>=share*max(top,mass.max()): pk.append([float(i//N),float(i%N),fin(M.ravel()[i])]); return pk
+    pk.append([pk[0][0],pk[0][1],0.0]); return pk     # no second basin: the second ring is absent (strength 0)
+
 class Analyzer:
-    def __init__(s,N):
+    def __init__(s,N,detector='basin'):
+        s.detector=detector
         s.N=N; k=np.fft.fftfreq(N)*2*np.pi; s.K=np.stack(np.meshgrid(k,k,k,indexing='ij')); K2=(s.K**2).sum(0)
         s.SH=np.rint(np.sqrt(K2)/(2*np.pi/N)).astype(int).ravel(); s.nsh=N//2
         x=np.arange(N)-N/2+0.5; s.X,s.Y=np.meshgrid(x,x,indexing='ij'); s.RR=np.sqrt(s.X**2+s.Y**2); s.RB=np.clip(np.rint(s.RR).astype(int),0,N//2).ravel()
@@ -28,10 +59,7 @@ class Analyzer:
             for z in range(N): M[:,z]=np.bincount(s.RB,weights=wt[:,:,z].ravel(),minlength=N//2+1)
             M/=np.maximum(s.RC,1)[:,None]; Mp=np.pad(M,((1,1),(0,0)),constant_values=-np.inf)
             nb=np.max(np.stack([np.roll(Mp,(dr,dz),(0,1))[1:-1] for dr in (-1,0,1) for dz in (-1,0,1) if (dr,dz)!=(0,0)]),0)
-            Mc=np.where(M>nb,M,-np.inf); pk=[]
-            for _ in range(2):
-                r,z=np.unravel_index(np.argmax(Mc),Mc.shape); v=float(Mc[r,z]); pk.append([float(r),float(z),v if np.isfinite(v) else 0.0])
-                for dz in range(-4,5): Mc[max(0,r-4):r+5,(z+dz)%N]=-np.inf
+            pk=detect(M,s.detector)
             out['rings']=pk
             # v0+27: sub-cell ring positions. For each peak, the swirl-weighted centroid of the cells nearer that peak
             # (periodic in z) whose swirl is at least half the peak's. Whole-cell peaks could not see the cutoff (109).

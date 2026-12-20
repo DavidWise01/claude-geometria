@@ -1,0 +1,8 @@
+Written 2026-12-20, before the v0+35 runs. (The detector was developed and checked on the 9 saved dropout-map frames
+before this file was written: two rings found in 9 of 9, against 4 of 9 for the old detector. That is a development
+check, not a prediction.)
+Y1 (H068) With the basin detector, the six re-measured runs (64^3, 96^3, 128^3 at gaps 8.5 and 10 in 64^3 units) have
+   no one-ring sample before their outcome (the crossing, or the end of the run): the dropouts are gone.
+Y2 (H068) On every grid at gap 8.5 and at gap 10, the basin detector and the old windows' values differ by less than
+   1 cell on 96^3 and 128^3 (where the old mask hid less of the ring), and by more than that somewhere on 64^3.
+Y3 (H069) At gap 10, 160^3 and 128^3 agree within 0.5 cells after scaling back (the detector no longer has a length).

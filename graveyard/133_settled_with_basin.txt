@@ -1,0 +1,7 @@
+WHAT IT WAS   Y3 (v0+35): with a detector that has no length, 160^3 and 128^3 agree at gap 10 within 0.5 cells.
+KILLED BY     H069: +2.76 against +2.15, unchanged from v0+34. The old mask never hid anything on these two grids.
+CAUSE         a genuine dependence on grid size at gap 10, not the detector. Across 64, 96, 128, 160 the basin-detector
+              values are +1.86, +3.22, +2.15, +2.76: no monotone approach.
+REPLACED BY   gap 10's penetration is not converged on any grid run so far; gap 8.5's rises steadily (+1.64, +3.81,
+              +4.35) and may be approaching a value.
+WHY IT'S KEPT fixing the instrument removed one cause of disagreement and showed the one that is left.

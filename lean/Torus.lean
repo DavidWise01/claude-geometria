@@ -451,4 +451,15 @@ theorem masked : (13 - 9 ≤ 4) ∧ (36 - 34 ≤ 4) := by decide
 /-- H066 · 6 of 14 splices; 8 restored -/
 theorem restored : 14 - 6 = 8 := by decide
 
+/-! ## v0+35 — new eyes, re-measured, 160³ with new eyes, what new eyes take back (H067–H070) -/
+/-- H067 · watershed pointer jumping: after k doublings a pointer has followed 2^k steps; ⌈log₂(33·64)⌉ + 2 = 14
+    doublings cover any climb on a 33×64 map (2^14 > 33·64) -/
+theorem jumps_enough : 2 ^ 14 > 33 * 64 := by decide
+/-- H067 · two rings found in 9 of 9 frames against 4 of 9 -/
+theorem nine_of_nine : 9 - 4 = 5 := by decide
+/-- H068 · 64³ gap 8.5 moved from −4.467 to +1.638: by 6.105 cells (thousandths) -/
+theorem moved : 4467 + 1638 = 6105 := by decide
+/-- H069 · 160³ and 128³ at gap 10 still 0.61 apart: 2763 − 2153 > 500 -/
+theorem still_apart : 2763 - 2153 > 500 := by decide
+
 end Torus

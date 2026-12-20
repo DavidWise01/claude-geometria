@@ -169,3 +169,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H064 — H052, Rechecked](../docs/h064-every-step-strict.html) · the half-cell scatter is real (tombstone 129)
 - [H065 — The First Threshold Under the Rule](../docs/h065-switch-through-rule.html) · 96³'s switch fails at 128³; stays AMBER (tombstone 130)
 - [H066 — The Blink](../docs/h066-the-blink.html) · every dropout frame shows two rings: the detector's 4-cell mask hides the second; continuity window replaces the strict one (tombstone 131)
+
+## v0+35 · new eyes (H067–H070)
+- [H067 — New Eyes](../docs/h067-basin-detector.html) · watershed detector, no length: two rings in 9 of 9 saved frames (old 4 of 9); lamp brace-c 19 assertions
+- [H068 — Re-measured](../docs/h068-re-measured.html) · every run crosses on 64³, 96³, 128³ at gaps 8.5 and 10; 64³ gap 8.5: −4.47 → +1.64
+- [H069 — 160³ With New Eyes](../docs/h069-160-new-eyes.html) · gap 10 still not converged (tombstone 133)
+- [H070 — What New Eyes Take Back](../docs/h070-windows-retired.html) · windows retired (132); the 64³ line/band/steps were the old detector (134)

@@ -431,3 +431,11 @@ stamped LIT unless it survived a scale-up**, checked on every page by the headle
 fixed 4-cell mask count as one. Last turn's strict window over-corrected 8 of 14 values (restored); H059's "it's the
 cells" goes back to AMBER; every penetration compared across grids is AMBER until the detector scales with the ring.
 Four grids at gap 10 have not settled; the first threshold tested under the scale rule failed it (tombstones 128–131).
+
+## v0+35 — new eyes (H067–H070)
+
+[H067](docs/h067-basin-detector.html) · [H068](docs/h068-re-measured.html) · [H069](docs/h069-160-new-eyes.html) ·
+[H070](docs/h070-windows-retired.html). **The ring detector is rebuilt with no length in it (a watershed), and with it
+every re-measured run crosses on every grid.** The 64³ "never reaches" regime, and H036–H054's line, band and steps with
+H055/H059's explanations of them, were measurements of the old detector's 4-cell blind spot (tombstone 134). The
+penetration windows are retired (132). Gap 10 is still not converged across grids (133); gap 8.5 rises with resolution.

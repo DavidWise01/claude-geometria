@@ -478,3 +478,19 @@ RETRACTED         v0+33's strict-window changes reversed for 8 of 14 runs (H051 
 SCOREBOARD v0+34  caught by a control: W1-W4 by their written thresholds; the scale rule held H060 at AMBER ·
                   by a person (me): the blink itself (by looking at the maps), and a tangled expression in my analysis
 CANNOT SEE        what the detector misses on any grid until its mask is in units of the ring, not cells
+
+==== v0+35 · 2026-12-20 · new eyes (H067–H070) ========================================================
+TRACK detector    detect(M,'basin'): watershed, 5% basin share (AMBER); a valley-test version tried first missed gap
+                  10's ridge; a tie-break for equal-cell tops ~~> 9 of 9 saved frames (old 4 of 9; development check,
+                  not a prediction) ~~> lamp brace-c 19 assertions incl. the old mask as known-bad LIT
+TRACK predictions brace/fluid/PREDICTIONS-v0+35.txt written before the runs (Y1-Y3)
+TRACK re-measure  6 runs on 64/96/128 (about 20 min) ~~> Y1 LIT, Y2 LIT ~~> every run crosses ~~> 64^3 gap 8.5 -4.47 ->
+                  +1.64 ~~> the "never reaches" regime DEAD (tombstone 134)
+TRACK 160         one run (about 25 min) ~~> unchanged +2.76 ~~> Y3 DEAD (tombstone 133)
+TRACK windows     retired (tombstone 132); frozen generators keep theirs so old pages rebuild as published
+RETRACTED         as fluid AND as lattice behaviour: H036-H046 line and narrowings, H047-H054 band/steps/core switches,
+                  H055 "64^3 lattice property", H059 "the core's cell count" -> DEAD; they measured the old detector
+SCOREBOARD v0+35  caught by a control: Y3 by its threshold; the ocho gate's no-numpy rebuild would have failed on the
+                  new builder (moved the detector run into an evidence file first) · by a person (me): the valley
+                  test's miss, the equal-cell tie
+CANNOT SEE        whether any pass/merge line exists at smaller gaps; why gap 10 does not converge
