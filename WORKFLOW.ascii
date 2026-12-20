@@ -526,3 +526,18 @@ CANNOT SEE        whether the 96^3 line keeps moving at 128^3; the crossing curv
 CONTROL v0+37     the ocho gate's rebuild: H074 read DETECTOR.json live, which grew this turn, so a frozen page changed
                   ~~> pinned to the manifest as it stood at v0+36 ~~> caught by a control, not by me (the same class as
                   v0+32's lamp quote; I should have pinned it when I wrote it)
+
+==== v0+38 · 2026-12-20 · the curve from first principles (H078–H081) =================================
+TRACK predictions brace/fluid/PREDICTIONS-v0+38.txt written before any run (B1-B4); B5 appended and pushed (09eb145)
+                  before any gap-14/16 run finished
+TRACK 128 line    gaps 5.5, 6 ~~> both cross ~~> B1 DEAD (tombstone 139) ~~> no merge line has survived a scale-up
+TRACK curve       gaps 14, 16 on 96/128 ~~> agree within 2.5 steps; exponent 12-16 = 2.03 ~~> B2 LIT
+TRACK model       filament rings + Kelvin speed + growing core ~~> smoothed version 14-18% slow, B3 DEAD (tombstone 140)
+                  ~~> unsmoothed chosen after the miss (AMBER on 8.5-12) ~~> predicted 14, 16 before the runs ~~> -2.2%,
+                  -3.6%, B5 LIT ~~> box backflow drops out exactly; no mutual field, no crossing [nobody asked]
+TRACK frozen      tools/frozen_pages.py + docs/APPENDED.txt, a step in the required ocho gate; self-test with a planted
+                  undeclared change first ~~> 77 pages compared, none changed
+SCOREBOARD v0+38  caught by a control: B1, B3 by their thresholds; H079's "rises at every gap" check failed the headless
+                  gate (JS orders "8.5" after the integer keys) ~~> fixed with an explicit key order · by a person (me):
+                  queued the gap-14/16 runs too short for gap 16 to cross, killed and requeued them longer before they ran
+CANNOT SEE        where (or whether) 128^3 merges; why the model runs 2-5% late at every gap; 160^3 at gaps 14 and 16

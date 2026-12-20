@@ -1,0 +1,6 @@
+WHAT IT WAS   B1 (v0+38): 128^3 merges at gap 5.5 and crosses at 6, so the 96^3 line (5.5 | 6) holds at the next grid.
+KILLED BY     H078: 128^3 crosses at 5.5 (closest approach 0.03 cells) and at 6.
+CAUSE         the line moves down with every finer grid: 64^3 7 | 8, 96^3 5.5 | 6, 128^3 below 5.5.
+REPLACED BY   no pass/merge line has survived a scale-up; a line that moves at every refinement is a property of the
+              grid until shown otherwise. AMBER at best, and possibly absent in the continuum at Reynolds number 200.
+WHY IT'S KEPT three grids, three lines, all moving the same way.

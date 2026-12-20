@@ -1,0 +1,4 @@
+# One line per appended block: <page> <version> <what>. A frozen page may change only in the PR that adds its line.
+h032-where-it-went.html v0+27 flat cut at r = 16 (v0+2 block) and v0+26 zoom (v0+1 block)
+h050-the-band.html v0+37 penetration read as the aftermath
+h070-windows-retired.html v0+37 penetration read as the aftermath

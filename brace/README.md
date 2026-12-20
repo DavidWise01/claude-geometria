@@ -182,6 +182,12 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+38 · the curve from first principles (H078–H081)
+- [H078 — The Line Keeps Moving](../docs/h078-128-line.html) · 128³ crosses at 5.5 and 6; lines 7|8, 5.5|6, below 5.5 (tombstone 139)
+- [H079 — The Curve, Extended](../docs/h079-curve-extended.html) · gaps 14, 16: 96³ and 128³ within 2.5 steps; exponent 2.03
+- [H080 — From First Principles](../docs/h080-first-principles.html) · filament model predicts 14 and 16 within 4%, before the runs (tombstone 140 for the smoothed version)
+- [H081 — Frozen Means Frozen](../docs/h081-frozen-pages.html) · tools/frozen_pages.py in the required gate; docs/APPENDED.txt declares appended blocks
+
 ## v0+37 · the crossing curve (H075–H077)
 - [H075 — The Crossing Curve](../docs/h075-crossing-curve.html) · 96³–160³ agree on the crossing time at gaps 8.5, 10, 12 within the ruler (272, 367, 526); 64³ late by ~6 (tombstone 137)
 - [H076 — The 96³ Line](../docs/h076-96-line.html) · 96³ merges through 5.5, crosses from 6 (tombstone 138)

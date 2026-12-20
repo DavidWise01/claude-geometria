@@ -1,0 +1,9 @@
+WHAT IT WAS   B3 (v0+38): a first-principles two-ring model (circular filaments, Biot-Savart between them, Kelvin
+              self-speed with the core growing as sqrt(a0^2 + 4 nu t), box backflow) gives the crossing time within 10%,
+              with the mutual field smoothed over the core (a^2 added inside the elliptic modulus).
+KILLED BY     H080: 14-18% slow at gaps 8.5, 10, 12 (321, 428, 602 against 272, 367, 526).
+CAUSE         the smoothing weakens each ring's pull on the other by more than the real, finite-core rings feel it.
+              Without it the model is within 5% on those gaps; I chose that version after seeing the miss, so it then
+              had to predict gaps it had not seen (B5, committed before the runs finished): 2.2% and 3.6%.
+REPLACED BY   the unsmoothed model, LIT on two out-of-sample gaps; its fit to 8.5-12 stays AMBER (chosen after).
+WHY IT'S KEPT the version I specified first failed; the one I preferred afterward had to earn it on new data.
