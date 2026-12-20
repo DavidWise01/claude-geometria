@@ -12,3 +12,9 @@ D1  (written after thick_model.py's thin limit was checked: C -> 0.5597 at a/R =
     My expectation: it fails, and is later than the thin model, because the fat self-speed is slower. Sealed anyway.
 D4  ring order: every evidence file with radii lists the front ring first after ringorder.front_first, and a known
     swapped input is reordered (it must not pass unchanged).
+D5  (written after h086-cores.json showed that driving the model with the measured radii and measured radial core sizes
+    lands within 0.2% at gaps 14 and 16 on 160^3 (+1.6% at Re 300), and before the model below is run.) First-principles
+    form of that finding: vortex stretching. A ring's core volume 2 pi R * pi a^2 is conserved while diffusion adds
+    4 nu t, so a_i^2 = (a0^2 + 4 nu t) * R0 / R_i(t), each ring with its own a_i, the model's own radii, nothing
+    measured fed in, nothing fitted. Pass: within 1.5% of 128^3 at gaps 14 and 16. No expectation stated: I cannot tell
+    which way the fattening rear core and the thinning front core net out.

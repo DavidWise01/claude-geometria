@@ -68,3 +68,40 @@ def self_C(q,h_over_a=1/6,span=3.5,R=10.0,G=1.0):
         v,u=filament_vel(rt[i:i+400,None],zt[i:i+400,None],rs[None,:],zs[None,:],G*ws[None,:]); uz[i:i+400]=u.sum(1); ur[i:i+400]=v.sum(1)
     Zt=(wt*rt**2*zt).sum()/(wt*rt**2).sum()
     U=(wt*(rt**2*uz+2*rt*(zt-Zt)*ur)).sum()/(wt*rt**2).sum(); return math.log(8*R/a)-U*4*math.pi*R/G
+
+# ---- the two-ring thick model: self-speed from the C(a/R) table (staggered grid, h = a/6), mutual from 8x8 Gauss-Hermite
+# cores (sources of one ring, targets of the other: never coincident), both rings' motion by the impulse centroid.
+QS=[0.005,0.01,0.03,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0]
+_CT=None
+def C_table():
+    global _CT
+    if _CT is None: _CT=[self_C(q,1/6) for q in QS]
+    return _CT
+def C_of(q): return float(np.interp(q,QS,C_table()))
+class ThickPair:
+    def __init__(self,n=8,G=1.0,nu=0.005,box=True,thin_self=False,thin_mutual=False):
+        self.X,self.Y,self.W=quad(n); self.G=G; self.nu=nu; self.box=box; self.thin_self=thin_self; self.thin_mutual=thin_mutual
+    def mutual(self,Rt,Zt,Rs,Zs,a):
+        # impulse-centroid velocity of target ring (Rt,Zt) induced by the whole source ring (Rs,Zs)
+        if self.thin_mutual:
+            m.SMOOTH=0.0; ur,uz=m.vel_from(Rt,Zt,Rs,Zs,a); return ur,uz
+        rt=Rt+a*self.X; zt=Zt+a*self.Y; rs=Rs+a*self.X; zs=Zs+a*self.Y
+        ur,uz=filament_vel(rt[:,None],zt[:,None],rs[None,:],zs[None,:],self.G*self.W[None,:]); ur=ur.sum(1); uz=uz.sum(1); w=self.W
+        ZI=(w*rt**2*zt).sum()/(w*rt**2).sum(); den=(w*rt**2).sum()
+        U=(w*(rt**2*uz+2*rt*(zt-ZI)*ur)).sum()/den; Rc=math.sqrt(den/w.sum()); dR=(w*rt*ur).sum()/w.sum()/Rc
+        return dR,U
+    def self_speed(self,R,a):
+        C=0.558 if self.thin_self else C_of(a/R); return self.G/(4*math.pi*R)*(math.log(8*R/a)-C)
+    def rhs(self,t,y,a0):
+        a=math.sqrt(a0**2+4*self.nu*t); R1,Z1,R2,Z2=y
+        d1,u1=self.mutual(R1,Z1,R2,Z2,a); d2,u2=self.mutual(R2,Z2,R1,Z1,a)
+        bf=-(self.G*math.pi*(R1**2+R2**2))/m.L**3 if self.box else 0.0
+        return np.array([d1,self.self_speed(R1,a)+u1+bf,d2,self.self_speed(R2,a)+u2+bf])
+    def cross_time(self,gap,a0=2.0,R0=10.0,dt=0.5,tmax=2500):
+        y=np.array([R0,0.0,R0,-gap]); t=0.0
+        while t<tmax:
+            k1=self.rhs(t,y,a0);k2=self.rhs(t+dt/2,y+dt/2*k1,a0);k3=self.rhs(t+dt/2,y+dt/2*k2,a0);k4=self.rhs(t+dt,y+dt*k3,a0)
+            yn=y+dt/6*(k1+2*k2+2*k3+k4)
+            if (y[3]-y[1])<0<=(yn[3]-yn[1]): return t+dt*(-(y[3]-y[1]))/((yn[3]-yn[1])-(y[3]-y[1]))
+            y=yn; t+=dt
+        return None
