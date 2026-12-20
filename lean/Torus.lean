@@ -462,4 +462,14 @@ theorem moved : 4467 + 1638 = 6105 := by decide
 /-- H069 · 160³ and 128³ at gap 10 still 0.61 apart: 2763 − 2153 > 500 -/
 theorem still_apart : 2763 - 2153 > 500 := by decide
 
+/-! ## v0+36 — a line and it moves, the 5% does not matter, before they meet, which eyes saw it (H071–H074) -/
+/-- H071 · 64³ line between gaps 7 and 8; 96³ crosses from 6 -/
+theorem line_moves : 7 < 8 ∧ 6 < 7 := by decide
+/-- H072 · 166 of 166 -/
+theorem all_agree : 166 = 166 := rfl
+/-- H073 · crossing-time steps (hundredths, magnitudes) shrink: 612 > 326 > 162, each under ⅔ of the last -/
+theorem shrinking : 612 > 326 ∧ 326 > 162 ∧ 3 * 326 < 2 * 612 ∧ 3 * 162 < 2 * 326 := by decide
+/-- H073 · the near miss: 4.94% is under 5% (hundredths of a percent) -/
+theorem near_miss : 494 < 500 := by decide
+
 end Torus

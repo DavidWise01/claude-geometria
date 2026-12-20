@@ -1,0 +1,9 @@
+WHAT IT WAS   Z4 (v0+36): at gap 10 the 128^3 and 160^3 rings already differ before they meet: the rear core's scaled
+              size differs by more than 5% when the 128^3 rings are 2 scaled cells apart.
+KILLED BY     H073: 4.94% (a near miss, recorded as one). Separation, core sizes and circulations agree within 5% all the
+              way in; the crossing time agrees to 2 steps on the 64^3 scale.
+CAUSE         the grids disagree after the crossing, not before: penetration is how far the threading ring gets before
+              it fades below the detector's 25% cut, and that fading is what the grids disagree on.
+REPLACED BY   crossing time as the converged quantity (370, 364, 362, 360 on 64, 96, 128, 160; differences halving);
+              penetration demoted to a fragile, post-crossing measure.
+WHY IT'S KEPT I looked for the disagreement in the approach; it lives in the aftermath.

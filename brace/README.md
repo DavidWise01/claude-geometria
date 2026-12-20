@@ -175,3 +175,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H068 — Re-measured](../docs/h068-re-measured.html) · every run crosses on 64³, 96³, 128³ at gaps 8.5 and 10; 64³ gap 8.5: −4.47 → +1.64
 - [H069 — 160³ With New Eyes](../docs/h069-160-new-eyes.html) · gap 10 still not converged (tombstone 133)
 - [H070 — What New Eyes Take Back](../docs/h070-windows-retired.html) · windows retired (132); the 64³ line/band/steps were the old detector (134)
+
+## v0+36 · where the grids agree (H071–H074)
+- [H071 — A Line, and It Moves](../docs/h071-smaller-gaps.html) · 64³ merges at 6, 7 and crosses at 8; 96³ crosses at all three (tombstone 135)
+- [H072 — The 5% Does Not Matter](../docs/h072-basin-share.html) · shares 2/5/10% agree in 166 of 166 samples
+- [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
+- [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed

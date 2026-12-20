@@ -1,0 +1,7 @@
+WHAT IT WAS   Z2 (v0+36): with the basin detector, 96^3 gives the same outcome as 64^3 at gaps 6, 7, 8 (64^3 units), so
+              the 64^3 line between 7 and 8 is the fluid's.
+KILLED BY     H071: 96^3 crosses at all three (+0.56, +1.46, +4.32 scaled back). 64^3 merges at 6 and 7.
+CAUSE         a real grid effect this time (the detector finds two rings at every sample before the outcome on both
+              grids): at 64^3 a 2-cell core merges where a 3-cell core threads.
+REPLACED BY   the line moves below 6 at 96^3; AMBER under the standing rule.
+WHY IT'S KEPT with new eyes, the first line found still did not survive the first scale-up.
