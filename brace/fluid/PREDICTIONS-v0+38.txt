@@ -1,0 +1,15 @@
+Written 2026-12-20, before any v0+38 run or model.
+B1 (H078) 128^3 (core 4) at gaps 5.5 and 6 (64^3 units): 5.5 merges and 6 crosses, so the 96^3 line (5.5 | 6) holds at
+   the next grid.
+B2 (H079) The crossing curve continues as about gap^1.9: at gaps 14 and 16 the 96^3 and 128^3 crossing times agree within
+   5 steps (64^3 scale), and the exponent fitted from 12 to 16 lies between 1.7 and 2.1.
+B3 (H080) A first-principles two-ring model (each ring a circular filament moved by the other's Biot-Savart field and by
+   its own Kelvin speed with the core a(t) = sqrt(a0^2 + 4 nu t), plus the periodic box's uniform backflow) gives the
+   crossing time at gaps 8.5, 10 and 12 within 10% of the measured 272, 367, 526.
+B4 (frozen-page guard) A CI step fails when any page that exists on main changes, unless the change is declared in
+   docs/APPENDED.txt; its own known-bad (an undeclared change) must fail.
+
+Appended 2026-12-20, after B3 failed and BEFORE any gap-14 or gap-16 run had finished (no h079 file existed).
+B5 (H080) Out-of-sample test of the model without core smoothing (chosen after seeing B3 miss, so it must earn its
+   place on data it has not seen): crossing time at gap 14 = 742.8 and gap 16 = 982.6 (64^3 scale). Prediction:
+   the 128^3 measurements land within 5% of these. (The smoothed model says 816.7 and 1081.5.)
