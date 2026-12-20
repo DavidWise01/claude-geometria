@@ -558,3 +558,21 @@ SCOREBOARD v0+39  caught by a control: C4 by its threshold; the headless gate ca
                   ~~> rerun alone · by a person (me): the driven model's front/rear labels assumed a fixed ring order;
                   a run that "never crossed" showed it, and the front ring is now read off the data
 CANNOT SEE        what makes the model 2-4% late; whether the 128^3 line settles; the line at 160^3
+
+==== v0+40 · 2026-12-20 · the cores are oval (H086–H089) ============================================
+TRACK predictions PREDICTIONS-v0+40.txt: D2, D3 pushed before their runs (9ba8aa6); D1 and D4 pushed before the thick
+                  model was run (271d8bd); D5 pushed before the stretching model was run (18b1c5e)
+TRACK thick       Gauss-Hermite cores ~~> thin limit C 1.9 (dropped self-terms) ~~> staggered fine grids ~~> 1.559
+                  (impulse term missing) ~~> fixed: 0.5597 vs 0.558 ~~> two-ring model 23%, 33% late ~~> D1 DEAD (144)
+TRACK cores       [nobody asked] measured core sizes from the runner's shape field (0.3917 a for a round Gaussian)
+                  ~~> front thinner across than diffusion, rear long along the axis ~~> model with measured radii and
+                  radial cores -0.1%, +0.2% (AMBER, chosen after) ~~> stretching from first principles 12-16% late,
+                  D5 DEAD (145)
+TRACK Re 300      gap 8.5 ~~> -5.65% vs sealed 283.30; shift 5.2 vs 1.8 ~~> D3 DEAD, narrowly (146)
+TRACK 160 line    gaps 5, 5.5 both cross ~~> D2 DEAD (147) ~~> lines 7|8, 5.5|6, 5|5.5, below 5
+TRACK ring order  ringorder.py + tools/ring_order_check.py (required step, swapped input first) ~~> runner records
+                  'front' ~~> rear-first in 3 of 8 files, all reordered
+SCOREBOARD v0+40  caught by a control: the thin-limit check caught two of my construction errors (dropped self-terms,
+                  missing impulse term); D1, D2, D3, D5 by their thresholds · by a person (me): none this turn
+CANNOT SEE        why the cores go oval and how to predict it; whether any merge line holds; Re 300 at gap 8.5 at
+                  every-step sampling

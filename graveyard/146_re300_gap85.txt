@@ -1,0 +1,7 @@
+WHAT IT WAS   D3 (v0+40): at Re 300, 96^3, gap 8.5, the crossing is within 5% of the thin model's 283.30, and 0 to 6 steps
+              earlier than Re 200.
+KILLED BY     H088: 267.30, 5.65% early (the shift, 5.17 steps, is inside its range).
+CAUSE         the model's usual lateness (4.5% at gap 8.5, Re 200) plus a larger Reynolds-number shift than the model
+              gives (5.2 against 1.8 steps). Sampled every 8.9 time units: the bracket 266.7-275.6 straddles the 5% line.
+REPLACED BY   the viscosity term's size at small gaps is open; sample every step near the crossing to settle it.
+WHY IT'S KEPT a near miss is still a miss under the threshold I wrote.

@@ -448,6 +448,15 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+40 — the cores are oval (H086–H089)
+
+[H086](docs/h086-thick-cores.html) · [H087](docs/h087-oval-cores.html) · [H088](docs/h088-reynolds-300-gap-85.html) · [H089](docs/h089-160-line-ring-order.html).
+Fat round Gaussian cores make the model 23–33% late (D1 DEAD; its thin limit checks to 0.5597 against 0.558). Vortex
+stretching alone: 12–16% late (D5 DEAD). The lattice's cores are oval: the front core is thinner across than diffusion
+gives, the rear core lengthens along the axis. Given the measured radii and radial core sizes, the model lands within
+0.2% at gaps 14 and 16 on 160³ (AMBER, chosen after seeing). Re 300 at gap 8.5: 5.65% off the sealed forecast (D3 DEAD,
+narrowly). 160³ crosses at gap 5 (D2 DEAD): no merge line has held. The front ring is now fixed first, checked in the gate.
+
 ## v0+39 — three grids, a line found, Re 300, the lateness hunted (H082–H085)
 
 [H082](docs/h082-160-far-curve.html) · [H083](docs/h083-128-merges.html) · [H084](docs/h084-reynolds-300.html) · [H085](docs/h085-lateness.html).

@@ -203,6 +203,13 @@
 "h084-re300-96-gap-18": "basin",
 "h085-images": "none",
 "h085-lateness": "basin-derived",
+"h086-cores": "basin-derived",
+"h086-thick": "none",
+"h087-basin-160-gap-12.5": "basin",
+"h087-basin-160-gap-13.75": "basin",
+"h087-stretch": "none",
+"h088-re300-96-gap-12.75": "basin",
+"h089-v40": "basin-derived",
 "pages": "none",
 "pages_fluid": "none",
 "pages_hilbert": "none"

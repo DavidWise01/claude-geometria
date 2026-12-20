@@ -1,0 +1,8 @@
+WHAT IT WAS   D5 (v0+40): vortex stretching. Core volume conserved per ring plus diffusion, a^2 = (a0^2 + 4 nu t) R0/R,
+              so the growing front ring thins and the shrinking rear ring fattens; within 1.5% at gaps 14 and 16.
+KILLED BY     H087: 12% and 16% late.
+CAUSE         the model's rear ring fattens radially. The lattice's rear core keeps its volume by stretching along the
+              axis instead (a_z about twice a_r at crossing), so its radial size stays near the diffusion value.
+REPLACED BY   AMBER: the radial core size is what the speed follows (driving the model with the measured radii and radial
+              core sizes: -0.1% and +0.2% on 160^3), chosen after seeing it, among three ways to read an oval core.
+WHY IT'S KEPT the textbook first-principles fix, tested and wrong for these rings.
