@@ -4,3 +4,10 @@ E3  Re 300, 96^3, gap 8.5, every lattice step sampled from 540 to 660: the cross
     it stays outside (I read the coarse interpolation as fair), but the threshold is unchanged.
 E1  (appended after the 160^3 gap-12 early third is in hand, before the full run finishes)
 E2  (appended with the oval-core model's code, before that model is run)
+E2  (written with brace/fluid/oval_model.py as committed here, before it is run on any gap.) Oval cores from first
+    principles: area from core volume plus diffusion, shape from the steady elliptical patch in the other ring's strain,
+    nothing fitted. Two variants for the width that sets the speed, both sealed:
+    E2r    (a_r):            within 1.5% of 128^3 at gaps 14 (726.42) and 16 (947.27).
+    E2mean ((a_r+a_z)/2):    the same.
+    Side check, not a pass/fail: the rear core comes out longer along z than across (the lattice shows about 2x).
+    No expectation on which variant passes.
