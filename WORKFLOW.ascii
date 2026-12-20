@@ -445,3 +445,22 @@ CANNOT SEE        which lattice effect makes the band (core cells or Mach number
 CONTROL v0+32     the ocho gate's rebuild: H054 embedded the lamp's live output, which grew from 12 to 15 assertions,
                   so a frozen page changed ~~> both lamp-quoting pages pinned to the output of their own version ~~>
                   caught by a control, not by me
+
+==== v0+33 · 2026-12-20 · Mach or cells; resolved rings; the strict window; the rule (H059–H062) =======
+STANDING RULE     (v0+33, from H059 on) no threshold, cutoff, switch, boundary or step is stamped LIT unless it has
+                  survived a 1.5x scale-up at the same Reynolds number; the page names the scale run in
+                  data-scale-run, or the claim says AMBER in its own words. tools/headless_brace.js enforces it on
+                  every page; its known-bads (no citation; a citation to a run that does not exist) must fail.
+TRACK predictions brace/fluid/PREDICTIONS-v0+33.txt written before any run (V1-V4)
+TRACK Mach        4 runs at 64^3, two-thirds speed ~~> slow gap 9 read +4.27: a one-sample loss and a new peak
+                  spliced into one number ~~> strict window ~~> same regimes as fast, within 0.01 cells LIT ~~> V1 as
+                  written DEAD (tombstone 125) ~~> cause: two cells across the core LIT (lattice)
+TRACK resolved    4 runs at 96^3 ~~> V2 LIT ~~> switch 6.67 | 7.33 unscaled AMBER (rule)
+TRACK 128         2 runs at 128^3 (about 7 min each) ~~> V3 DEAD (tombstone 126): 96^3 not converged at gap 10
+TRACK window      strict window applied back to 39 runs ~~> 14 change (tombstone 127)
+RETRACTED         H047 rank 0.88 -> 0.71; H051 step positions (now 9|9.25 reach, 10|10.25 cross, AMBER); H053 core
+                  2.5 gap 10 value; three H055 values (verdict kept); H052's every-step values used the old window
+                  and are AMBER until rechecked
+SCOREBOARD v0+33  caught by a control: V1, V3 by their thresholds; the splice by a value too large to believe ·
+                  by a person (me): the splice's cause, and an indent error in my own analysis script
+CANNOT SEE        a grid-converged switch; whether the strict window cuts real merges short

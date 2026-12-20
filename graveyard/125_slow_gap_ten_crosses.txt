@@ -1,0 +1,9 @@
+WHAT IT WAS   V1 (v0+33) as written: at 64^3 with the 96^3 velocities, gap 8.5 never reaches and gap 10 crosses.
+KILLED BY     H059: gap 10 reaches the plane and stops (-0.15), as it does at the normal velocities once both are
+              measured with the strict window (-0.16). The question V1 was built to answer is answered the other way
+              round from its wording: slow and fast give the same regime at all four gaps, penetrations within 0.01
+              cells. The Mach number changes nothing; the 64^3 steps come from two cells across the core.
+CAUSE         I wrote V1 from H051's loose-window values, where gap 10 crossed (+0.68); the strict window (127) moves
+              it to -0.16.
+REPLACED BY   "the 64^3 band is set by the core's cell count, not the Mach number": LIT as a lattice result.
+WHY IT'S KEPT the prediction's wording was built on a value that the same turn retracted.

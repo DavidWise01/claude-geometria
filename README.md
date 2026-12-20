@@ -414,3 +414,12 @@ positions after a ring is lost (tombstones 119–121).
 and band of H036–H054 are a property of the 64³ lattice with a 2-cell core** (LIT as lattice measurements, AMBER as
 fluid behaviour; tombstone 122). The flat stretch is not a squashed core (123); core 2.5 still does not cross by 12.5
 (124). The pass counter now judges by ring centres.
+
+## v0+33 — Mach or cells; resolved rings; the strict window; the rule (H059–H062)
+
+[H059](docs/h059-mach-or-cells.html) · [H060](docs/h060-resolved-switch.html) · [H061](docs/h061-128-check.html) ·
+[H062](docs/h062-strict-window.html). The 64³ band comes from the core being two cells across, not the Mach number.
+Resolved (96³) rings always reach the front ring and switch to crossing between unscaled gaps 6.67 and 7.33 (AMBER
+until scaled); 128³ shows 96³ is not yet converged at the larger gap. A one-sample loss could splice two rings into one
+penetration; the strict window changes 14 of 39 stored values (tombstones 125–127). **Standing rule: no threshold is
+stamped LIT unless it survived a scale-up**, checked on every page by the headless gate.

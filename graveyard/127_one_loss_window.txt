@@ -1,0 +1,13 @@
+WHAT IT WAS   the penetration window of v0+30 to v0+32: both rings present, ending only at a SUSTAINED loss (3
+              samples), so a ring lost for one sample and then found again was kept.
+KILLED BY     H059's slow gap 9 read +4.27: +4.95 at step 315, one ring at 330, a different peak at -4.27 at 345,
+              which the window read as the rear ring 4.27 cells through. Applied back, the strict window (end at the
+              first one-ring sample) changes 14 of 39 stored values, among them H051 gap 10 (+0.68 -> -0.16), H047
+              gap 9 at Re 300 (+4.51 -> -5.09) and the 133.7 of v0+30 (-> +1.56).
+CAUSE         after a one-sample loss the tracker may pick up a remnant or a different ring; the separation then
+              splices two identities.
+REPLACED BY   the strict window. RETRACTED: H047's rank correlation 0.88 (strict: 0.71); H051's step positions (strict:
+              reach between 9 and 9.25, cross between 10 and 10.25); H053 core 2.5 gap 10 (-0.39 -> -1.24); three
+              H055 values (all still cross deeply: its verdict stands). The v0+31 refusal of three samples stays as a
+              guard for the stored record; the measurement now stops at one.
+WHY IT'S KEPT I fixed the wrap of 133.7 by refusing positions after three losses, and left the door open at one.
