@@ -181,3 +181,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H072 — The 5% Does Not Matter](../docs/h072-basin-share.html) · shares 2/5/10% agree in 166 of 166 samples
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
+
+## v0+37 · the crossing curve (H075–H077)
+- [H075 — The Crossing Curve](../docs/h075-crossing-curve.html) · 96³–160³ agree on the crossing time at gaps 8.5, 10, 12 within the ruler (272, 367, 526); 64³ late by ~6 (tombstone 137)
+- [H076 — The 96³ Line](../docs/h076-96-line.html) · 96³ merges through 5.5, crosses from 6 (tombstone 138)
+- [H077 — Crossings to the Step](../docs/h077-every-step-crossing.html) · every-step brackets inside the old ones; interpolation good to 2.5 steps
+- H050 and H070 carry an appended v0+1 block: penetration is the aftermath; crossing time converges

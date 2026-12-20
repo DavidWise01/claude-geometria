@@ -472,4 +472,14 @@ theorem shrinking : 612 > 326 ∧ 326 > 162 ∧ 3 * 326 < 2 * 612 ∧ 3 * 162 < 
 /-- H073 · the near miss: 4.94% is under 5% (hundredths of a percent) -/
 theorem near_miss : 494 < 500 := by decide
 
+/-! ## v0+37 — the crossing curve, the 96³ line, crossings to the step (H075–H077) -/
+/-- H075 · the curve rises: 272 < 367 < 526 (steps, 64³ scale, 160³) -/
+theorem curve_rises : 272 < 367 ∧ 367 < 526 := by decide
+/-- H075 · A1's second clause at gap 8.5: 51 > 27 (hundredths), so "shrinking" failed -/
+theorem not_shrinking : 51 > 27 := by decide
+/-- H076 · lines by grid: 64³ between 7 and 8, 96³ between 5.5 and 6 (in halves: 11 | 12) -/
+theorem lines : 7 < 8 ∧ 11 < 12 ∧ 12 < 14 := by decide
+/-- H077 · every-step brackets nest inside the old ones (hundredths): 37000 ≤ 37300 ∧ 37400 ≤ 38000 -/
+theorem nested : 37000 ≤ 37300 ∧ 37400 ≤ 38000 ∧ 36444 ≤ 36711 ∧ 36756 ≤ 37333 := by decide
+
 end Torus

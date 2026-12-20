@@ -1,0 +1,9 @@
+WHAT IT WAS   A1 (v0+37): crossing time converges at gaps 8.5 and 12 as at 10: 160^3 and 128^3 agree within 3 steps (64^3
+              time scale) AND the 128-160 difference is smaller than the 96-128 difference.
+KILLED BY     H075: the first clause holds at every gap (0.51 at 8.5, 2.08 at 12); the second fails at 8.5 (0.27 then 0.51)
+              and at 12 (1.55 then 2.08).
+CAUSE         on 96^3, 128^3 and 160^3 the crossing times agree within the interpolation's own error (measured in H077:
+              up to 2.5 steps). A shrinking sequence of differences cannot be read below the ruler's resolution.
+REPLACED BY   the crossing-time curve stated with its tolerance: on 96^3-160^3, 272 +/- 1, 367 +/- 3, 526 +/- 2.5 at gaps
+              8.5, 10, 12. 64^3 runs late by about 6 steps at every gap.
+WHY IT'S KEPT the clause I added to make convergence look rigorous asked for a resolution the measurement does not have.
