@@ -1,0 +1,5 @@
+WHAT IT WAS   A2 (v0+37): 96^3 has its pass/merge line between gaps 4 and 5.5 (64^3 units): 4 merges, 5.5 crosses.
+KILLED BY     H076: 4, 5 and 5.5 all merge (closest approach 2.9, 1.9, 0.74 cells); 6 crosses (v0+36).
+CAUSE         the line sits between 5.5 and 6 at 96^3, just below where 96^3 first crossed.
+REPLACED BY   lines by grid: 64^3 between 7 and 8, 96^3 between 5.5 and 6. AMBER: one scale-up, and it moved.
+WHY IT'S KEPT I guessed the line was further down than it is; the closest approach at 5.5 (0.74) says it nearly crossed.

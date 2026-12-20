@@ -100,6 +100,7 @@ EXTRA={32:('''<div class="box"><h3>v0+1 · 2026-12-19 · zoomed: z 55–85</h3><
   const row=E.rows.find(q=>q.t===+t);g.font="11px JetBrains Mono, monospace";g.fillStyle="rgb("+col[k].join(",")+")";g.fillText("t="+t+"  peaks z "+row.peaks.map(p=>p[1]).join(" & "),cx-80,24);});
  g.fillStyle="#4a5060";g.font="11px JetBrains Mono, monospace";g.fillText("zoom z 55–85, r 0–30 · height = ω_θ(r,z) · one shared height scale across the three moments",10,H-8);}
 if(typeof window!=="undefined")window.addEventListener("load",draw2);""")}
+APPEND='''<div class="box"><h3>v0+1 · 2026-12-20 · read penetration as the aftermath</h3><p>Appended, not edited. H073 compared the 128³ and 160³ rings on one time scale: they are the same rings, within 5%, all the way to the crossing, and they cross at the same moment (crossing time 370, 364, 362, 360 on the 64³ scale across four grids, the differences halving). They differ only after it: penetration is how far the threading ring gets before it fades below the detector\'s 25% cut, and that is what the grids disagree on. So penetration, the outcome this page reckons with, is a post-crossing measure; the crossing time is the converged one. See <a href="h073-before-they-meet.html">H073</a>.</p></div>'''
 for idx,p in enumerate(P):
     prev=slug(P[idx-1]) if idx else 'h066-the-blink.html'; nxt=slug(P[idx+1]) if idx+1<len(P) else 'index.html'
     js=JS.replace('__E__',json.dumps(p['d'],separators=(',',':'))).replace('__STAMP__',stamp(p['d'])).replace('__IDS__',json.dumps([[a,b,c] for a,b,c in p['ids']])).replace('__BARS__','null').replace('__START__',str(start)).replace('BADCODE',json.dumps(p['bad']))
@@ -119,5 +120,6 @@ for idx,p in enumerate(P):
 <div class="orn">Ornament, declared: background numeral, gold rules, tube thickness and colours of drawn tori, bar shading. Every count, position and curve is measured.</div>
 <div class="nav"><a href="{prev}">← previous</a><a href="index.html">index</a><a href="{nxt}">next →</a></div>
 </div><script>{js}</script></body></html>'''
+    if p['n']==70: html=html.replace('<div class="nav">',APPEND+'<div class="nav">')   # v0+37 appended block
     open(os.path.join(ROOT,'docs',slug(p)),'w').write(html); start+=len(p['ids'])
 print('built H067-H070; identities I282-I%03d'%(start-1))

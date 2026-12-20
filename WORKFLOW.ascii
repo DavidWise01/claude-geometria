@@ -512,3 +512,14 @@ SCOREBOARD v0+36  caught by a control: Z2, Z4 by their thresholds; the scale rul
 CANNOT SEE        the 96^3 line below gap 6; whether crossing time keeps converging past 160^3
 CORRECTION v0+36  the scale rule did not run against an uncited H073: I added the citation when I saw the "step" claim
                   would trip it. Move that from the control column to the person column.
+
+==== v0+37 · 2026-12-20 · the crossing curve (H075–H077) ==============================================
+TRACK predictions brace/fluid/PREDICTIONS-v0+37.txt written before any run (A1-A3)
+TRACK curve       gaps 8.5 and 12 on 96/128/160 (+64 gap 12) ~~> agree within the ruler; A1's "shrinking" clause DEAD
+                  (tombstone 137) ~~> curve 272, 367, 526 LIT with tolerance, scale runs cited
+TRACK 96 line     3 runs ~~> merges through 5.5 ~~> A2 DEAD (tombstone 138) ~~> line 5.5|6 AMBER
+TRACK every step  3 windows at gap 10 ~~> A3 LIT ~~> interpolation calibrated: within 2.5 steps [nobody asked]
+TRACK reading     H050, H070 appended v0+1 blocks; index note for H047-H074
+SCOREBOARD v0+37  caught by a control: A1, A2 by their thresholds · by a person (me): A1's second clause asked for
+                  more resolution than the stopwatch has (I wrote it)
+CANNOT SEE        whether the 96^3 line keeps moving at 128^3; the crossing curve beyond gap 12

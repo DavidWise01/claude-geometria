@@ -1,0 +1,6 @@
+Written 2026-12-20, before any v0+37 run.
+A1 (H075) Crossing time converges at gaps 8.5 and 12 (64^3 units) as it does at 10: on the 64^3 time scale the 160^3 and
+   128^3 crossings agree within 3 steps, and the 128-160 difference is smaller than the 96-128 difference.
+A2 (H076) 96^3 has a pass/merge line between gaps 4 and 5.5: gap 4 merges without the centres crossing, gap 5.5 crosses.
+A3 (H077) Sampled every step around the crossing, each grid's crossing step lies inside its old bracket (64^3: 370-380,
+   96^3: 820-840, 128^3: 1450-1475), and the tightened crossing times still shrink in difference from grid to grid.

@@ -447,3 +447,11 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 8) and moves below 6 at 96³ (tombstone 135). The detector's one setting does not matter. **The crossing time at gap 10
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
+
+## v0+37 — the crossing curve (H075–H077)
+
+[H075](docs/h075-crossing-curve.html) · [H076](docs/h076-96-line.html) · [H077](docs/h077-every-step-crossing.html).
+**The crossing time is the first curve here that survives scale-ups:** on 96³, 128³ and 160³ the rings pass at 272, 367
+and 526 (64³ time scale) for gaps 8.5, 10 and 12, agreeing within the interpolation's 2.5-step error, measured by
+every-step runs. 64³ runs late by about 6 steps. The 96³ pass/merge line is between gaps 5.5 and 6 (64³: 7 and 8).
+Penetration is now read as the aftermath (appended to H050 and H070). Tombstones 137–138.
