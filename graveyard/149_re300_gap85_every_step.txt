@@ -1,0 +1,6 @@
+WHAT IT WAS   E3 (v0+41): sampling every step near the crossing moves Re 300's gap-8.5 time inside 5% of the thin
+              model's 283.30 (v0+40's coarse samples gave 267.30, -5.65%).
+KILLED BY     H092: every step from 540 to 660: 266.99, -5.76%. The coarse interpolation was fair (0.3 off).
+CAUSE         the model is late here by more than 5%; the coarse sampling was not hiding anything.
+REPLACED BY   tombstone 146 stands, now on a measurement without the sampling doubt.
+WHY IT'S KEPT it closes the excuse I offered last turn.

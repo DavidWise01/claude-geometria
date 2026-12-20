@@ -1,0 +1,8 @@
+WHAT IT WAS   E1 (v0+41): the oval-core reading forecasts an unseen run from its first third: straight-line fits to each
+              ring's radius and radial core size, extrapolated, driving the thin model; within 1.5% at 160^3 gap 12.
+KILLED BY     H090: 546.16 against the full run's crossing, +3.9%. Also +3.1% and +4.9% on gaps 14 and 16 (seen).
+CAUSE         the radii change course after the first third (on gap 16 the rear radius levels off near 6.6 instead of
+              going on shrinking), and straight lines through the first third cannot carry that.
+              Also: not blind; v0+37 had already run this gap (525.65).
+REPLACED BY   the oval reading still only works with the whole measured history (H087, AMBER).
+WHY IT'S KEPT sealed with my expectation that it fails, and not retuned toward a number I knew.

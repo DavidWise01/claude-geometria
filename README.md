@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+41 — three sealed tests, three misses (H090–H092)
+
+[H090](docs/h090-early-third-forecast.html) · [H091](docs/h091-oval-model.html) · [H092](docs/h092-re300-every-step.html).
+A forecast from the first third of 160³ gap 12 (straight-line radii and radial cores): 546.2 against 525.3, +4.0% (E1 DEAD;
+not blind, v0+37 had run this gap). Oval cores from the steady elliptical patch in the other ring's strain: +0.9%/+2.6%
+(radial width) and +15%/+20% (mean width), both DEAD, and the rear core comes out stretched across the path where the
+lattice stretches it along (E2). Re 300 gap 8.5 sampled every step: 266.99, −5.76% (E3 DEAD). Tombstones 148–150.
+
 ## v0+40 — the cores are oval (H086–H089)
 
 [H086](docs/h086-thick-cores.html) · [H087](docs/h087-oval-cores.html) · [H088](docs/h088-reynolds-300-gap-85.html) · [H089](docs/h089-160-line-ring-order.html).

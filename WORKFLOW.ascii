@@ -576,3 +576,19 @@ SCOREBOARD v0+40  caught by a control: the thin-limit check caught two of my con
                   missing impulse term); D1, D2, D3, D5 by their thresholds · by a person (me): none this turn
 CANNOT SEE        why the cores go oval and how to predict it; whether any merge line holds; Re 300 at gap 8.5 at
                   every-step sampling
+
+==== v0+41 · 2026-12-20 · three sealed tests, three misses (H090–H092) ===============================
+TRACK predictions PREDICTIONS-v0+41.txt: E3 before its run (0ce6af1); E2 with oval_model.py before it ran (456f8ee);
+                  E1 after the early third, before the full run crossed (33ea448), with my expectation that it fails
+TRACK early third 160^3 gap 12, straight lines through the first third ~~> 546.16 vs 525.34, +4.0% ~~> E1 DEAD (150)
+                  ~~> the recipe was already 3.1% / 4.9% late on the seen gaps; not blind (v0+37 ran this gap)
+TRACK oval model  area from volume + diffusion, shape from the elliptical patch in strain ~~> radial width +0.9/+2.6%,
+                  mean width +15/+20% ~~> E2 DEAD (148) ~~> side check: rear core stretched across, lattice along
+TRACK Re 300      gap 8.5, every step 540-660 ~~> 266.99, -5.76% ~~> E3 DEAD (149); the coarse value was 0.3 off
+TRACK ledger      [standing rule] this turn's picture as a generative page in the ledger repo, with a pixel reader
+                  and a test (known-bad: round rear cores turn the reader DEAD); fixed a syntax error on its airbrush
+                  page that was failing on main [nobody asked]
+SCOREBOARD v0+41  caught by a control: E1, E2, E3 by their thresholds; E2's side check caught a model closer for the
+                  wrong reason · by a person (me): the ledger's failing checks were already failing on main
+CANNOT SEE        what lengthens the rear core along the path; a forecast that works before the crossing; why Re 300
+                  speeds the rings more at small gaps than the model says
