@@ -1,0 +1,6 @@
+WHAT IT WAS   [nobody asked] the lateness is one number: the thin-ring constant 0.558 in ln(8R/a) - 0.558 is wrong for
+              these cores, and a single corrected constant fixes every gap.
+KILLED BY     H085: solving for the constant gap by gap gives -0.01, 0.00, 0.27, 0.40, 0.34 (gaps 8.5-16, Re 200) and
+              0.24 (gap 12, Re 300). It drifts with gap.
+REPLACED BY   whatever is missing grows or shrinks with how long the rings travel; AMBER (the constants are fitted).
+WHY IT'S KEPT a single-knob fix would have hidden the drift.

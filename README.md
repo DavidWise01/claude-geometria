@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+39 — three grids, a line found, Re 300, the lateness hunted (H082–H085)
+
+[H082](docs/h082-160-far-curve.html) · [H083](docs/h083-128-merges.html) · [H084](docs/h084-reynolds-300.html) · [H085](docs/h085-lateness.html).
+160³ agrees with 128³ at gaps 14 and 16 (−4.7, +1.2 steps). 128³ merges at 4 and 5: its line is 5|5.5 (lines 7|8, 5.5|6,
+5|5.5; the moves shrink). At Reynolds number 300 the sealed forecast holds: 519.8 measured, 538.9 forecast (−3.5%), 6.4
+steps earlier than Re 200 against 7.1 forecast. The model's 2–4% lateness is not its radii (C4 DEAD), not the box's
+periodic copies, and not one Kelvin constant (tombstones 141–143); the next suspect is that the cores are not thin.
+
 ## v0+38 — the curve from first principles (H078–H081)
 
 [H078](docs/h078-128-line.html) · [H079](docs/h079-curve-extended.html) · [H080](docs/h080-first-principles.html) · [H081](docs/h081-frozen-pages.html).

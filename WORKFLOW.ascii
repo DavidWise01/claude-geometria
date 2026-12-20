@@ -541,3 +541,20 @@ SCOREBOARD v0+38  caught by a control: B1, B3 by their thresholds; H079's "rises
                   gate (JS orders "8.5" after the integer keys) ~~> fixed with an explicit key order · by a person (me):
                   queued the gap-14/16 runs too short for gap 16 to cross, killed and requeued them longer before they ran
 CANNOT SEE        where (or whether) 128^3 merges; why the model runs 2-5% late at every gap; 160^3 at gaps 14 and 16
+
+==== v0+39 · 2026-12-20 · three grids, a line found, Re 300, the lateness hunted (H082–H085) ==========
+TRACK predictions brace/fluid/PREDICTIONS-v0+39.txt (C1-C4) pushed (e3cbfa4) before any run; the Re 300 forecast came from
+                  a SMOOTH switch added to ring_model.py, which reproduces v0+38's ad hoc unsmoothed numbers exactly
+TRACK 160 far     gaps 14, 16 ~~> -4.7, +1.2 steps from 128^3 ~~> C1 LIT (gap 14 near the edge)
+TRACK 128 line    gaps 4, 5 merge ~~> C2 LIT ~~> lines 7|8, 5.5|6, 5|5.5, moves shrinking (AMBER)
+TRACK Re 300      sealed 538.92 ~~> measured 519.82 (-3.5%), 6.36 sooner vs 7.1 forecast ~~> C3 LIT
+TRACK lateness    measured radii into the model ~~> still 2.0-3.0% late ~~> C4 DEAD (tombstone 141)
+                  ~~> box copies along the axis: no help (tombstone 142) [nobody asked]
+                  ~~> per-gap Kelvin constant drifts 0.00 -> 0.40 (tombstone 143, fitted, AMBER) [nobody asked]
+                  ~~> next suspect: thick cores (a/R about 0.7 for the rear ring at crossing)
+TRACK runner      rings_run.py now records absolute centre radii (Rc); evidence written before v0+39 lacks them
+SCOREBOARD v0+39  caught by a control: C4 by its threshold; the headless gate caught H083's short ELI5 and H085's planted
+                  value that flipped nothing (my bad choice); the kernel killed one of two parallel 160^3 runs (memory)
+                  ~~> rerun alone · by a person (me): the driven model's front/rear labels assumed a fixed ring order;
+                  a run that "never crossed" showed it, and the front ring is now read off the data
+CANNOT SEE        what makes the model 2-4% late; whether the 128^3 line settles; the line at 160^3

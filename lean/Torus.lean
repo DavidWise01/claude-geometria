@@ -495,4 +495,16 @@ theorem smoothed_missed : (32059 - 27223) * 10 > 27223 := by decide
 theorem frozen (changed declared : Bool) (h : changed = true) (d : declared = false) :
     (changed && !declared) = true := by subst h; subst d; rfl
 
+/-! ## v0+39 — three grids, a line found, Re 300, the lateness hunted (H082–H085) -/
+/-- H082 · 160³ within 5 steps of 128³ (hundredths): 72642 − 72176 ≤ 500 and 94847 − 94727 ≤ 500 -/
+theorem third_grid : 72642 - 72176 ≤ 500 ∧ 94847 - 94727 ≤ 500 := by decide
+/-- H083 · the merge line in halves of a 64³ cell, by grid: 14|16, 11|12, 10|11 — each finer grid lower, the move shrinking -/
+theorem line_found : 10 < 11 ∧ 11 < 12 ∧ 12 < 14 ∧ (11 - 10) < (14 - 11) := by decide
+/-- H084 · Re 300 within 5% of the sealed 538.92, and 6.36 steps earlier than Re 200 (hundredths) -/
+theorem re300 : (53892 - 51982) * 20 ≤ 53892 ∧ 200 ≤ 52618 - 51982 ∧ 52618 - 51982 ≤ 1500 := by decide
+/-- H085 · C4 DEAD: driven by measured radii, gap 16 is still 2.88% late, over 1.5% (basis points) -/
+theorem radii_not_it : 288 > 150 := by decide
+/-- H085 · one Kelvin constant does not fit: the fitted constants span 0.4011 − (−0.0112) = 0.4123 > 0.05 (ten-thousandths) -/
+theorem constant_drifts : 4011 + 112 > 500 := by decide
+
 end Torus

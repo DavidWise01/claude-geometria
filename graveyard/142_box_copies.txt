@@ -1,0 +1,5 @@
+WHAT IT WAS   [nobody asked] the lattice box repeats every 64 cells along the axis, so copies of both rings act on each
+              ring; leaving them out (keeping only the mean backflow) could make the model late.
+KILLED BY     H085: adding the copies at +-64 and +-128 moves the crossings by -0.1 to +5 steps, the wrong way at 12-16.
+REPLACED BY   the copies are left out of the model; the mean backflow stays (and drops out anyway).
+WHY IT'S KEPT a box effect would have meant the lattice, not the model, was off. It isn't this one.

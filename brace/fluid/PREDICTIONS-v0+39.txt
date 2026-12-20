@@ -1,0 +1,9 @@
+v0+39 · 2026-12-20 · written and pushed before any run below starts. Model = ring_model.py with SMOOTH=0 (B5's model).
+C1  160^3 (core 5) at gaps 14 and 16 (64^3 units) crosses within 5 steps of 128^3's 726.4 and 947.3.
+C2  128^3 (core 4) at gaps 4 and 5: both merge (the line sits between 5 and 5.5). If 4 crosses, the merge line has not
+    been found at 128^3 at all.
+C3  Re 300 (tau 0.51), 96^3, gap 12: the model says 538.92 (Re 200: 546.03). Measured within 5% of 538.92, and earlier
+    than 96^3's Re 200 time (526.18) by 2 to 15 steps (the model: 7.1).
+C4  Lateness: driving the model with the measured centre radii R_front(t), R_rear(t) of the new 160^3 runs (in place of
+    the model's own radii) brings the crossing within 1.5% of the measurement. If it does not, the radii are not the
+    cause.

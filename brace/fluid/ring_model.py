@@ -10,8 +10,9 @@
 import numpy as np, json, os
 from scipy.special import ellipk, ellipe
 G,NU,L,A0,R0=1.0,0.005,64.0,2.0,10.0
+SMOOTH=1.0   # v0+39: 1 = the a^2 inside the elliptic modulus (B3, DEAD); 0 = without it (B5's model, until v0+38 run ad hoc)
 def psi(r,z,Rp,Zp,a):
-    m=4*r*Rp/((r+Rp)**2+(z-Zp)**2+a*a); k=np.sqrt(m)
+    m=4*r*Rp/((r+Rp)**2+(z-Zp)**2+SMOOTH*a*a); k=np.sqrt(m)
     return G/(2*np.pi)*np.sqrt(r*Rp)*((2/k-k)*ellipk(m)-(2/k)*ellipe(m))
 def vel_from(r,z,Rp,Zp,a,h=1e-3):
     ur=-(psi(r,z+h,Rp,Zp,a)-psi(r,z-h,Rp,Zp,a))/(2*h)/r
