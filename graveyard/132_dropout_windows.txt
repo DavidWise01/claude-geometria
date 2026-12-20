@@ -1,0 +1,9 @@
+WHAT IT WAS   the penetration windows: v0+30's (end at 3 lost samples), v0+33's strict window (end at the first lost
+              sample) and v0+34's continuity window (follow across a dropout if the separation comes back within 3x
+              the usual step). Each was a patch on what to do when the tracker said one ring.
+KILLED BY     H067: the "one ring" samples were the detector's +/-4-cell mask hiding the second ring. The basin detector
+              (no length) finds two rings in 9 of 9 saved dropout frames (the old one: 4 of 9), and in v0+35's runs.
+CAUSE         three turns of rules about a gap in the data that was a gap in the instrument.
+REPLACED BY   no window: penetration is taken over every sample where the detector sees two rings. The frozen
+              generators of H047-H066 keep their windows, so those pages rebuild exactly as published.
+WHY IT'S KEPT patching a measurement downstream of a broken instrument gave three different answers in three turns.

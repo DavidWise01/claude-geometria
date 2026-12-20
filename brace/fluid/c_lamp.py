@@ -33,4 +33,12 @@ tt=[0,10,20,30,40]; dZ=[3,1,-1,-2,-3]; dZc=[3.0,1.2,0.6,0.5,0.7]; tw=[True]*5
 check(len(threads(tt,dZ,tw))==1,'KNOWN-BAD: the whole-cell counter calls a pass when only the peak cells swap')
 check(len(crossings(tt,dZc,tw))==0,'the centre counter does not: the centres never crossed')
 check(len(crossings(tt,[3.0,1.0,-0.4,-2.0,-3.0],tw))==1,'a real crossing of centres is counted')
+from analyze import detect
+R_,N_=33,64; rr_,zz_=np.mgrid[0:R_,0:N_].astype(float); gb=lambda r0,z0,s_,a:a*np.exp(-((rr_-r0)**2+(zz_-z0)**2)/(2*s_*s_))
+two_=gb(10,30,1.2,1.0)+gb(7,33,1.2,0.6); one_=gb(10,30,2,1.0)+0.002*np.random.default_rng(1).standard_normal((R_,N_))
+check(detect(two_)[1][2]>0.5,'the basin detector finds two rings 3 cells apart')
+check(detect(two_,'mask4')[1][2]<0.01,'KNOWN-BAD: the old 4-cell mask does not')
+check(detect(one_)[1][2]==0.0,'one noisy ring is one ring')
+flat=gb(10,30,2,1.0); flat[7,36]=flat[7,37]=0.6; flat[6:9,35:39]=np.maximum(flat[6:9,35:39],0.3); flat[7,36]=flat[7,37]=0.6
+check(detect(flat)[1][2]>0.5,'a second ring whose top is two equal cells is still found')
 print({'assertions':n_})

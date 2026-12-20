@@ -1,0 +1,14 @@
+WHAT IT WAS   the 64^3 "never reaches" regime and everything built on it: H036-H046's pass/merge line and its
+              narrowings, H047-H054's band and steps (reach between 8.75 and 9, cross between 9.75 and 10), and the
+              explanations of it: H055 "a property of the 64^3 lattice", H059 "the core's cell count".
+KILLED BY     H068: with the basin detector, 64^3 gap 8.5 CROSSES (+1.64 cells; the old detector read -4.47). Gap 10
+              crosses too (+1.86). No sample before the outcome loses a ring.
+CAUSE         the old detector's +/-4-cell mask hid the second ring once the rings came within 4 cells. On 64^3 that
+              is 0.4 of the ring radius, so the rings vanished from the record just before they crossed, and the
+              record ended in "merge" or "never". On 96^3 (0.27 R) and 128^3 (0.2 R) it hid less, so the scale-up
+              looked like a different fluid.
+REPLACED BY   at gaps 8.5 and 10 the rings cross on every grid. Whether any pass/merge line exists at smaller gaps is
+              open (gaps 7 and 8 have not been re-measured). H036-H054 and H055/H059's explanations are DEAD as fluid
+              behaviour and as lattice behaviour: they are measurements of the old detector.
+WHY IT'S KEPT nineteen pages measured a blind spot. The scale-up of v0+32 was the right test; I read its answer as the
+              grid when it was the ruler that changed size relative to the ring.
