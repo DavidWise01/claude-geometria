@@ -1,0 +1,9 @@
+Written 2026-12-20, before any v0+32 run.
+U1 (H055) The same shape scaled 1.5x (96^3, R 15, core 3, gaps 12.75-15.75 = 1.5 x 8.5-10.5, Re 200): the two steps
+   come back at 1.5x the gaps. The reach step (never reaching -> reaching, judged by sub-cell penetration scaled by
+   1/1.5) lies between scaled gaps 12.75 and 13.875; the cross step between 14.25 and 15.375.
+U2 (H056) In the flat stretch (gaps 9-9.75, core 2), at closest approach the rear ring's core is pressed flat along
+   the axis: sigma_z / sigma_r <= 0.8, against about 1 at step 0. (Gaps 8.75 and 10 run alongside for comparison.)
+U3 (lamp brace-c) The pass counter now requires the ring CENTRES to cross; a case where only the peak cells swap
+   must not count. Checked before the runs: 15 assertions pass.
+U4 (H057) At core 2.5 the centres cross at one or more of gaps 11.5, 12, 12.5.
