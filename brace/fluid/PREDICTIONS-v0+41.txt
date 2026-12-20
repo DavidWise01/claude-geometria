@@ -11,3 +11,9 @@ E2  (written with brace/fluid/oval_model.py as committed here, before it is run 
     E2mean ((a_r+a_z)/2):    the same.
     Side check, not a pass/fail: the rear core comes out longer along z than across (the lattice shows about 2x).
     No expectation on which variant passes.
+E1  (written after the early-third run h090-early-160-gap-30 ended at t = 176, before the full run reaches crossing.)
+    Recipe: brace/fluid/early_forecast.py as committed here. Forecast for 160^3 gap 12: 546.16. Pass: within 1.5% of the
+    full run's crossing.
+    Said plainly: this is not blind. 160^3 gap 12 was run in v0+37 (525.65 at H075), and on the two gaps already seen
+    the same recipe was 3.1% and 4.9% late. So I expect it to fail, by about 4%. Straight lines fitted to the first
+    third miss what the cores do later. Sealed unchanged rather than retuned toward a number I already know.
