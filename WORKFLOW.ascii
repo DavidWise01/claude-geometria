@@ -523,3 +523,6 @@ TRACK reading     H050, H070 appended v0+1 blocks; index note for H047-H074
 SCOREBOARD v0+37  caught by a control: A1, A2 by their thresholds · by a person (me): A1's second clause asked for
                   more resolution than the stopwatch has (I wrote it)
 CANNOT SEE        whether the 96^3 line keeps moving at 128^3; the crossing curve beyond gap 12
+CONTROL v0+37     the ocho gate's rebuild: H074 read DETECTOR.json live, which grew this turn, so a frozen page changed
+                  ~~> pinned to the manifest as it stood at v0+36 ~~> caught by a control, not by me (the same class as
+                  v0+32's lamp quote; I should have pinned it when I wrote it)

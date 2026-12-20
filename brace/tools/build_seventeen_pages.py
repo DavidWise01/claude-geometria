@@ -24,7 +24,8 @@ E72={'s':V['shares'],'Z3':V['Z3']}
 rows=C['rows']
 E73={'rows':[{k:r[k] for k in ('ts','dZ','sr_rear','circ_rear','sr_rear_rel')} for r in rows],'at':C['at_meet'],'Z4':C['Z4'],'ct':V['cross_time_gap10'],'steps':V['cross_time_steps'],'conv':V['cross_time_converging'],'ct8':V['cross_time_gap8']}
 SER71=r'''SER=()=>{const C=k=>k==='cross'?'rgba(26,82,118,.85)':'rgba(192,57,43,.85)';return {X:x=>(x-5.5)/5,Y:y=>(y+3)/8*0.7,y0:-3,caption:'penetration (64³ cells) by gap · front row 64³, back row 96³ · blue cross, red merge',rows:[['64³',E.g.map(r=>[r.gap,r['64'].penetration,C(r.out64)]),0.25],['96³',E.g.filter(r=>r['96']).map(r=>[r.gap,r['96'].pen_unscaled,C(r.out96)]),0.75]]}};'''
-E74={'counts':dict(Counter(MAN.values())),'n':len(MAN),'lamp':"{'assertions': 22}"}
+E74={'counts':{'none': 24, 'mask4-derived': 15, 'mask4': 123, 'basin-derived': 4, 'basin': 13},'n':179,   # frozen: the manifest as it stood at v0+36 (it grows; this page must not)
+     'lamp':"{'assertions': 22}"}
 GEN=r"""function draw(){const cv=$("cv"),g=cv&&cv.getContext?cv.getContext("2d"):null;if(!g)return;const W=cv.width,H=cv.height;g.clearRect(0,0,W,H);const S=SER();
  const P=(x,y,z)=>{x-=.5;z-=.5;let X=x*Math.cos(ang)-z*Math.sin(ang),Z=x*Math.sin(ang)+z*Math.cos(ang);let Y=y*Math.cos(.4)-Z*Math.sin(.4);Z=y*Math.sin(.4)+Z*Math.cos(.4);const s=H*1.3/(Z+2.4);return[W/2+X*s*1.3,H*0.62-Y*s*1.3];};
  g.strokeStyle="rgba(74,80,96,.5)";S.rows.forEach(([lab,pts,z])=>{g.beginPath();let a=P(0,S.Y(0),z),b=P(1,S.Y(0),z);g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();const q=P(-0.05,S.Y(S.y0),z);g.fillStyle="#4a5060";g.font="11px JetBrains Mono, monospace";g.fillText(lab,q[0]-50,q[1]);
