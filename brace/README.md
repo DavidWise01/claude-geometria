@@ -163,3 +163,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H060 — Resolved Rings](../docs/h060-resolved-switch.html) · 96³: always reaches; switch between unscaled 6.67 and 7.33, AMBER until scaled
 - [H061 — Is 96³ Enough?](../docs/h061-128-check.html) · 128³ matches at gap 8.5, not at 10 (tombstone 126)
 - [H062 — The Strict Window, and the Rule](../docs/h062-strict-window.html) · penetration stops at the first lost sample; 14 of 39 values change (tombstone 127); the scale-run rule enforced by the headless gate
+
+## v0+34 · the blink (H063–H066)
+- [H063 — A Fourth Grid](../docs/h063-grid-160.html) · gap 10 on four grids: +0.68, +4.18, +2.15, +2.76 (tombstone 128)
+- [H064 — H052, Rechecked](../docs/h064-every-step-strict.html) · the half-cell scatter is real (tombstone 129)
+- [H065 — The First Threshold Under the Rule](../docs/h065-switch-through-rule.html) · 96³'s switch fails at 128³; stays AMBER (tombstone 130)
+- [H066 — The Blink](../docs/h066-the-blink.html) · every dropout frame shows two rings: the detector's 4-cell mask hides the second; continuity window replaces the strict one (tombstone 131)

@@ -1,0 +1,14 @@
+WHAT IT WAS   W4 (v0+34), and the strict window of v0+33 behind it: dropouts are splices of two identities, so the
+              penetration window should end at the first one-ring sample.
+KILLED BY     H066: by the jump test only 6 of the 14 changed runs are splices (separation jumps > 3x the usual step);
+              8 continue smoothly. And at all 4 dropouts whose swirl maps were saved, TWO clear rings are there (61-95%
+              of the peak), in the expected places: the detector lost one because they were within its 4-cell mask.
+              The Re-300 "splice" is a label swap: both rings stay put, the sign of the separation flips.
+CAUSE         I read the tracker's "one ring" as the fluid's. The detector's peak test masks +/- 4 cells round each
+              peak; rings closer than that are counted as one.
+REPLACED BY   the continuity window (follow across a dropout if the separation comes back within 3x the usual step,
+              K = 3 my choice, AMBER), which restores 8 of v0+33's 14 retractions, among them H051's steps as first
+              measured. RETRACTED back to AMBER: H059 "it's the cells" (under the continuity window slow and fast differ
+              at gap 10, +0.68 vs -0.15). And every penetration compared across grids (H055, H061, H063, H065) is AMBER:
+              the 4-cell mask hides a different share of the ring on each grid.
+WHY IT'S KEPT the "dropout" was the instrument blinking, and I spent a turn deciding what the fluid had done in the blink.

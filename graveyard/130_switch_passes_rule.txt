@@ -1,0 +1,6 @@
+WHAT IT WAS   W3 (v0+34): 128^3 at 2x reproduces H060's resolved switch (6.67 reaches, 7.33 crosses), so it passes the
+              standing rule and is stamped LIT.
+KILLED BY     H065: at 128^3 both cross (+2.94 and +1.88 unscaled). The switch moved below 6.67.
+CAUSE         as 128: not converged, and measured with a detector whose blind radius does not scale.
+REPLACED BY   H060's switch stays AMBER; the rule did its job on its first real case.
+WHY IT'S KEPT the first threshold to face the rule did not survive it, and the rule did not bend.

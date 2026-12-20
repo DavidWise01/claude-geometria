@@ -1,0 +1,9 @@
+Written 2026-12-20, before any v0+34 run.
+W1 (H063) 160^3 at 2.5x (R 25, core 5) at gap 25 (10 in 64^3 units): penetration / 2.5 lies within 0.5 cells of the
+   128^3 value (+2.15), so the gap-10 answer has settled between 128^3 and 160^3.
+W2 (H064) Recomputed with the strict window, the five H052 every-step windows give penetrations within 0.3 cells of the
+   same events' strict 10-step values (from H047's runs).
+W3 (H065) 128^3 at 2x, gaps 13.33 and 14.67 (6.67 and 7.33 in 64^3 units): 13.33 reaches without crossing and 14.67
+   crosses, as at 96^3. If so, H060's switch passes the standing rule and is stamped LIT with this scale run cited.
+W4 (H066) In at least 12 of the 14 runs whose value the strict window changed, the separation jumps across the first
+   dropout by more than 3x the median one-sample change: a splice of two identities, not one ring briefly dimmed.

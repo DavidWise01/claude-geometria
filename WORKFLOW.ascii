@@ -464,3 +464,17 @@ RETRACTED         H047 rank 0.88 -> 0.71; H051 step positions (now 9|9.25 reach,
 SCOREBOARD v0+33  caught by a control: V1, V3 by their thresholds; the splice by a value too large to believe ·
                   by a person (me): the splice's cause, and an indent error in my own analysis script
 CANNOT SEE        a grid-converged switch; whether the strict window cuts real merges short
+
+==== v0+34 · 2026-12-20 · the blink (H063–H066) =======================================================
+TRACK predictions brace/fluid/PREDICTIONS-v0+34.txt written before any run (W1-W4)
+TRACK 160         one run at 160^3 (about 25 min) ~~> +2.76 vs 128's +2.15 ~~> W1 DEAD (tombstone 128)
+TRACK H052        no new runs; strict window on stored windows ~~> W2 DEAD (tombstone 129)
+TRACK rule        two 128^3 runs at the 96^3 switch ~~> both cross ~~> W3 DEAD (tombstone 130); AMBER held
+TRACK blink       jump test on the 14 changed runs: 6 splices ~~> W4 DEAD (tombstone 131) ~~> 3 map reruns: two rings
+                  in every dropout frame ~~> the detector's +/-4-cell mask [nobody asked] ~~> continuity window
+RETRACTED         v0+33's strict-window changes reversed for 8 of 14 runs (H051 steps restored as first measured);
+                  H059 "it's the cells" LIT -> AMBER; every cross-grid penetration (H055, H061, H063, H065) AMBER
+                  until the detector's mask scales with the ring
+SCOREBOARD v0+34  caught by a control: W1-W4 by their written thresholds; the scale rule held H060 at AMBER ·
+                  by a person (me): the blink itself (by looking at the maps), and a tangled expression in my analysis
+CANNOT SEE        what the detector misses on any grid until its mask is in units of the ring, not cells

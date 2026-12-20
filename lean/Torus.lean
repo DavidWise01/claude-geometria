@@ -442,4 +442,13 @@ theorem not_converged : 4181 - 2153 > 500 := by decide
 /-- H062 · 14 of 39 values changed under the strict window -/
 theorem fourteen_of_39 : 14 < 39 ∧ 39 - 14 = 25 := by decide
 
+/-! ## v0+34 — a fourth grid, H052 rechecked, the first threshold under the rule, the blink (H063–H066) -/
+/-- H063 · 160³ and 128³ differ by 0.61 cells: more than the 0.5 promised, less than 96³–128³'s 2.03 (thousandths) -/
+theorem closer_not_settled : 2763 - 2153 > 500 ∧ 2763 - 2153 < 4181 - 2153 := by decide
+/-- H066 · a ±4-cell mask means two peaks whose distance is under 4 in both r and z are one peak to the detector:
+    (13,34) and (9,36) are 4 and 2 apart, so the second is masked -/
+theorem masked : (13 - 9 ≤ 4) ∧ (36 - 34 ≤ 4) := by decide
+/-- H066 · 6 of 14 splices; 8 restored -/
+theorem restored : 14 - 6 = 8 := by decide
+
 end Torus
