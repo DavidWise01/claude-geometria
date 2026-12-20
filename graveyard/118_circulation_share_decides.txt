@@ -1,0 +1,7 @@
+WHAT IT WAS   S2 (v0+30): the rear ring's share of the total circulation at closest approach separates passes from
+              merges (a ring that has lost more of its share merges).
+KILLED BY     H048: shares at closest approach run 0.47-0.55 for passes and 0.52 for merges; no threshold either way.
+CAUSE         near the line both rings still carry about half each; the share moves by a few percent over the whole
+              approach, less than it varies between runs.
+REPLACED BY   nothing: circulation share is not what decides. It is still what is conserved at a merge (H032).
+WHY IT'S KEPT what a ring carries and what decides its fate turned out to be different quantities.

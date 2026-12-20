@@ -1,0 +1,7 @@
+Written 2026-12-20, before any v0+30 run.
+S1 (H047) Sampled every 10 steps instead of 40, the half-peak head start at closest approach still separates all twelve
+   core-2 events with one threshold, and the line stays within 0.2 cells of 4.675-4.822.
+S2 (H048) The rear ring's share of the total circulation at closest approach separates passes from merges among the same
+   twelve events with one threshold (a ring that has lost more of its share to the other merges).
+S3 (H049) At core 2.5 the outcome boundary moves up from core 2's (between gaps 9 and 10): gap 9 merges, and at least one
+   of gaps 10 and 11 merges too.
