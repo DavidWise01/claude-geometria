@@ -1,0 +1,10 @@
+WHAT IT WAS   T2 (v0+31): sampled every step through closest approach, the five events whose labels changed at
+              10-step sampling keep their 10-step label, and their penetration moves by under 0.3 cells.
+KILLED BY     H052: the stronger ring at gap 9 changes back to merge (its centres never cross at every step:
+              -0.36, against +0.11 at 10-step sampling); gap 9.5 moves by 0.42 cells and the stronger ring at gap 9
+              by 0.47.
+CAUSE         the closest approach lasts a few steps; a 10-step sample can land on a jitter of the centroid. The
+              measurement carries an uncertainty of about half a cell near the plane.
+REPLACED BY   penetration values near zero quoted with +/- 0.5 cells; a sign of penetration inside that is not a
+              verdict.
+WHY IT'S KEPT the finer the look, the more the near-line answers move: that is the measurement's size, not noise to hide.

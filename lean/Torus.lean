@@ -412,4 +412,14 @@ theorem share_overlaps : 4699 < 5231 ∧ 5485 > 5191 := by decide
 /-- H049/H050 · the switch moves one gap per half cell of core: core (in tenths) 15, 20, 25 → first passing gap 9, 10, 11 -/
 theorem one_gap_per_half_core : ∀ k : Nat, k < 3 → (9 + k) - 9 = (15 + 5 * k - 15) / 5 := by decide
 
+/-! ## v0+31 — steps not a slope, every step, the cores by crossing, the tracker refuses (H051–H054) -/
+/-- H051 · two thresholds a quarter gap wide (gaps in quarters: 35 | 36 reach, 39 | 40 cross) and a flat between -/
+theorem two_steps : 36 - 35 = 1 ∧ 40 - 39 = 1 ∧ 39 - 36 = 3 := by decide
+/-- H052 · the largest move at every-step sampling, 0.468 cells, is under half a cell -/
+theorem half_cell : 468 < 500 := by decide
+/-- H053 · the cores keep their order: crossing gaps 9 < 10, core 2.5 above 11 -/
+theorem order_kept : 9 < 10 ∧ 10 < 12 := by decide
+/-- H054 · three lost samples from index 2 of a length-7 record: indices 2..6 refused -/
+theorem refused_count : 7 - 2 = 5 := by decide
+
 end Torus

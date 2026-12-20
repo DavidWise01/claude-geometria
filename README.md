@@ -398,3 +398,11 @@ event. A late forecast is never wrong but cannot call most merges (tombstones 11
 through before merging, further the bigger its head start (rank correlation 0.88). The switch moves one gap per 0.5 of
 core; its edges depend on the ruler; its yes/no labels depend on how often you sample (tombstones 117–118).
 H046's "line pinned to 4.675–4.822" is retracted to AMBER.
+
+## v0+31 — steps, not a slope (H051–H054)
+
+[H051](docs/h051-quarter-gaps.html) · [H052](docs/h052-every-step.html) · [H053](docs/h053-core-switches.html) ·
+[H054](docs/h054-tracker-refuses.html). At quarter-cell gaps the band shows two sharp steps (reaching the front ring's
+plane between gaps 8.75 and 9; crossing it between 9.75 and 10) with a flat between. Near-line values carry about half
+a cell. The cores keep their order but not the "one gap per half cell" step (retracted). The tracker now refuses
+positions after a ring is lost (tombstones 119–121).
