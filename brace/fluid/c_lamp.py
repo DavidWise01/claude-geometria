@@ -41,4 +41,10 @@ check(detect(two_,'mask4')[1][2]<0.01,'KNOWN-BAD: the old 4-cell mask does not')
 check(detect(one_)[1][2]==0.0,'one noisy ring is one ring')
 flat=gb(10,30,2,1.0); flat[7,36]=flat[7,37]=0.6; flat[6:9,35:39]=np.maximum(flat[6:9,35:39],0.3); flat[7,36]=flat[7,37]=0.6
 check(detect(flat)[1][2]>0.5,'a second ring whose top is two equal cells is still found')
+import evidence
+try: evidence.load('h051-quarter-gap-10'); refused_old=False
+except ValueError: refused_old=True
+check(refused_old,'KNOWN-BAD: an old-detector run is refused where the basin detector is needed')
+check(evidence.load('h068-basin-64-gap-10')['crossings']!=None,'a basin-detector run loads')
+check(evidence.load('h051-quarter-gap-10',need=None)['t'][0]==0,'an old run still loads when no detector is required')
 print({'assertions':n_})

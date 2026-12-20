@@ -496,3 +496,19 @@ SCOREBOARD v0+35  caught by a control: Y3 by its threshold; the ocho gate's no-n
 CANNOT SEE        whether any pass/merge line exists at smaller gaps; why gap 10 does not converge
 CORRECTION v0+35  the no-numpy rebuild problem above was caught by me before CI ran, not by the gate: move it to the
                   person column. Controls this turn: Y3's threshold only.
+
+==== v0+36 · 2026-12-20 · where the grids agree (H071–H074) ===========================================
+TRACK predictions brace/fluid/PREDICTIONS-v0+36.txt written before any run (Z1-Z4)
+TRACK small gaps  6 runs, 64^3 and 96^3, gaps 6/7/8 ~~> Z1 LIT (64^3 line 7|8, AMBER) ~~> Z2 DEAD (tombstone 135)
+TRACK share       2/5/10% recorded on every sample of those runs ~~> Z3 LIT, 166 of 166
+TRACK grids       no new runs; 128 vs 160 on the 64^3 scale ~~> Z4 DEAD at 4.94% (tombstone 136, near miss) ~~>
+                  crossing time 370, 364, 362, 360 converging [nobody asked] LIT, scale runs cited on the page
+TRACK manifest    DETECTOR.json for 172 files (124 mask4, 15 mask4-derived, 9+ basin, 24 none); evidence.load guard;
+                  lamp brace-c 22 assertions with the refusal as known-bad; my first labelling marked automata and
+                  flux files as old-detector, fixed before shipping
+SCOREBOARD v0+36  caught by a control: Z2, Z4 by their thresholds; the scale rule flagged H073's "step" claim until it
+                  cited its scale runs · by a person (me): the over-broad first manifest; a drawing that a later
+                  definition would have overridden
+CANNOT SEE        the 96^3 line below gap 6; whether crossing time keeps converging past 160^3
+CORRECTION v0+36  the scale rule did not run against an uncited H073: I added the citation when I saw the "step" claim
+                  would trip it. Move that from the control column to the person column.

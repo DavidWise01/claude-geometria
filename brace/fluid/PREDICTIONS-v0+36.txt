@@ -1,0 +1,8 @@
+Written 2026-12-20, before any v0+36 run.
+Z1 (H071) With the basin detector a pass/merge line exists at smaller gaps: at 64^3 gap 6 merges without the centres
+   crossing, and gap 8 crosses.
+Z2 (H071) 96^3 (1.5x) gives the same outcome as 64^3 at each of gaps 6, 7, 8 (64^3 units).
+Z3 (H072) The second ring's peak is the same cell at basin shares 2%, 5% and 10% in at least 99% of samples where any
+   share finds a second ring above a quarter of the first.
+Z4 (H073) At gap 10 the 128^3 and 160^3 rings already differ before they meet: scaled core size (sigma_r / L) differs
+   by more than 5% at the scaled time when the 128^3 rings are 2 scaled cells apart.

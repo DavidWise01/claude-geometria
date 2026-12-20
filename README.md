@@ -439,3 +439,11 @@ Four grids at gap 10 have not settled; the first threshold tested under the scal
 every re-measured run crosses on every grid.** The 64³ "never reaches" regime, and H036–H054's line, band and steps with
 H055/H059's explanations of them, were measurements of the old detector's 4-cell blind spot (tombstone 134). The
 penetration windows are retired (132). Gap 10 is still not converged across grids (133); gap 8.5 rises with resolution.
+
+## v0+36 — where the grids agree (H071–H074)
+
+[H071](docs/h071-smaller-gaps.html) · [H072](docs/h072-basin-share.html) · [H073](docs/h073-before-they-meet.html) ·
+[H074](docs/h074-evidence-manifest.html). With the new detector a real pass/merge line appears at 64³ (between gaps 7 and
+8) and moves below 6 at 96³ (tombstone 135). The detector's one setting does not matter. **The crossing time at gap 10
+converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
+disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.

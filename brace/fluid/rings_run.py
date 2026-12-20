@@ -2,12 +2,13 @@
 #   python3 rings_run.py NAME N R a Gamma d tau steps every
 import sys, os, json, time, numpy as np
 HERE=os.path.dirname(os.path.abspath(__file__)); EV=os.path.join(os.path.dirname(HERE),'evidence'); sys.path.insert(0,HERE)
-import lbm, lbmc; from analyze import Analyzer; from passes import threads, refuse_from, refused, crossings
+import lbm, lbmc; from analyze import Analyzer, detect; from passes import threads, refuse_from, refused, crossings
 name=sys.argv[1]; N=int(sys.argv[2]); R,A,G,D,TAU=map(float,sys.argv[3:8]); STEPS,EVERY=int(sys.argv[8]),int(sys.argv[9]); NU=(TAU-0.5)/3
 G2=G*(float(sys.argv[10]) if len(sys.argv)>10 else 1.0)   # v0+27: rear ring circulation (optional ratio)
 PI_EVERY=int(os.environ.get('PI_EVERY','4'))
 WIN=[int(x) for x in os.environ['SAMPLE_WINDOW'].split(',')] if os.environ.get('SAMPLE_WINDOW') else None
-MAPT=set(int(x) for x in os.environ.get('MAP_TIMES','').split(',') if x); MAPS={}   # v0+32: swirl maps kept at these steps   # v0+31: every step inside [lo,hi]   # v0+27: store Pi(k) every PI_EVERY samples (default 4, as before)
+SHARES=[float(x) for x in os.environ.get('SHARES','').split(',') if x]   # v0+36: the second ring at other basin shares
+MAPT=set(int(x) for x in os.environ.get('MAP_TIMES','').split(',') if x); MAPS={}; SHR=[]   # v0+32: swirl maps kept at these steps   # v0+31: every step inside [lo,hi]   # v0+27: store Pi(k) every PI_EVERY samples (default 4, as before)
 Z1=N*0.4; u0=lbm.velocity_from_vorticity(lbm.ring_vorticity(N,R,A,G,Z1)+lbm.ring_vorticity(N,R,A,G2,Z1-D)); an=Analyzer(N)
 rows=[]; prev=None; t0=time.time()
 for t,u in lbmc.run(u0,TAU,STEPS,1 if WIN else EVERY):
@@ -17,6 +18,7 @@ for t,u in lbmc.run(u0,TAU,STEPS,1 if WIN else EVERY):
         dd=lambda p,q:(p[0]-q[0])**2+((p[1]-q[1]+N/2)%N-N/2)**2
         if dd(pk[0],prev[0])+dd(pk[1],prev[1])>dd(pk[0],prev[1])+dd(pk[1],prev[0]): pk=[pk[1],pk[0]]; pc=[pc[1],pc[0]]; pcs={k:[v[1],v[0]] for k,v in pcs.items()}; cc=[cc[1],cc[0]]; shp=[shp[1],shp[0]]
     prev=pk; rows.append({'t':t,'rc':pc,'rcs':pcs,'circ':cc,'shape':shp,'E':o['E'],'Omega':o['Omega'],'umax':o['umax'],'rings':pk,'shell':o['shell'][:N//3].round(10).tolist(),'T':o['T'][:N//3].round(12).tolist(),'closure':o['closure'],'Pi':o['Pi'][:N//3].round(12).tolist()})
+    if SHARES: SHR.append({str(x):[[float(v) for v in p] for p in detect(o['M'],'basin',x)] for x in SHARES})
     if t in MAPT: MAPS[str(t)]=o['M'][:N//2+1].round(5).tolist()
     if t%(EVERY*20)==0 and not (WIN and WIN[0]<=t<=WIN[1] and t%EVERY): print(name,t,round(o['E'],4),[[round(x,2) for x in p] for p in pk],round(time.time()-t0),flush=True)
 ts=np.array([r['t'] for r in rows]); st=np.array([[r['rings'][0][2],r['rings'][1][2]] for r in rows]); two=(st.min(1)>0.25*np.maximum(st.max(1),1e-12))  # weaker peak at least a quarter of the stronger (order-free)
@@ -32,7 +34,7 @@ th=threads(ts.tolist(),RF(dZ),two.tolist()); xc=crossings(ts.tolist(),RF(dZc),tw
 E=np.array([r['E'] for r in rows]); Om=np.array([r['Omega'] for r in rows]); dE=np.gradient(E,ts); ratio=(-dE/(NU*Om))[2:-2]
 Tsum=[r['closure'] for r in rows[1:]]
 out={'name':name,'N':N,'R':R,'a':A,'Gamma':G,'d0':D,'tau':TAU,'nu':NU,'Re':G/NU,'steps':STEPS,'every':EVERY,'umax':float(max(r['umax'] for r in rows)),
-  'G2':G2,'refused_from':int(ts[STOP]) if STOP<len(ts) else None,'t':ts.tolist(),'dZ':RF(dZ),'dZc':RF(dZc),'dRc':RF(dRc),'cuts':CUTS,'circ':[[round(x,5) for x in r['circ']] for r in rows],'dR':RF(dR),'two':two.tolist(),'strengths':st.round(5).tolist(),'two_fraction':float(two.mean()),'passes':passes,'crossings':xc,'threads_wholecell':th,'threads':th,'shape':refused([r['shape'] for r in rows],STOP),'maps':MAPS,
+  'G2':G2,'refused_from':int(ts[STOP]) if STOP<len(ts) else None,'t':ts.tolist(),'dZ':RF(dZ),'dZc':RF(dZc),'dRc':RF(dRc),'cuts':CUTS,'circ':[[round(x,5) for x in r['circ']] for r in rows],'dR':RF(dR),'two':two.tolist(),'strengths':st.round(5).tolist(),'two_fraction':float(two.mean()),'passes':passes,'crossings':xc,'threads_wholecell':th,'threads':th,'shape':refused([r['shape'] for r in rows],STOP),'maps':MAPS,'shares':SHR,'detector':an.detector,
   'first_single':next((int(t) for t,v in zip(ts,two) if not v),None),'balance_ratio_mean':float(ratio.mean()),'balance_ratio_min':float(ratio.min()),'balance_ratio_max':float(ratio.max()),
   'transfer_closure_max':float(max(Tsum)),'transfer_closure_median':float(np.median(Tsum)),'Pi_max':[float(max(r['Pi'])) for r in rows],'shell':[r['shell'] for r in rows][::PI_EVERY],'T':[r['T'] for r in rows][::PI_EVERY],'Pi':[r['Pi'] for r in rows][::PI_EVERY],'shell_t':ts[::PI_EVERY].tolist(),
   'energy':E.round(8).tolist(),'seconds':round(time.time()-t0,1)}
