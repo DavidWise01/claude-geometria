@@ -422,4 +422,14 @@ theorem order_kept : 9 < 10 ∧ 10 < 12 := by decide
 /-- H054 · three lost samples from index 2 of a length-7 record: indices 2..6 refused -/
 theorem refused_count : 7 - 2 = 5 := by decide
 
+/-! ## v0+32 — the same rings bigger, not pressed flat, fatter rings further out, the centres decide (H055–H058) -/
+/-- H055 · exact similarity: lengths ×3/2 and the same Γ and ν give times ×9/4; the core-diffusion ratio 4νt/a² is unchanged
+    (in the form (t·9/4)/(a²·9/4) = t/a²) -/
+theorem similarity (t a2 : Nat) (h : 0 < a2) : (t * 9) / (a2 * 9) = t / a2 := by
+  rw [Nat.mul_div_mul_right t a2 (by decide : 0 < 9)]
+/-- H056 · stretched, not squashed: 1.39 > 0.8 (hundredths) -/
+theorem stretched : 139 > 80 := by decide
+/-- H058 · peaks call 11 passes, centres 4, disagreeing on 7 -/
+theorem counters : 11 - 4 = 7 := by decide
+
 end Torus

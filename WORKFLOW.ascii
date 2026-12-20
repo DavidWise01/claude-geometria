@@ -426,3 +426,19 @@ SCOREBOARD v0+31  caught by a control: T1, T2, T3 by their written thresholds; t
                   (me): a drawing window that ran into refused samples (TypeError on null; window shortened)
 CANNOT SEE        the steps on another board size; whether the flat between them is a real regime or the ruler's
                   half-cell blur
+
+==== v0+32 · 2026-12-20 · fluid or ruler: ruler (H055–H058) ===========================================
+TRACK predictions brace/fluid/PREDICTIONS-v0+32.txt written before any run (U1-U4); the user's message cut off at
+                  #4 and was read as gaps 11.5, 12, 12.5 (the earlier recommendation's text)
+TRACK counter     passes.crossings by centres; rings_run reports it; lamp brace-c 15 assertions incl. a peak swap
+                  that must not count LIT (U3)
+TRACK scale       9 runs at 96^3, R 15, core 3 (about 85 s each) ~~> every gap crosses 3.3-4.5 cells ~~> U1 DEAD
+                  (tombstone 122) ~~> the 64^3 band is a lattice result
+TRACK shape       6 runs at 64^3 with core shapes and maps ~~> stretched not flattened ~~> U2 DEAD (tombstone 123)
+TRACK core 2.5    3 runs ~~> no crossing ~~> U4 DEAD (tombstone 124)
+RETRACTED         as fluid behaviour (kept LIT as 64^3 lattice measurements): H036 cutoff, H039-H046 lines and
+                  narrowings, H047 penetration slope, H049/H050 core spacing, H051 steps, H053 core switches
+SCOREBOARD v0+32  caught by a control: U1, U2, U4 by their written thresholds; the scale test itself, which is the
+                  control the band pages never had · by a person (me): a JS property name with a dot in it (twice),
+                  an identity that read a stored flag instead of the data, and my draft's counter totals (11/4, not 13/5)
+CANNOT SEE        which lattice effect makes the band (core cells or Mach number); the switch for resolved rings

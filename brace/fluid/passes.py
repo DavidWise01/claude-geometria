@@ -20,3 +20,8 @@ def refuse_from(two,K=3):
     return len(two)
 def refused(values,stop):
     return [v if i<stop else None for i,v in enumerate(values)]
+
+# v0+32: the verdict is whether the ring CENTRES cross (sub-cell dZc), not whether the whole-cell peaks swap. H051 and
+# H053 found the peak cells swapping with the centres short of each other (core 2 gaps 9-9.75, core 2.5 gaps 10-11).
+def crossings(t,dZc,two):
+    return threads(t,dZc,two)

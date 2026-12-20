@@ -1,0 +1,6 @@
+WHAT IT WAS   U4 (v0+32): at core 2.5 (64^3) the ring centres cross at one or more of gaps 11.5, 12, 12.5.
+KILLED BY     H057: none crosses. Penetration -0.74, -0.31, -0.20: rising toward the plane, short of it.
+CAUSE         unknown; core 2.5 at R 10 is a fatter ring (a/R 0.25) on the same 64^3 lattice whose steps H055 shows
+              are lattice-dependent.
+REPLACED BY   core 2.5's switch lies above gap 12.5 at 64^3 (AMBER as fluid behaviour, as 122).
+WHY IT'S KEPT the cores' order stands on a board that has just been shown to shape the answer.

@@ -56,4 +56,16 @@ class Analyzer:
             # v0+30: what each ring carries. Circulation share: the positive swirl summed over the cells nearer each
             # peak (as H032 measured it), no threshold.
             out['circ']=[float(np.where((d2[i]<=d2[1-i])&(M>0)&np.isfinite(M),M,0.0).sum()) for i in range(2)]
+            # v0+32: each ring's core shape. Swirl-weighted spread in r and in z over the cells nearer its peak with at
+            # least half the peak's swirl (the H036 region): a round core has sigma_z / sigma_r near 1, a core pressed
+            # flat against the other ring along the axis has it well below 1.
+            sh=[]
+            for i,p in enumerate(pk):
+                sel=(d2[i]<=d2[1-i])&(M>=0.5*max(p[2],1e-30))&np.isfinite(M); w=np.where(sel,M,0.0); W=w.sum()
+                if W>0 and p[2]>0:
+                    mr=(w*rr).sum()/W; mz=(w*dz[i]).sum()/W
+                    sh.append([float(np.sqrt((w*(rr-mr)**2).sum()/W)),float(np.sqrt((w*(dz[i]-mz)**2).sum()/W))])
+                else: sh.append([None,None])
+            out['shape']=sh
+            out['M']=M
         return out

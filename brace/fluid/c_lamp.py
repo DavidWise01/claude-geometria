@@ -28,4 +28,9 @@ check(stop==2 and kept[:2]==[-3.0,-1.0] and all(v is None for v in kept[2:]),'po
 check(max(zs)>100,'KNOWN-BAD: without refusal a wrapped position (133.7) is readable')
 check(refuse_from([True,False,False,True,True])==5,'two lost samples then found again is not a loss')
 check(len(threads([0,10,20,30],[2,None,None,-2],[True,True,True,True]))==1,'refused (None) samples are skipped, not counted')
+from passes import crossings
+tt=[0,10,20,30,40]; dZ=[3,1,-1,-2,-3]; dZc=[3.0,1.2,0.6,0.5,0.7]; tw=[True]*5
+check(len(threads(tt,dZ,tw))==1,'KNOWN-BAD: the whole-cell counter calls a pass when only the peak cells swap')
+check(len(crossings(tt,dZc,tw))==0,'the centre counter does not: the centres never crossed')
+check(len(crossings(tt,[3.0,1.0,-0.4,-2.0,-3.0],tw))==1,'a real crossing of centres is counted')
 print({'assertions':n_})

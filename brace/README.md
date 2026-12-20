@@ -151,3 +151,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H052 — Every Step](../docs/h052-every-step.html) · near-line values move up to 0.47 cells; one label flips back (tombstone 120)
 - [H053 — The Cores, by Crossing](../docs/h053-core-switches.html) · order kept (1.5 at 9, 2 at 10, 2.5 above 11); H049/H050 step size retracted (tombstone 121)
 - [H054 — The Tracker Refuses](../docs/h054-tracker-refuses.html) · no position after three lost samples; known-bad in lamp brace-c
+
+## v0+32 · fluid or ruler: ruler (H055–H058)
+- [H055 — The Same Rings, Bigger](../docs/h055-scaled-up.html) · 1.5× scale, same Reynolds number: every gap crosses deeply; H036–H054's band is a 64³ lattice result (tombstone 122)
+- [H056 — Not Pressed Flat](../docs/h056-flat-stretch-shape.html) · rear core stretched along the axis, as at gap 10 (tombstone 123)
+- [H057 — Fatter Rings, Further Out](../docs/h057-core-25-further.html) · core 2.5 no crossing through 12.5 (tombstone 124)
+- [H058 — The Centres Decide](../docs/h058-centres-decide.html) · pass counter now needs centres to cross; known-bad in lamp brace-c

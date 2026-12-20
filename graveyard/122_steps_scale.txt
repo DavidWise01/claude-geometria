@@ -1,0 +1,13 @@
+WHAT IT WAS   U1 (v0+32): the two steps of H051 are fluid behaviour, so the same shape scaled 1.5x (96^3, R 15, core 3,
+              gaps 12.75-15.75, same Reynolds number) shows them again at 1.5x the gaps.
+KILLED BY     H055: at 1.5x every one of the nine gaps crosses, and deeply (3.3 to 4.5 cells after scaling back,
+              against -4.6 to +1.1 at 64^3). No step, no flat. At the gap matching 8.5, where 64^3 rings never reach
+              the plane, the scaled rings go 4 cells through.
+CAUSE         the scaled runs are the same incompressible flow (same Re, same ring proportions, same core-diffusion
+              ratio 4 nu t / a^2) and differ in two lattice things: 3 cells across the core instead of 2, and a lower
+              Mach number (velocities 1.5x smaller). The 64^3 steps depend on one or both.
+REPLACED BY   H036-H054's thresholds, steps and band are results of the 64^3 lattice with a 2-cell core: LIT as
+              lattice measurements, AMBER as fluid behaviour. For resolved rings of the same proportions, the switch
+              lies below scaled gap 8.5.
+WHY IT'S KEPT the test I proposed to tell fluid from ruler said: ruler. Ten versions of narrowing a line were
+              narrowing a property of the grid.

@@ -1,0 +1,7 @@
+WHAT IT WAS   U2 (v0+32): in the flat stretch (gaps 9-9.75, 64^3) the rear ring stops at the front ring's plane
+              because its core is pressed flat along the axis, sigma_z / sigma_r <= 0.8.
+KILLED BY     H056: at closest approach the rear core is STRETCHED along the axis, sigma_z / sigma_r 1.39 to 1.49,
+              the same as at gap 10 (1.43), where it crosses. At gap 8.75, which never reaches, it is 2.02.
+CAUSE         the core shape at closest approach does not tell the flat stretch from its neighbours.
+REPLACED BY   no mechanism for the flat stretch; and H055 says the flat itself is a 64^3 lattice effect.
+WHY IT'S KEPT I guessed a picture before measuring it; the picture was the wrong way round.

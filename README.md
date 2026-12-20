@@ -406,3 +406,11 @@ H046's "line pinned to 4.675–4.822" is retracted to AMBER.
 plane between gaps 8.75 and 9; crossing it between 9.75 and 10) with a flat between. Near-line values carry about half
 a cell. The cores keep their order but not the "one gap per half cell" step (retracted). The tracker now refuses
 positions after a ring is lost (tombstones 119–121).
+
+## v0+32 — fluid or ruler: ruler (H055–H058)
+
+[H055](docs/h055-scaled-up.html) · [H056](docs/h056-flat-stretch-shape.html) · [H057](docs/h057-core-25-further.html) ·
+[H058](docs/h058-centres-decide.html). **Scaled up 1.5× at the same Reynolds number, every gap crosses deeply: the steps
+and band of H036–H054 are a property of the 64³ lattice with a 2-cell core** (LIT as lattice measurements, AMBER as
+fluid behaviour; tombstone 122). The flat stretch is not a squashed core (123); core 2.5 still does not cross by 12.5
+(124). The pass counter now judges by ring centres.
