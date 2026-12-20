@@ -1,0 +1,10 @@
+WHAT IT WAS   E2 (v0+41): the oval cores from first principles. Area from core volume plus diffusion; shape from the
+              steady elliptical vortex patch in the other ring's strain; speed from one width standing for the oval,
+              radial width (E2r) or the mean of the two (E2mean). Within 1.5% at gaps 14 and 16.
+KILLED BY     H091: E2r +0.9% at 14 but +2.6% at 16; E2mean +15% and +20%.
+CAUSE         the shape comes out the wrong way round. The model stretches the rear core ACROSS the path (11.7 by 4.1
+              at gap 16); the lattice stretches it ALONG the path (about 2 to 1). E2r's better numbers at gap 14 come
+              with the wrong picture, so they are not credited. The rear radius again shrinks too far (4.9 against 6.6).
+REPLACED BY   still open: whatever lengthens the rear core along the path is not the quasi-steady strain of the front
+              ring at the core centre.
+WHY IT'S KEPT a model that gets closer for the wrong reason is the most dangerous kind; the side check caught it.

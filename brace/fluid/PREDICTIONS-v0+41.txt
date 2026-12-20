@@ -1,0 +1,19 @@
+v0+41 · 2026-12-20 · E3 written and pushed before its run starts.
+E3  Re 300, 96^3, gap 8.5, every lattice step sampled from 540 to 660: the crossing is within 5% of the thin model's
+    283.30 (the v0+40 run, sampled every 20 steps, gave 267.30 with a bracket of 266.7-275.6, i.e. -5.65%). Expected:
+    it stays outside (I read the coarse interpolation as fair), but the threshold is unchanged.
+E1  (appended after the 160^3 gap-12 early third is in hand, before the full run finishes)
+E2  (appended with the oval-core model's code, before that model is run)
+E2  (written with brace/fluid/oval_model.py as committed here, before it is run on any gap.) Oval cores from first
+    principles: area from core volume plus diffusion, shape from the steady elliptical patch in the other ring's strain,
+    nothing fitted. Two variants for the width that sets the speed, both sealed:
+    E2r    (a_r):            within 1.5% of 128^3 at gaps 14 (726.42) and 16 (947.27).
+    E2mean ((a_r+a_z)/2):    the same.
+    Side check, not a pass/fail: the rear core comes out longer along z than across (the lattice shows about 2x).
+    No expectation on which variant passes.
+E1  (written after the early-third run h090-early-160-gap-30 ended at t = 176, before the full run reaches crossing.)
+    Recipe: brace/fluid/early_forecast.py as committed here. Forecast for 160^3 gap 12: 546.16. Pass: within 1.5% of the
+    full run's crossing.
+    Said plainly: this is not blind. 160^3 gap 12 was run in v0+37 (525.65 at H075), and on the two gaps already seen
+    the same recipe was 3.1% and 4.9% late. So I expect it to fail, by about 4%. Straight lines fitted to the first
+    third miss what the cores do later. Sealed unchanged rather than retuned toward a number I already know.

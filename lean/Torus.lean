@@ -519,4 +519,14 @@ theorem re300_85_miss : (28330 - 26730) * 20 > 28330 := by decide
 /-- H089 · ring order: swapping twice is the identity, so a reordered file is never swapped back -/
 theorem swap_swap (a b : Nat) : (b, a).swap = (a, b) := rfl
 
+/-! ## v0+41 — three sealed tests, three misses (H090–H092) -/
+/-- H090 · E1 DEAD: 546.16 against 525.34 is more than 1.5% late (hundredths) -/
+theorem early_third_late : (54616 - 52534) * 1000 > 15 * 52534 := by decide
+/-- H091 · E2r DEAD at gap 16: 971.67 against 947.27, more than 1.5% -/
+theorem oval_r_late : (97167 - 94727) * 1000 > 15 * 94727 := by decide
+/-- H091 · the side check: the model's rear core is wider across (1171) than along (405), hundredths of a cell -/
+theorem wrong_way_round : 405 < 1171 := by decide
+/-- H092 · E3 DEAD: 266.99 is more than 5% below 283.30 -/
+theorem every_step_miss : (28330 - 26699) * 20 > 28330 := by decide
+
 end Torus
