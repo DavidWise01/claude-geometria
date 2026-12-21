@@ -727,3 +727,24 @@ SCOREBOARD v0+48  caught by a control: the retraction (the ruler comparison); L1
                   caught by a person (me): none
 CANNOT SEE        why length per radius is ~2 (or why it rises with gap); whether 0.52 of the pass holds at other
                   Reynolds numbers; anything off the axis plane the maps cut
+
+==== v0+49 · 2026-12-21 · the onset follows the ring, not the clock (H112-H113) ===================
+TRACK predictions PREDICTIONS-v0+49.txt: M1-M3 pushed before the runs (b8100ff); M4 appended and pushed mid-run
+                  (709304f) before any run output was read (the logs held only their step-0 lines)
+TRACK ratio       [nobody asked a run for it] why length-per-radius rose with gap ~~> fit windows differ (t 100 to
+                  825 / 1000 / 1175) and the curve steepens late ~~> one common window: sigma_z per radius 0.94, 0.83,
+                  0.85 (was 0.94, 1.02, 1.10); 80% length 1.68, 1.82, 1.94 still rises ~~> AMBER
+TRACK onset clock gap 14: 0.479 of the pass ~~> M1 DEAD [x] (gap 21: 0.492, inside); Re 300: 0.589 ~~> M2 DEAD [x]
+TRACK onset ring  rear radius at onset 16.45 (14), 16.94 (21), 15.94 (Re 300) ~~> M4 LIT ~~> all six runs 15.9-16.9
+                  cells, ~0.82 of the start ~~> the onset waits for the ring to shrink, not for the pass clock (AMBER on
+                  why)
+TRACK gap 21      power law through 19 and 20 extended one step: 1745 ~~> measured 1746.04 ~~> M3 LIT (+0.06%)
+TRACK ledger      readers for batik, marbling (kept paint area at the bobber, within 1.5 px), engraving; picture 107
+                  woodcut from H112
+SCOREBOARD v0+49  caught by a control: M1, M2 DEAD and M3, M4 LIT by their rules; the woodcut's first reader count
+                  (two notches 3.7 px apart read as one) by its test; a git warning that stopped last turn's commit
+                  is not repeated (add and commit split)
+                  caught by a person (me): none
+CANNOT SEE        why 0.82 of the start radius; whether it is a share of R or a fixed core-to-radius ratio (one
+                  core size tried); one check mid-turn read the machine's uptime as 4 minutes while the runs were
+                  still at step 0, and I do not know why (the runs finished whole, every row present)

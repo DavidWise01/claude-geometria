@@ -606,4 +606,14 @@ theorem coarse_grid_agrees : (113560 - 113102) * 50 ≤ 113560 := by decide
 /-- H111 · the steps between grids shrink: 96→128 (458) larger than 128→160 (181), in hundredths -/
 theorem grids_settle : 113741 - 113560 < 113560 - 113102 := by decide
 
+/-! ## v0+49 — the onset follows the ring, not the clock (H112–H113) -/
+/-- H112 · M1 DEAD: gap 14's onset share (0.4789) is under the sealed floor 0.49 (ten-thousandths) -/
+theorem onset_early_at_14 : 4789 < 4900 := by decide
+/-- H112 · M2 DEAD: Re 300's onset share (0.5885) is over the sealed ceiling 0.55 (ten-thousandths) -/
+theorem onset_late_at_re300 : 5500 < 5885 := by decide
+/-- H112 · M4 LIT: the rear radius at onset for 14, 21, Re 300 lies in 15.5–17.1 cells (thousandths; 15.939 low, 16.939 high) -/
+theorem onset_at_radius : 15500 ≤ 15939 ∧ 16939 ≤ 17100 := by decide
+/-- H113 · M3 LIT: gap 21's pass 1746.04 is within 2% of the sealed 1745 (hundredths) -/
+theorem gap21_called : (174604 - 174500) * 50 ≤ 174500 := by decide
+
 end Torus
