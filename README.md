@@ -448,6 +448,13 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+50 — the radius rule, tested three ways (H114–H115)
+
+[H114](docs/h114-radius-rule-tested.html) · [H115](docs/h115-clock-from-the-curve.html).
+The onset radius (sealed 15.5–17.1 cells) holds at Reynolds number 150 (16.21, N2 LIT) but not with a thicker core
+(17.12, N1 DEAD) or at gap 23 (17.37, N4 DEAD): it barely moves with viscosity and moves with the starting geometry.
+The onset time at gap 23, forecast from the five-gap power law at 1078 ± 7%, came in at 1035.8 (−3.9%, N3 LIT).
+
 ## v0+49 — the onset follows the ring, not the clock (H112–H113)
 
 [H112](docs/h112-onset-follows-the-ring.html) · [H113](docs/h113-gap-21-called.html).

@@ -748,3 +748,22 @@ SCOREBOARD v0+49  caught by a control: M1, M2 DEAD and M3, M4 LIT by their rules
 CANNOT SEE        why 0.82 of the start radius; whether it is a share of R or a fixed core-to-radius ratio (one
                   core size tried); one check mid-turn read the machine's uptime as 4 minutes while the runs were
                   still at step 0, and I do not know why (the runs finished whole, every row present)
+
+==== v0+50 · 2026-12-21 · the radius rule, tested three ways (H114-H115) ===========================
+TRACK predictions PREDICTIONS-v0+50.txt: N1-N4 pushed before the runs (b6b5328)
+TRACK forecast    [no run] onset vs gap 14-21: power law exponent 2.215 -> 1078.5 at 23; leave-one-out missed 21 by
+                  +6.2% -> band 7%; radius clock rejected (already 950 vs 859.5 at 21)
+TRACK core size   a = 5, gap 17.5 ~~> onset radius 17.12 (band to 17.1) ~~> N1 DEAD [x], onset earlier (508 vs 599)
+TRACK viscosity   Re 150, gap 17.5 ~~> 16.21 ~~> N2 LIT; with Re 200 16.35 and Re 300 15.94 the radius spans 0.41
+TRACK gap 23      onset 1035.77 vs 1078 +- 7% ~~> N3 LIT (-3.9%); radius 17.37 ~~> N4 DEAD [x] (the seal said the
+                  rise from 16 on might carry it out; it did)
+TRACK narrowing   v0+49 "the onset waits for the ring to shrink by a fifth" holds across viscosity only; core size and
+                  wide gaps move it. Not a fixed core-to-radius ratio either (0.245 vs 0.292). AMBER on what sets it.
+TRACK ledger      readers for mezzotint, chalkboard (box drawn to the written L/H), airbrush (one glint at the
+                  brightest point); picture 108 in the style of a patent drawing, labelled not a patent
+SCOREBOARD v0+50  caught by a control: N1, N4 DEAD and N2, N3 LIT by their rules; the airbrush reader's arrow name
+                  missed by the reader audit until registered; a wrong sentence about the fit's residuals (I said it
+                  overshot both by about 4%; it is 2.5% and 3.9%) caught by me before the build
+                  caught by a person (me): 1 (that sentence)
+CANNOT SEE        what sets the onset radius; a third core size; whether the gap trend is the ring's starting
+                  separation relative to its radius
