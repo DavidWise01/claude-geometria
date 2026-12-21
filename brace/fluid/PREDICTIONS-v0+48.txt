@@ -1,0 +1,15 @@
+v0+48 · 2026-12-21 · written and pushed before any run below starts. The ridge measure is still v45_head.py (sha256
+prefix 41ed918546175483), unchanged.
+
+Found before sealing (no run, h108 maps and stored shapes): on gap 17.5 the two shape rulers agree, correlation 0.95.
+H093's swirl-weighted aspect (sigma_z / sigma_r over the half-peak region) is 2.006 at t 600 and 1.95 at t 575, where
+the 80% region first passed 2. So v0+47's explanation of K1 ("sealed from one ruler, measured with another") is
+retracted: the 400 came from extrapolating closer gaps, not from a different ruler. From here the ONE ruler for core
+shape is H093's (smooth, stored every step); the 80% region (whole cells, steps of up to 25%) is kept as a check.
+
+L1a At gaps 16 and 19 (128^3, from t = 0, maps every 50 steps): the rear core's 80% region gains 2.0 +- 0.5 cells of
+    length per cell of radius lost (map peak radius), fitted from t = 100 to where tracking ends (gap 17.5: 2.0).
+L1b Same runs, the one ruler: d(sigma_z) / d(-Rc) for the rear ring from t = 100 to where tracking ends is
+    1.04 +- 25% (0.78 to 1.30) (gap 17.5: 1.04).
+L3  Same runs: at the first map where the 80% aspect exceeds 2, H093's aspect is 1.95 +- 0.25.
+L2  96^3 (core 3), gap 17.5, never run: the locked ridge measure's middle passes within 2% of 1135.6 (1112.9 to 1158.3).
