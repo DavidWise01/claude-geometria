@@ -592,3 +592,21 @@ SCOREBOARD v0+41  caught by a control: E1, E2, E3 by their thresholds; E2's side
                   wrong reason · by a person (me): the ledger's failing checks were already failing on main
 CANNOT SEE        what lengthens the rear core along the path; a forecast that works before the crossing; why Re 300
                   speeds the rings more at small gaps than the model says
+
+==== v0+42 · 2026-12-21 · blind, and right (H093–H095) ==============================================
+TRACK predictions PREDICTIONS-v0+42.txt: F1 and F3 pushed before any run (2c8fe76); gaps 13 and 15 never run anywhere
+TRACK blind       160^3 gaps 13, 15 ~~> curve sealed 622.98 / 833.21 vs 620.49 / 829.51 (+0.40%, +0.45%) ~~> F1a LIT
+                  ~~> thin model +3.1%, +3.3%, inside the 1-5% band written for it ~~> F1b LIT
+TRACK lengthening [stored data] both cores lengthen from t ~ 25, rear more; (L-1) ~ gap^-2.2 at fixed time (AMBER);
+                  neither t/t_cross nor |dZ| collapses the whole history
+TRACK baseline    Re 200 gap 8.5 every step ~~> 274.44 vs coarse 272.47 ~~> F3 DEAD (151) ~~> Re 300 shift 7.45 vs
+                  the model's 1.8
+TRACK ledger      [standing rule] picture 100 as a page drawn from the measured lengthening data, with a pixel reader
+                  and a test; readers.json now covers all 64 pages the audit could not see (57 never read pixels,
+                  7 read only to paint) ~~> the ledger's last red check is green; a package-mirror 403 failed two
+                  shards once and passed on rerun
+SCOREBOARD v0+42  caught by a control: F3 by its threshold; the reader audit's own check confirmed all 166 pages ·
+                  by a person (me): five pages my script first credited with readers only read offscreen drawings to
+                  paint; I read each and recorded them as having none
+CANNOT SEE        why the viscosity effect is four times the model's at gap 8.5 but matches at gap 12; what sets the
+                  gap^-2.2 lengthening

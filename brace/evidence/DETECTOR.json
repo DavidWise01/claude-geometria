@@ -214,7 +214,12 @@
 "h090-early-160-gap-30": "basin",
 "h090-v41": "basin-derived",
 "h092-re300-96-gap-12.75-every": "basin",
+"h093-lengthen": "basin-derived",
 "h093-oval": "none",
+"h094-blind-160-gap-32.5": "basin",
+"h094-blind-160-gap-37.5": "basin",
+"h094-v42": "basin-derived",
+"h096-re200-96-gap-12.75-every": "basin",
 "pages": "none",
 "pages_fluid": "none",
 "pages_hilbert": "none"

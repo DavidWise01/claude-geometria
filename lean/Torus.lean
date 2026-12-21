@@ -529,4 +529,14 @@ theorem wrong_way_round : 405 < 1171 := by decide
 /-- H092 · E3 DEAD: 266.99 is more than 5% below 283.30 -/
 theorem every_step_miss : (28330 - 26699) * 20 > 28330 := by decide
 
+/-! ## v0+42 — blind, and right (H093–H095) -/
+/-- H094 · F1a LIT: the sealed curve within 1.5% at gap 13 (622.98 vs 620.49) and gap 15 (833.21 vs 829.51), hundredths -/
+theorem blind_curve : (62298 - 62049) * 1000 ≤ 15 * 62049 ∧ (83321 - 82951) * 1000 ≤ 15 * 82951 := by decide
+/-- H094 · F1b LIT: the thin model late by 1–5% at gap 13 (639.51 vs 620.49) -/
+theorem blind_thin_band : 100 * 62049 ≤ (63951 - 62049) * 10000 ∧ (63951 - 62049) * 100 ≤ 5 * 62049 := by decide
+/-- H095 · F3 DEAD: the every-step baseline is 1.97 off the coarse one, more than 1 (hundredths) -/
+theorem baseline_off : 27444 - 27247 > 100 := by decide
+/-- H093 · at t = 100 the rear core's lengthening falls with the starting gap (thousandths of L − 1) -/
+theorem lengthening_falls : 186 < 294 ∧ 294 < 375 ∧ 375 < 489 ∧ 489 < 853 := by decide
+
 end Torus

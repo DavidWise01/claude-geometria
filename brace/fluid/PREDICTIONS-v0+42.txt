@@ -6,3 +6,5 @@ F1  Blind, 160^3 (core 5), gap 13 and gap 15 (64^3 units), basin detector, Reyno
 F3  96^3 Re 200, gap 8.5, every lattice step from 560 to 680: within 1 of the coarse 272.47, so the Re 300 shift
     (266.99 every step) stays between 4.5 and 6.5 steps.
 F2  (rear-core lengthening: a measurement on stored data, no pass/fail written ahead)
+F2  done on stored data (H093): both rings lengthen from about t = 25, the rear more; (L - 1) at fixed time scales
+    about as gap^-2.2 (rear, t = 100 and 150). Fits, AMBER. No prediction was written for it ahead.

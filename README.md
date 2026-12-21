@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+42 — blind, and right (H093–H095)
+
+[H093](docs/h093-rear-core-lengthens.html) · [H094](docs/h094-blind-gaps.html) · [H095](docs/h095-re200-every-step.html).
+Blind test on gaps never run (13, 15) at 160³, forecasts sealed before the first step: the crossing curve interpolated from
+128³ lands at +0.40% and +0.45%; the thin model at +3.1% and +3.3%, inside the band written for it (F1a, F1b LIT). The rear
+core lengthens along its path from about t = 25, faster for closer starts ((L − 1) ∝ gap^−2.2 at fixed time, AMBER). The
+Re 200 time at gap 8.5 sampled every step is 274.44, not 272.47 (F3 DEAD, tombstone 151): the Re 300 shift there is 7.45.
+
 ## v0+41 — three sealed tests, three misses (H090–H092)
 
 [H090](docs/h090-early-third-forecast.html) · [H091](docs/h091-oval-model.html) · [H092](docs/h092-re300-every-step.html).
