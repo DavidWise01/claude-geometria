@@ -1,0 +1,9 @@
+v0+44 · 2026-12-21 · written and pushed before any run below starts.
+H3  128^3 gap 19 (never run). Forecast: the curve through 128^3's measured 16 (947.27) and 18 (1209.37), exponent 2.074,
+    extended one unit: 1352.87. Pass: crosses, within 2%. (The 14-16 extension says 1333.04; the thin model 1440.15.)
+    My expectation: it crosses, late against the curve, because the rear ring is weakening: at 18 the closest approach
+    was already 0.51 cells, the widest pass on record.
+H1  128^3 gap 20 run twice as long (12,600 steps, to t = 3150). Pass (crosses late): the rings cross at some time before
+    the end, with the rear ring's peak at least a quarter of the front's when they do. Expectation: they never cross; the
+    rear ring's peak falls below a quarter of the front's first. Logged every sample: both peaks and their ratio.
+H2  (front-core lengthening: a calculation, no pass/fail written ahead.)
