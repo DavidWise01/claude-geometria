@@ -17,7 +17,7 @@ print('frozen-page guard: self-test passed (known-bad caught, declared change al
 base='origin/main'
 if git('rev-parse','--verify',base).returncode!=0:
     print('no origin/main to compare against: nothing to check'); sys.exit(0)
-names=[l.split('\t')[-1].split('/')[-1] for l in git('ls-tree','-r',base,'docs/').stdout.splitlines() if re.search(r'docs/h0\d\d-.*\.html$',l)]
+names=[l.split('\t')[-1].split('/')[-1] for l in git('ls-tree','-r',base,'docs/').stdout.splitlines() if re.search(r'docs/h\d\d\d-.*\.html$',l)]
 old={n:git('show',f'{base}:docs/{n}').stdout for n in names}
 new={n:open(os.path.join('docs',n)).read() for n in names if os.path.exists(os.path.join('docs',n))}
 rd=lambda txt:{l.strip() for l in txt.splitlines() if l.strip() and not l.startswith('#')}

@@ -628,3 +628,23 @@ SCOREBOARD v0+43  caught by a control: G1a, G1b, G3a by their thresholds; the is
                   nothing · by a person (me): G3a's run was already on disk (H077) - found after the fact
 CANNOT SEE        whether gap 20 ever crosses at Re 200; what stretches the front core; why the Re 300 shift is flat
                   across gaps while the model's is not
+
+==== v0+44 · 2026-12-21 · the edge of the instrument (H099–H101) ===================================
+TRACK predictions PREDICTIONS-v0+44.txt: H1 and H3 pushed before the runs (2662450)
+TRACK gap 19      blind ~~> rings close 16.4 -> 3.3 cells by t = 1337.5; one region from 1350 (forecast 1352.87) ~~>
+                  H3 DEAD by its rule (155); crossing possible and unseen
+TRACK gap 20      twice as long ~~> one region 1512-1950 holding both rings (1.87), 10 units apart at the last two-ring
+                  sample ~~> a weak rear ring (0.56 -> 0.37) reappears ~~> H1 DEAD by its rule; v0+43's "fades before it
+                  gets there" RETRACTED (156)
+TRACK front core  signed axial stretching from the other ring, own curvature, box copies ~~> none along the path ~~> the
+                  front core's lengthening unexplained; the rear's signed share is about a third (AMBER)
+TRACK gates       [nobody asked] headless and frozen-page gates matched h0NN only, so H100+ would have escaped both ~~>
+                  widened to hNNN
+TRACK ledger      picture 102 (portolan, from the gap 18/19/20 data) · readers for terrazzo, papel picado, charcoal ~~>
+                  the readers found an unmirrored dot row (stated) and four labels printed on one line (fixed)
+SCOREBOARD v0+44  caught by a control: H1, H3 by their rules; the headless count caught that H100/H101 were invisible to
+                  the gates; the portolan reader caught a route drawn to the wrong scale · by a person (me): the
+                  "lost at 1506" reading was mine and wrong; I caught it by reading circulation per region, which the
+                  detector logs and I had not looked at
+RETRACTED         v0+43 H097 / tombstone 153 cause: "the rear ring fades before it gets there" (156)
+CANNOT SEE        whether gaps 19 and 20 cross; what lengthens the front core
