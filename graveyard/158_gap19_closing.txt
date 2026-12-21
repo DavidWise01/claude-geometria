@@ -1,0 +1,8 @@
+WHAT IT WAS   H099's numbers (v0+44): "the separation fell from 16.4 to 3.3 cells between t = 1300 and 1337.5", and "the
+              meeting time follows the curve (about 1340-1350)".
+KILLED BY     H102: the maps show the rear ring's ridge middle at 13 to 18 cells behind the front ring over 1300-1340;
+              it passes at about 1378. The fast "closing" was the basin detector's centroid sliding as its basin
+              boundary moved along the ridge, not the ring moving.
+CAUSE         I read a centroid of a region whose edges were moving as the position of a ring.
+REPLACED BY   gap 19 crosses at about 1378 by the ridge middle (AMBER), 1.9% after the curve's 1352.87.
+WHY IT'S KEPT the second retraction in two turns from the same detector; the record must show both.

@@ -1,0 +1,8 @@
+WHAT IT WAS   I3 (v0+45): on 160^3 the basin detector keeps two rings through gap 19 and sees the crossing within 2%.
+KILLED BY     H103: 160^3 also folds the rear ring at the meeting (one region from t = 1348; closest two-ring sample 0.63).
+CAUSE         the ridge is the physics, not the grid: on 160^3 too the rear core is a ridge from 42 cells behind to 9
+              ahead of the front ring at t = 1280. The detector's failure moves with the ridge, not with resolution.
+REPLACED BY   the ridge measure agrees across grids: its middle passes at 1378.3 (128^3) and 1384.1 (160^3), 0.4%
+              apart; its tail at 1452 on 160^3 (128^3's window ended first). Gap 19 crosses, on two grids (AMBER as
+              to the measure, chosen after; the agreement between grids was not chosen).
+WHY IT'S KEPT the finer grid did not rescue the old instrument; it confirmed the new one.
