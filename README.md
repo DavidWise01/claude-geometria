@@ -448,6 +448,15 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+48 — one ruler, and the stretch per radius (H110–H111)
+
+[H110](docs/h110-one-ruler.html) · [H111](docs/h111-three-grids.html).
+At gaps 16, 17.5 and 19 the rear core gains about two cells of length per cell of radius lost (1.68, 1.99, 2.30;
+sealed 2.0 ± 0.5, LIT), and with the swirl-weighted ruler about one sigma per cell (0.94, 1.02, 1.10; LIT). The two shape
+rulers agree (LIT), so H093's swirl-weighted aspect is now the one ruler; v0+47's "two rulers" explanation of K1 is
+retracted. The core first reaches twice as long as wide at about 0.52 of the pass time at all three gaps (AMBER).
+96³ gap 17.5 (blind): 1131.0, −0.40% (sealed ±2%, LIT); the grid steps shrink, 4.6 then 1.8.
+
 ## v0+47 — the stretch begins late (H108–H109)
 
 [H108](docs/h108-the-stretch-begins.html) · [H109](docs/h109-blind-finer-grid.html).

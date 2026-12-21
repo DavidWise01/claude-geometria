@@ -594,4 +594,16 @@ theorem ruler_mismatch (sealedOn measuredOn : Nat) (h : sealedOn ≠ measuredOn)
 /-- H109 · K2 LIT: on 160³ the locked measure's 1137.41 is within 1% of 128³'s 1135.6 (hundredths) -/
 theorem finer_grid_agrees : (113741 - 113560) * 100 ≤ 113560 := by decide
 
+/-! ## v0+48 — one ruler, and the stretch per radius (H110–H111) -/
+/-- H110 · L1a LIT: 80% length per radius lost at gaps 16 and 19 (1.676, 2.297) lies in 1.5–2.5 (thousandths) -/
+theorem stretch_per_radius : 1500 ≤ 1676 ∧ 2297 ≤ 2500 := by decide
+/-- H110 · L1b LIT: σz per radius lost at gaps 16 and 19 (0.936, 1.100) lies in 0.78–1.30 (thousandths) -/
+theorem sigma_per_radius : 780 ≤ 936 ∧ 1100 ≤ 1300 := by decide
+/-- H110 · L3 LIT: the one ruler at the 80% onset (1.861, 2.137) lies in 1.70–2.20 (thousandths) -/
+theorem rulers_agree : 1700 ≤ 1861 ∧ 2137 ≤ 2200 := by decide
+/-- H111 · L2 LIT: on 96³ the pass at 1131.02 is within 2% of 1135.6 (hundredths) -/
+theorem coarse_grid_agrees : (113560 - 113102) * 50 ≤ 113560 := by decide
+/-- H111 · the steps between grids shrink: 96→128 (458) larger than 128→160 (181), in hundredths -/
+theorem grids_settle : 113741 - 113560 < 113560 - 113102 := by decide
+
 end Torus

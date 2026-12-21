@@ -182,6 +182,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+48 · one ruler, and the stretch per radius (H110–H111)
+- [H110 — One Ruler, and the Stretch per Radius](../docs/h110-one-ruler.html) · ~2 cells of length per cell of radius at gaps 16–19 (LIT); rulers agree (LIT); onset at ~0.52 of the pass
+- [H111 — Three Grids, One Pass](../docs/h111-three-grids.html) · 96³ 1131.0 vs sealed 1135.6 ±2% (LIT); steps shrink 4.6 → 1.8
+
 ## v0+47 · the stretch begins late (H108–H109)
 - [H108 — The Stretch Begins Late](../docs/h108-the-stretch-begins.html) · rear core twice as long as wide at t 575, sealed before 400 (DEAD); grows 1.9 cells per 100
 - [H109 — The Locked Measure on a Finer Grid](../docs/h109-blind-finer-grid.html) · 160³ gap 17.5: 1137.4 vs sealed 1135.6 ±1% (LIT)
