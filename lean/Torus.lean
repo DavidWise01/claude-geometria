@@ -616,4 +616,14 @@ theorem onset_at_radius : 15500 ≤ 15939 ∧ 16939 ≤ 17100 := by decide
 /-- H113 · M3 LIT: gap 21's pass 1746.04 is within 2% of the sealed 1745 (hundredths) -/
 theorem gap21_called : (174604 - 174500) * 50 ≤ 174500 := by decide
 
+/-! ## v0+50 — the radius rule, tested three ways (H114–H115) -/
+/-- H114 · N1 DEAD: the core-5 onset radius 17.123 is over the sealed 17.1 (thousandths) -/
+theorem thick_core_out : 17100 < 17123 := by decide
+/-- H114 · N2 LIT: the Re 150 onset radius 16.213 lies in 15.5–17.1 (thousandths) -/
+theorem re150_in : 15500 ≤ 16213 ∧ 16213 ≤ 17100 := by decide
+/-- H114 · N4 DEAD: the gap-23 onset radius 17.371 is over 17.1 (thousandths) -/
+theorem gap23_out : 17100 < 17371 := by decide
+/-- H115 · N3 LIT: gap 23's onset 1035.77 lies in 1003–1154 (hundredths) -/
+theorem clock_called : 100300 ≤ 103577 ∧ 103577 ≤ 115400 := by decide
+
 end Torus
