@@ -1,0 +1,12 @@
+v0+43 · 2026-12-21 · written and pushed before any run below starts. Gaps 18 and 20 have never been run on any grid,
+and lie beyond the last measured gap (16): the curve is extrapolated, not interpolated.
+G1  Blind, 128^3 (core 4), gaps 18 and 20 (64^3 units), Reynolds number 200, basin detector.
+    G1a the curve extended from 128^3's last pair (14-16, exponent 1.988): 1197.19 at 18, 1476.14 at 20. Pass: both
+        within 2% (wider than v0+42's 1.5% because this extrapolates).
+    G1b the thin model (SMOOTH=0): 1273.09 and 1623.38. Pass: late at both by 1% to 5%, its band so far.
+    The two cannot both pass at gap 20: they differ by 10%. I expect G1a to pass and G1b to fail at 20 (the model's
+    lateness has grown with gap since 14: 2.3%, 3.7%; it says 6.3% and 10% here if the curve holds).
+G3  Every lattice step near the crossing on 96^3: Re 200 at gaps 10 and 12, Re 300 at gap 12.
+    G3a Re 200 gap 10 within 2 of the coarse 369.80; G3b Re 200 gap 12 within 2 of the coarse 526.18;
+    G3c Re 300 gap 12 within 2 of the coarse 519.82; G3d the Re 300 shift at gap 12 (every step) between 4 and 9.
+G2  (strain against gap: a calculation on the filament law, no pass/fail written ahead.)
