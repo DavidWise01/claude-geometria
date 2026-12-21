@@ -1,0 +1,11 @@
+v0+46 · 2026-12-21 · written and pushed before any run below starts.
+The ridge measure is sealed as committed: brace/fluid/v45_head.py (sha256 prefix 41ed918546175483), 80% threshold, the crossing
+time is where the ridge's swirl-weighted middle changes sign relative to the front ring's peak (linear between maps).
+Nothing in it changes before these runs are measured.
+J1  Blind, 128^3 gap 17.5 (never run), maps every 25 steps from lattice 4100 to 5000. Forecast: the power law through
+    128^3's 16 (947.27) and 18 (1209.37), exponent 2.074: 1140.74. (The ridge pair 19-20, extended down: 1135.58.)
+    Pass: the ridge middle passes within 2% of 1140.74.
+J2  128^3 gap 18 rerun with maps every 25 steps from lattice 4400 to 5300. The basin detector's crossing (1209.37) was
+    a real pass: the ridge middle passes within 1% of it (1197.3 to 1221.5). If the ridge passes later, the curve's
+    anchor at 18 moves and every forecast built on it with it.
+J3  (what makes the ridge: a calculation on stored data, no pass/fail written ahead)
