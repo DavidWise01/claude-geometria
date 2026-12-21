@@ -1,0 +1,14 @@
+v0+50 · 2026-12-21 · written and pushed before any run below starts. Ridge measure v45_head.py unchanged (sha256 prefix
+41ed918546175483). Onset = first stored row where the rear ring's sigma_z / sigma_r >= 2,
+interpolated (v49.onset). The rear ring is the one with the smaller centre radius at half a reference pass time:
+1135.6 for gap 17.5 runs, 2162 for gap 23 (the 19-20-21 power law carried one more step).
+
+N1  Thicker core, a = 5 (was 4), 128^3, gap 17.5, Re 200: the rear ring's centre radius at onset is 15.5 to 17.1 cells.
+    If it moves out, the rule is about the core-to-radius ratio, not the radius.
+N2  Re 150 (tau 0.52), 128^3, gap 17.5, core 4: rear radius at onset 15.5 to 17.1 cells.
+N3  Gap 23 (128^3, Re 200): onset time 1078 +- 7% (1003 to 1154). Basis, computed before sealing: a power law through
+    the five Re 200 onsets (14 to 21) gives exponent 2.215 and 1078.5 at 23; leaving out gap 21 and fitting 14-19 missed
+    21 by +6.2%, so the band is 7%. The radius clock (time for the rear ring to reach 16.39 cells) fits better inside
+    the range but diverges from the onset at 21 (950 vs 859), so it is not used for the forecast.
+N4  Gap 23: rear radius at onset 15.5 to 17.1 cells. (The five Re 200 values rise from 16.1 to 16.9 with gap; this is
+    the band holding one step further, not a safe bet.)
