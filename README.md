@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+49 — the onset follows the ring, not the clock (H112–H113)
+
+[H112](docs/h112-onset-follows-the-ring.html) · [H113](docs/h113-gap-21-called.html).
+The rear core reaches twice as long as wide at 0.48 of the pass at gap 14 and 0.59 at Reynolds number 300: the
+sealed "half way" rule (0.49–0.55) is DEAD twice (M1, M2). What holds in all six runs is the rear ring's radius at that
+moment, 15.9 to 16.9 cells, about 0.82 of its start (M4 LIT). Gap 21's pass was called at 1745 and measured 1746.0
+(+0.06%, M3 LIT). Part of the ratio's rise with gap was the fit window (AMBER).
+
 ## v0+48 — one ruler, and the stretch per radius (H110–H111)
 
 [H110](docs/h110-one-ruler.html) · [H111](docs/h111-three-grids.html).

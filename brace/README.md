@@ -182,6 +182,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+49 · the onset follows the ring, not the clock (H112–H113)
+- [H112 — The Onset Follows the Ring, Not the Clock](../docs/h112-onset-follows-the-ring.html) · "half way" DEAD at gap 14 and Re 300; radius at onset LIT in all six runs
+- [H113 — Gap 21, Called to 0.06%](../docs/h113-gap-21-called.html) · sealed 1745, measured 1746.0
+
 ## v0+48 · one ruler, and the stretch per radius (H110–H111)
 - [H110 — One Ruler, and the Stretch per Radius](../docs/h110-one-ruler.html) · ~2 cells of length per cell of radius at gaps 16–19 (LIT); rulers agree (LIT); onset at ~0.52 of the pass
 - [H111 — Three Grids, One Pass](../docs/h111-three-grids.html) · 96³ 1131.0 vs sealed 1135.6 ±2% (LIT); steps shrink 4.6 → 1.8
