@@ -1,0 +1,8 @@
+WHAT IT WAS   F3 (v0+42): 96^3 Re 200 gap 8.5 sampled every step lands within 1 of the coarse 272.47, so the Re 300
+              shift at gap 8.5 stays between 4.5 and 6.5 steps.
+KILLED BY     H095: 274.44 every step (the coarse value was 1.97 early); the Re 300 shift becomes 7.45.
+CAUSE         the every-20 interpolation is not equally good everywhere: 0.3 off at Re 300, 2.0 off at Re 200 here.
+              Every cross-run comparison at gap 8.5 that leaned on a coarse time inherits that.
+REPLACED BY   at gap 8.5 Reynolds number 300 speeds the crossing by 7.45 steps; the thin model says 1.8. At gap 12 the
+              two agreed (6.4 against 7.1, coarse). The viscosity effect at small gaps is about four times the model's.
+WHY IT'S KEPT the number the last two turns rested on was itself 2 steps off.

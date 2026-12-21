@@ -182,6 +182,11 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+42 · blind, and right (H093–H095)
+- [H093 — How the Rear Core Lengthens](../docs/h093-rear-core-lengthens.html) · from t ≈ 25; ∝ gap^−2.2 at fixed time (AMBER)
+- [H094 — Blind: Gaps 13 and 15](../docs/h094-blind-gaps.html) · curve +0.40%, +0.45%; thin model +3.1%, +3.3% (LIT)
+- [H095 — The Baseline Was Two Steps Off](../docs/h095-re200-every-step.html) · 274.44 every step; Re 300 shift 7.45 (tombstone 151)
+
 ## v0+41 · three sealed tests, three misses (H090–H092)
 - [H090 — A Forecast From the First Third](../docs/h090-early-third-forecast.html) · +4.0% (tombstone 150)
 - [H091 — Oval, But the Wrong Way Round](../docs/h091-oval-model.html) · strain-shaped cores: wrong orientation (tombstone 148)

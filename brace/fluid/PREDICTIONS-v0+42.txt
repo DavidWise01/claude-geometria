@@ -1,0 +1,10 @@
+v0+42 · 2026-12-20 · written and pushed before any run below starts. Gaps 13 and 15 have never been run on any grid.
+F1  Blind, 160^3 (core 5), gap 13 and gap 15 (64^3 units), basin detector, Reynolds number 200.
+    F1a the crossing curve, interpolated as a power law between 128^3's neighbours (12-14: exponent 2.073; 14-16:
+        1.988): 622.98 at gap 13 and 833.21 at gap 15. Pass: both within 1.5%.
+    F1b the thin model (SMOOTH=0): 639.51 and 856.87. Pass: late at both, by 1% to 5% (its band on 8.5-16 was 2.3-5.3%).
+F3  96^3 Re 200, gap 8.5, every lattice step from 560 to 680: within 1 of the coarse 272.47, so the Re 300 shift
+    (266.99 every step) stays between 4.5 and 6.5 steps.
+F2  (rear-core lengthening: a measurement on stored data, no pass/fail written ahead)
+F2  done on stored data (H093): both rings lengthen from about t = 25, the rear more; (L - 1) at fixed time scales
+    about as gap^-2.2 (rear, t = 100 and 150). Fits, AMBER. No prediction was written for it ahead.
