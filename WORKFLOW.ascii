@@ -666,3 +666,21 @@ SCOREBOARD v0+45  caught by a control: I1, I3 by their rules; the ledger shard c
 RETRACTED         v0+44 H099: "the separation fell from 16.4 to 3.3 cells", "met on the curve's time (1340-1350)" (158)
 CANNOT SEE        what stretches either core; whether gap 18's detector crossing was also a ridge; the ridge threshold's
                   effect on the times
+
+==== v0+46 · 2026-12-21 · the ridge measure, blind (H105–H107) =====================================
+TRACK predictions PREDICTIONS-v0+46.txt: J1 and J2 pushed before the runs (643cec1), the ridge measure frozen by the SHA-256
+                  prefix of v45_head.py (41ed918546175483), rechecked after the runs: unchanged
+TRACK blind       128^3 gap 17.5 (never run) ~~> ridge middle 1135.6 vs sealed 1140.74 (-0.45%) ~~> J1 LIT ~~> last turn's
+                  AMBER measure now has a blind pass
+TRACK anchor      128^3 gap 18 with maps ~~> ridge 1217.2 vs detector 1209.37 (+0.65%) ~~> J2 LIT ~~> re-anchored, 17.5
+                  forecast 1146.4 (+0.95%)
+TRACK ridge cause front ring's axial pull at the ridge centre, five runs ~~> ln(length) falls 0.9-1.2 per window, pull
+                  integrates to ~0 ~~> the pull does not make the ridge; it is already 28-52 cells long at the first map
+                  (AMBER)
+TRACK ledger      readers for linocut, tangram, origami ring (seed added); picture 104 (neon) bent from the four series
+                  ~~> my new test file overwrote an existing page's test of the same name; caught by reading the shard
+                  check's file count, restored, mine renamed
+SCOREBOARD v0+46  caught by a control: J1, J2 by their rules (both LIT) · by a person (me): the overwritten ledger test
+                  (the shard check passed throughout, because the name was still listed) [the check cannot see this]
+CANNOT SEE        when and how the ridge forms (no maps before t ~ 1000); whether a test file was replaced rather than
+                  added, unless someone compares file contents

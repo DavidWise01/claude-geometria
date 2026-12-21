@@ -570,4 +570,14 @@ theorem farther_later : 13783 < 15553 := by decide
 /-- H157 · the self-test of a tracker on compact rings says nothing about ridges: a test passing on toy data is not a pass -/
 theorem toy_pass_not_real (toy real : Bool) (h : toy = true) (r : real = false) : (toy && real) = false := by subst h; subst r; rfl
 
+/-! ## v0+46 — the ridge measure, blind (H105–H107) -/
+/-- H105 · J1 LIT: the sealed ridge measure's 1135.6 is within 2% of the sealed 1140.74 (hundredths) -/
+theorem blind_ridge : (114074 - 113560) * 50 ≤ 114074 := by decide
+/-- H106 · J2 LIT: the ridge's 1217.2 is within 1% of the detector's 1209.37 (hundredths) -/
+theorem anchor_holds : (121720 - 120937) * 100 ≤ 120937 := by decide
+/-- H106 · re-anchored at 18 (1217.2), the 17.5 forecast becomes 1146.4, still within 1% of 1135.6 -/
+theorem reanchored_still_close : (114640 - 113560) * 100 ≤ 113560 := by decide
+/-- H107 · gap 19 window: the ridge's ln-length change (−0.916) and the integrated pull (+0.303) differ in sign -/
+theorem pull_not_ridge : (-916 : Int) < 0 ∧ (0 : Int) < 303 := by decide
+
 end Torus

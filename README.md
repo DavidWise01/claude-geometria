@@ -448,6 +448,15 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+46 — the ridge measure, blind (H105–H107)
+
+[H105](docs/h105-blind-ridge.html) · [H106](docs/h106-gap-18-anchor.html) · [H107](docs/h107-what-makes-the-ridge.html).
+The ridge measure, frozen by its file's SHA-256 prefix before the run, on a gap never run (17.5, 128³): passes at 1135.6
+against the sealed 1140.7 (−0.45%, J1 LIT). Gap 18 with maps: the ridge middle passes at 1217.2, 0.65% after the basin
+detector's 1209.4 (J2 LIT), so the curve's anchor holds; at 17.5 and 18 both instruments agree, from 19 on only the
+ridge measure works. The front ring's axial pull does not make the ridge: over every saved window the ridge shortens by
+ln 0.9–1.2 while the pull integrates to about zero, and the ridge is already 28–52 cells long at the first map (AMBER).
+
 ## v0+45 — the rear ring is a ridge (H102–H104)
 
 [H102](docs/h102-the-ridge.html) · [H103](docs/h103-160-gap-19.html) · [H104](docs/h104-front-core-not-a-tail.html).

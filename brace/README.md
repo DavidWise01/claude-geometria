@@ -182,6 +182,11 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+46 · the ridge measure, blind (H105–H107)
+- [H105 — The Ridge Measure, Blind](../docs/h105-blind-ridge.html) · gap 17.5: 1135.6 vs sealed 1140.7 (LIT)
+- [H106 — Gap 18, Re-anchored](../docs/h106-gap-18-anchor.html) · ridge 1217.2 vs detector 1209.4 (LIT)
+- [H107 — The Pull Does Not Make the Ridge](../docs/h107-what-makes-the-ridge.html) · integrated pull ≈ 0, ridge shortens (AMBER)
+
 ## v0+45 · the rear ring is a ridge (H102–H104)
 - [H102 — The Rear Ring Is a Ridge](../docs/h102-the-ridge.html) · middle passes at 1378 (19) and 1555 (20); tombstones 157, 158
 - [H103 — 160³ at Gap 19](../docs/h103-160-gap-19.html) · basin detector folds it again (159); ridge middle 1384, 0.4% from 128³
