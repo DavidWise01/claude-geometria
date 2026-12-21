@@ -560,4 +560,14 @@ theorem fold_keeps_circulation : 96 + 92 - 187 ≤ 2 := by decide
 /-- H101 · the front core's computed stretching at gap 12 (−0.043) has the wrong sign for its measured +0.203 (thousandths) -/
 theorem front_wrong_sign : (0 : Int) - 43 < 0 ∧ (0 : Int) < 203 := by decide
 
+/-! ## v0+45 — the rear ring is a ridge (H102–H104) -/
+/-- H102 · the ridge middle at gap 19 changes sign between t = 1362.5 (−3.61) and 1381.25 (+0.85): it passes -/
+theorem ridge_passes_19 : (-361 : Int) < 0 ∧ (0 : Int) < 85 := by decide
+/-- H103 · 128³ and 160³ agree on the pass at gap 19 within 0.5%: 1384.1 vs 1378.3 (tenths) -/
+theorem grids_agree_ridge : (13841 - 13783) * 200 ≤ 13783 := by decide
+/-- H102 · gap 20 passes later than gap 19 (1555.3 > 1378.3) -/
+theorem farther_later : 13783 < 15553 := by decide
+/-- H157 · the self-test of a tracker on compact rings says nothing about ridges: a test passing on toy data is not a pass -/
+theorem toy_pass_not_real (toy real : Bool) (h : toy = true) (r : real = false) : (toy && real) = false := by subst h; subst r; rfl
+
 end Torus

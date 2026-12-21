@@ -1,0 +1,13 @@
+WHAT IT WAS   I1 (v0+45): follow the two rings as peaks from one saved map to the next; a crossing is the peaks' axial
+              order reversing. Self-tested on synthetic maps: a faint compact ring passing is seen, one turning back is
+              not.
+KILLED BY     H102: on the real maps it finds no crossing at gap 19 and loses the front ring at gap 20 (t = 1487.5). The
+              rear core is not a compact peak: at gap 19, t = 1337.5, its swirl is a near-flat ridge along the axis
+              from 34 cells behind the front ring to 5-11 cells ahead of it. "Its peak" sits anywhere on the ridge, so
+              nearest-peak matching stays at the back end while the ridge slides through.
+CAUSE         my self-test used compact Gaussians. The real rear core is stretched into a ridge (the lengthening of
+              H093/H096, taken to its limit). The test that passed was the wrong test.
+REPLACED BY   the ridge measure (v45_head.py, AMBER, chosen after seeing): tail, head and swirl-weighted middle of the
+              rear core's region above 80% of its maximum. Its middle passes the front ring at t = 1378 (gap 19) and
+              1555 (gap 20); at gap 20 its tail passes too (1663). Both gaps cross, as ridges.
+WHY IT'S KEPT a known-bad that passes on toy data and fails on the real thing.

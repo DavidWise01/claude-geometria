@@ -448,6 +448,16 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+45 — the rear ring is a ridge (H102–H104)
+
+[H102](docs/h102-the-ridge.html) · [H103](docs/h103-160-gap-19.html) · [H104](docs/h104-front-core-not-a-tail.html).
+Swirl maps saved every 25 steps around each meeting show the rear core as a near-flat ridge along the axis, from 34–42
+cells behind the front ring to 5–11 ahead. Its swirl-weighted middle passes the front ring at t ≈ 1378 (gap 19, 128³),
+1384 (gap 19, 160³: 0.4% apart) and 1555 (gap 20); at gap 20 and on 160³ its tail passes too. Gaps 19 and 20 cross. The
+sealed peak tracker missed it (its self-test used compact rings; tombstone 157), the basin detector folds the ridge on
+both grids (159), and v0+44's "closing from 16.4 to 3.3 cells" was its centroid sliding (158). The front core's
+lengthening is real core shape, not a tail (AMBER).
+
 ## v0+44 — the edge of the instrument (H099–H101)
 
 [H099](docs/h099-gap-19-meets.html) · [H100](docs/h100-gap-20-long.html) · [H101](docs/h101-front-core.html).

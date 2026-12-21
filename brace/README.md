@@ -182,6 +182,11 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+45 · the rear ring is a ridge (H102–H104)
+- [H102 — The Rear Ring Is a Ridge](../docs/h102-the-ridge.html) · middle passes at 1378 (19) and 1555 (20); tombstones 157, 158
+- [H103 — 160³ at Gap 19](../docs/h103-160-gap-19.html) · basin detector folds it again (159); ridge middle 1384, 0.4% from 128³
+- [H104 — The Front Core Is Not a Tail](../docs/h104-front-core-not-a-tail.html) · peak curvature agrees with the spread
+
 ## v0+44 · the edge of the instrument (H099–H101)
 - [H099 — Gap 19: The Detector Runs Out](../docs/h099-gap-19-meets.html) · met on the curve's time; crossing unseen (tombstone 155)
 - [H100 — Gap 20, Twice as Long](../docs/h100-gap-20-long.html) · detector folds the weak ring; retracts H097's reading (tombstone 156)

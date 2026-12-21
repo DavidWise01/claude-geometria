@@ -231,6 +231,13 @@
 "h100-v44": "basin-derived",
 "h101-blind-128-gap-38": "basin",
 "h102-front": "basin-derived",
+"h102-maps-128-gap-38": "basin",
+"h103-maps-128-gap-40": "basin",
+"h104-blind-160-gap-47.5": "basin",
+"h104-v45": "basin-derived",
+"h105-head": "basin-derived",
+"h105-track": "basin-derived",
+"h107-tail": "basin-derived",
 "pages": "none",
 "pages_fluid": "none",
 "pages_hilbert": "none"

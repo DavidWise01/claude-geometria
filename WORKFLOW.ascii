@@ -648,3 +648,21 @@ SCOREBOARD v0+44  caught by a control: H1, H3 by their rules; the headless count
                   detector logs and I had not looked at
 RETRACTED         v0+43 H097 / tombstone 153 cause: "the rear ring fades before it gets there" (156)
 CANNOT SEE        whether gaps 19 and 20 cross; what lengthens the front core
+
+==== v0+45 · 2026-12-21 · the rear ring is a ridge (H102–H104) =====================================
+TRACK predictions PREDICTIONS-v0+45.txt: I1 and I3 pushed before the runs (9750bd3)
+TRACK two-ring    maps every 25 steps at gaps 19, 20 (128^3) and 19 (160^3) ~~> peak tracker (sealed, self-tested on compact
+                  rings) finds nothing / loses a ring ~~> I1 DEAD (157) ~~> the maps: the rear core is a ridge along the
+                  axis ~~> ridge middle passes at 1378 / 1555 / 1384 (AMBER measure); 128^3 and 160^3 0.4% apart
+TRACK retraction  v0+44 H099's "closing 16.4 -> 3.3 cells" was the basin centroid sliding along the ridge (158)
+TRACK 160 gap 19  basin detector folds the ridge again ~~> I3 DEAD (159)
+TRACK front core  [stored maps] 64^3 could not settle it (t = 0 control not round); 128^3: peak-curvature aspect agrees with
+                  the half-peak spread, skew under a cell ~~> not a tail (AMBER)
+TRACK ledger      readers for marbled, quilling, satin (seeds added); picture 103 (batik) dyed from the measured map ~~>
+                  the shard check caught a test listed twice (fixed)
+SCOREBOARD v0+45  caught by a control: I1, I3 by their rules; the ledger shard check caught my duplicated ci line; the
+                  headless gate caught H103's thin ELI5 · by a person (me): the peak tracker's failure, read off the
+                  raw maps; the 64^3 control not being round
+RETRACTED         v0+44 H099: "the separation fell from 16.4 to 3.3 cells", "met on the curve's time (1340-1350)" (158)
+CANNOT SEE        what stretches either core; whether gap 18's detector crossing was also a ridge; the ridge threshold's
+                  effect on the times
