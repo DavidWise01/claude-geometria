@@ -448,6 +448,16 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+44 — the edge of the instrument (H099–H101)
+
+[H099](docs/h099-gap-19-meets.html) · [H100](docs/h100-gap-20-long.html) · [H101](docs/h101-front-core.html).
+Gap 19 (blind): the rings close on the curve's time (about 1340–1350 against 1352.9), then the basin detector sees one
+region; a crossing is possible and unseen (H3 DEAD by its rule, physics open). Gap 20 run twice as long: from 1512 to
+about 1950 one region holds both rings' circulation while the last two-ring sample had them 10 units apart; a weak rear
+ring reappears later. This retracts v0+43's "the rear ring fades before it gets there" (tombstone 156). The front core's
+lengthening is not explained by the other ring, its own curvature or the box copies; the signed axial pull also gives
+only a third of the rear core's stretch (H096's 61–92% used the unsigned strain). The gates now see pages H100 and up.
+
 ## v0+43 — past the edge of the curve (H096–H098)
 
 [H096](docs/h096-pull-and-stretch.html) · [H097](docs/h097-blind-far-gaps.html) · [H098](docs/h098-every-step-baselines.html).

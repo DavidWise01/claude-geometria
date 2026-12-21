@@ -1,0 +1,11 @@
+WHAT IT WAS   H3 (v0+44): 128^3 gap 19 crosses (detected), within 2% of the curve through 16 and 18 (1352.87).
+KILLED BY     H099: no crossing was detected. The rings closed fast (separation 16.4 -> 3.3 cells between t = 1300 and
+              1337.5, the weaker ring's circulation share falling from 0.99 to 0.75 as the other's rose), then from
+              t = 1350 the basin detector saw ONE region holding both rings' circulation (1.89).
+CAUSE         not settled. The detector folds the weaker ring's basin into the stronger's when the weaker peak is about
+              half the stronger's or less, at the moment of passage. 3.3 cells apart and closing at about 1 cell per
+              unit of time, they would have crossed within the next sample, so a crossing is possible and unseen. By
+              the rule I wrote ("crosses, detected"), DEAD. As physics, open.
+REPLACED BY   the meeting time follows the curve at 19 (about 1340-1350 against 1352.87); whether they pass through
+              needs a detector that keeps two weak peaks apart.
+WHY IT'S KEPT the instrument reached its limit exactly where the question got interesting.

@@ -1,0 +1,12 @@
+WHAT IT WAS   v0+43's reading of gap 20 (tombstone 153's cause and H097's text): "the rear ring fades before it gets
+              there; the detector lost it at 1506; the rings never met".
+KILLED BY     H100, the same run made twice as long: from t = 1512.5 to 1950 the detector sees ONE region holding both
+              rings' circulation (1.87 = 0.96 + 0.92), while the last two-ring sample (1500) had them 10 units apart.
+              A ring cannot cover 10 units in 12.5 time units here, so they had not met: the detector folded the weak
+              rear ring into the front ring's basin. From about t = 1950 two regions are seen again, the rear one
+              with 0.56 of a circulation falling to 0.37.
+CAUSE         I read a detector refusal as a physical outcome. The rear ring did weaken (peak 0.42 of the front's at
+              1500), which is what triggers the fold.
+REPLACED BY   at gaps 19 and 20 the basin detector cannot follow a weak rear ring near a strong front one; outcomes
+              there are undetermined, not "merge" or "never met". Gap 18's crossing (two rings throughout) stands.
+WHY IT'S KEPT a retraction of my own LIT-sounding sentence from last turn.
