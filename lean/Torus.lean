@@ -539,4 +539,14 @@ theorem baseline_off : 27444 - 27247 > 100 := by decide
 /-- H093 · at t = 100 the rear core's lengthening falls with the starting gap (thousandths of L − 1) -/
 theorem lengthening_falls : 186 < 294 ∧ 294 < 375 ∧ 375 < 489 ∧ 489 < 853 := by decide
 
+/-! ## v0+43 — past the edge of the curve (H096–H098) -/
+/-- H097 · gap 18: the extended curve 1197.19 is within 2% of the measured 1209.37 (hundredths) -/
+theorem curve_holds_18 : (120937 - 119719) * 50 ≤ 120937 := by decide
+/-- H097 · gap 20: no crossing by t = 1575, past the curve's 1476.14 plus 2% (1505.66) -/
+theorem curve_breaks_20 : 147614 * 102 < 157500 * 100 := by decide
+/-- H097 · G1b DEAD: the thin model 1273.09 is more than 5% late against 1209.37 -/
+theorem thin_outside_band : (127309 - 120937) * 20 > 120937 := by decide
+/-- H098 · the Re 300 shift is within one step at gaps 8.5 (7.45) and 12 (7.75), hundredths -/
+theorem shift_flat : 775 - 745 ≤ 100 := by decide
+
 end Torus

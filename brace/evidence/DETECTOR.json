@@ -220,6 +220,13 @@
 "h094-blind-160-gap-37.5": "basin",
 "h094-v42": "basin-derived",
 "h096-re200-96-gap-12.75-every": "basin",
+"h096-strain": "basin-derived",
+"h097-blind-128-gap-36": "basin",
+"h097-blind-128-gap-40": "basin",
+"h097-v43": "basin-derived",
+"h099-re200-96-gap-15-every": "basin",
+"h099-re200-96-gap-18-every": "basin",
+"h099-re300-96-gap-18-every": "basin",
 "pages": "none",
 "pages_fluid": "none",
 "pages_hilbert": "none"

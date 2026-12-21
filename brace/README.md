@@ -182,6 +182,11 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+43 · past the edge of the curve (H096–H098)
+- [H096 — The Pull and the Stretch](../docs/h096-pull-and-stretch.html) · pull scaling −2.18 vs measured −2.21; explains 61–92% (AMBER)
+- [H097 — Blind, Past the Last Gap](../docs/h097-blind-far-gaps.html) · gap 18 curve −1.0%; gap 20 never crosses (tombstones 153, 154)
+- [H098 — Every-Step Baselines](../docs/h098-every-step-baselines.html) · Re 300 shift 7.45 and 7.75 (tombstone 152)
+
 ## v0+42 · blind, and right (H093–H095)
 - [H093 — How the Rear Core Lengthens](../docs/h093-rear-core-lengthens.html) · from t ≈ 25; ∝ gap^−2.2 at fixed time (AMBER)
 - [H094 — Blind: Gaps 13 and 15](../docs/h094-blind-gaps.html) · curve +0.40%, +0.45%; thin model +3.1%, +3.3% (LIT)

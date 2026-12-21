@@ -1,0 +1,7 @@
+WHAT IT WAS   G3a (v0+43): 96^3 Re 200 gap 10, every step, within 2 of the coarse 369.80.
+KILLED BY     H098: 367.31 (-2.49).
+CAUSE         369.80 was the every-25 interpolation from v0+37; v0+37 had ALSO measured this run every step and got
+              367.31 (H077). I sealed against the coarse number and re-ran a measurement already on disk. The rerun
+              reproduces it exactly, which is the only thing the run bought.
+REPLACED BY   every cross-run time now comes from an every-step file where one exists; check H077 before re-running.
+WHY IT'S KEPT wasted compute, and a sealed test I should have known the answer to.
