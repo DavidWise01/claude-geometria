@@ -8,3 +8,8 @@ M1  Gaps 14 and 21 on 128^3 (Re 200): onset / pass time in 0.49 to 0.55 (0.52 +-
 M2  Re 300 (tau 0.51), gap 17.5, 128^3: onset / pass time in 0.49 to 0.55, pass by the locked ridge measure.
 M3  Gap 21 pass time, ridge middle: 1745 +- 2% (1710.1 to 1779.9), the power law through 19 (1378.3) and 20 (1555.3)
     extended one step (exponent 2.355).
+
+Appended while the runs were going, before any of their output was read (the logs had printed only step 0):
+M4  At the onset the rear ring's centre radius (Rc, cells, 128^3) is 16.3 +- 0.8 for gap 14, gap 21 and Re 300 gap
+    17.5. Basis: gaps 16, 17.5, 19 gave 16.11, 16.35, 16.54 (the ring has shrunk ~18% from 20), found this turn while
+    checking why the length-per-radius ratio rises with the gap (H110 data, no new run).
