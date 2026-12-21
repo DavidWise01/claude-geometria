@@ -706,3 +706,24 @@ SCOREBOARD v0+47  caught by a control: K1 DEAD by its rule, K2 LIT by its rule; 
                   caught by a person (me): none this turn
 CANNOT SEE        what drives the steady lengthening; whether 80% is the right cut (widths are 4-6 cells, one cell
                   moves the aspect by up to 25%); a third grid
+
+==== v0+48 · 2026-12-21 · one ruler, and the stretch per radius (H110-H111) =======================
+TRACK predictions PREDICTIONS-v0+48.txt: L1a, L1b, L2, L3 pushed before the runs (fcf3a5d); ridge measure hash unchanged
+TRACK retraction  [RETRACTED] v0+47 TRACK formation said K1 failed because "my threshold came from H093's swirl-weighted
+                  spread, a different ruler". Measured on the same maps: the rulers agree (r = 0.95; 1.95 vs 2.0 at
+                  onset). The 400 came from extrapolating closer gaps. Caught by a control: the comparison was run
+                  before sealing this turn. H108 left as it was; H110 carries the correction.
+TRACK stretch     gaps 16, 19 on 128^3 from t = 0 ~~> 80% length per radius lost 1.68, (1.99), 2.30 ~~> L1a LIT
+                  ~~> sigma_z per radius lost 0.94, (1.02), 1.10 ~~> L1b LIT ~~> both rise ~15% with gap (AMBER)
+TRACK one ruler   H093 aspect at the 80% onset 1.86, (1.95), 2.14 ~~> L3 LIT ~~> the one ruler for shape is H093's
+                  ~~> its onset 500, 600, 712.5 = 0.528, 0.528, 0.517 of the pass time (AMBER, seal it next)
+TRACK grids       96^3 gap 17.5 blind ~~> 1131.02, -0.40% ~~> L2 LIT ~~> steps 4.58 then 1.81 ~~> order ~2.6,
+                  limit ~1139.7 from three points (AMBER: three points fit any such curve)
+TRACK ledger      readers for sampler (motto decoded from stitches), dot-matrix, stipple (r = 0.944 against its own
+                  tone field); a dated note under the sashiko story; picture 106 constructivist from H110
+SCOREBOARD v0+48  caught by a control: the retraction (the ruler comparison); L1a, L1b, L2, L3 by their rules; two
+                  readers that read DEAD on correct pictures in prototype (sampler sampled on a stitch's shaded edge,
+                  dot-matrix counted tractor holes) and one known-bad aimed at the wrong column, by the tests
+                  caught by a person (me): none
+CANNOT SEE        why length per radius is ~2 (or why it rises with gap); whether 0.52 of the pass holds at other
+                  Reynolds numbers; anything off the axis plane the maps cut
