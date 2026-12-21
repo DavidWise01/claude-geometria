@@ -182,6 +182,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+47 · the stretch begins late (H108–H109)
+- [H108 — The Stretch Begins Late](../docs/h108-the-stretch-begins.html) · rear core twice as long as wide at t 575, sealed before 400 (DEAD); grows 1.9 cells per 100
+- [H109 — The Locked Measure on a Finer Grid](../docs/h109-blind-finer-grid.html) · 160³ gap 17.5: 1137.4 vs sealed 1135.6 ±1% (LIT)
+
 ## v0+46 · the ridge measure, blind (H105–H107)
 - [H105 — The Ridge Measure, Blind](../docs/h105-blind-ridge.html) · gap 17.5: 1135.6 vs sealed 1140.7 (LIT)
 - [H106 — Gap 18, Re-anchored](../docs/h106-gap-18-anchor.html) · ridge 1217.2 vs detector 1209.4 (LIT)

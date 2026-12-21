@@ -580,4 +580,18 @@ theorem reanchored_still_close : (114640 - 113560) * 100 ≤ 113560 := by decide
 /-- H107 · gap 19 window: the ridge's ln-length change (−0.916) and the integrated pull (+0.303) differ in sign -/
 theorem pull_not_ridge : (-916 : Int) < 0 ∧ (0 : Int) < 303 := by decide
 
+/-! ## v0+47 — the stretch begins late (H108–H109) -/
+/-- H108 · K1 DEAD: the sealed onset (before t = 400) is earlier than the measured one (t = 575) -/
+theorem stretch_late : 400 < 575 := by decide
+/-- H108 · the front core's largest aspect before t = 400 (1.75) stays at or under 2 (hundredths) -/
+theorem front_not_twice : 175 ≤ 200 := by decide
+/-- H108 · the rerun from t = 0 crosses at 1135.22, within 0.05% of the same gap's 1135.6 (hundredths) -/
+theorem rerun_same_pass : (113560 - 113522) * 2000 ≤ 113560 := by decide
+/-- H108 · a ratio sealed from one ruler and tested with another is not a test of the thing: a pass on one measure says
+    nothing about the other unless they are shown to agree -/
+theorem ruler_mismatch (sealedOn measuredOn : Nat) (h : sealedOn ≠ measuredOn) : ¬ (sealedOn = measuredOn) := h
+
+/-- H109 · K2 LIT: on 160³ the locked measure's 1137.41 is within 1% of 128³'s 1135.6 (hundredths) -/
+theorem finer_grid_agrees : (113741 - 113560) * 100 ≤ 113560 := by decide
+
 end Torus

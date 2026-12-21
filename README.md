@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+47 — the stretch begins late (H108–H109)
+
+[H108](docs/h108-the-stretch-begins.html) · [H109](docs/h109-blind-finer-grid.html).
+Gap 17.5 on 128³ rerun from t = 0 with maps every 12.5 time units: the rear core starts round and lengthens steadily,
+about 1.9 cells per 100 time units from t ≈ 100, at a near-fixed width (5.4 cells) while its radius shrinks. The sealed
+onset (twice as long as wide before t = 400) is DEAD: it got there at t = 575 (K1). The locked ridge measure on a finer
+grid (160³, gap 17.5, never run) passes at 1137.4, +0.16% from 128³'s 1135.6, sealed within 1% (K2 LIT).
+
 ## v0+46 — the ridge measure, blind (H105–H107)
 
 [H105](docs/h105-blind-ridge.html) · [H106](docs/h106-gap-18-anchor.html) · [H107](docs/h107-what-makes-the-ridge.html).

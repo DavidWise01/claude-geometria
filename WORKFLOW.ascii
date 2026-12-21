@@ -684,3 +684,25 @@ SCOREBOARD v0+46  caught by a control: J1, J2 by their rules (both LIT) · by a 
                   (the shard check passed throughout, because the name was still listed) [the check cannot see this]
 CANNOT SEE        when and how the ridge forms (no maps before t ~ 1000); whether a test file was replaced rather than
                   added, unless someone compares file contents
+
+==== v0+47 · 2026-12-21 · the stretch begins late (H108-H109) ======================================
+TRACK predictions PREDICTIONS-v0+47.txt: K1 and K2 pushed before the runs (799ff74); the ridge measure is still
+                  v45_head.py, hash 41ed918546175483, checked by v47.py before use: unchanged
+TRACK formation   128^3 gap 17.5 from t = 0, maps every 12.5 ~~> rear core round at t 0, lengthens ~1.86 cells per 100
+                  from t ~ 100 at width ~5.4, radius shrinking ~0.93 per 100 ~~> aspect first > 2 at t 575, sealed
+                  before 400 ~~> K1 DEAD [x] (the front half held: 1.75 before 400) ~~> my threshold came from H093's
+                  swirl-weighted spread, a different ruler (AMBER on what that means)
+TRACK finer grid  160^3 gap 17.5 (never run), locked measure ~~> 1137.41 vs sealed 1135.6 +-1% ~~> +0.16% ~~> K2 LIT
+TRACK rerun       the formation run's own ridge crossing 1135.22 vs 1135.6 from the same gap with maps every 25: the
+                  map spacing moves the crossing by 0.03%
+TRACK ledger      ci_shard check now records each test file's hash ~~> a file replaced under the same name is named
+                  [x] (known-bad: one file's bytes changed); readers for watercolour, quilt, sashiko ~~> the sashiko
+                  reader finds its own page's story wrong: the right hand's 9% spread puts ~6% of stitches outside
+                  half a grain (18 of 232 measured), so its verdict is AMBER and the test holds it there [nobody asked]
+TRACK ledger      picture 105 (zoetrope) drawn from H108's maps, reader returns t 600
+SCOREBOARD v0+47  caught by a control: K1 DEAD by its rule, K2 LIT by its rule; the sashiko story by its new reader;
+                  two of my known-bads that did not fire (a quilt bridge placed between borders, a sashiko knot
+                  measure that read "no pixels" as "caught") by the test's own DEAD lines
+                  caught by a person (me): none this turn
+CANNOT SEE        what drives the steady lengthening; whether 80% is the right cut (widths are 4-6 cells, one cell
+                  moves the aspect by up to 25%); a third grid
