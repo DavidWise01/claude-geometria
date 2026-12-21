@@ -1,0 +1,10 @@
+v0+49 · 2026-12-21 · written and pushed before any run below starts. The ridge measure is still v45_head.py (sha256
+prefix 41ed918546175483), unchanged. The one ruler for shape is H093's sigma_z / sigma_r
+(stored every row); the rear ring is the one with the smaller centre radius at half the pass time.
+Onset = the first stored row where the rear ring's sigma_z / sigma_r >= 2.
+
+M1  Gaps 14 and 21 on 128^3 (Re 200): onset / pass time in 0.49 to 0.55 (0.52 +- 0.03). Pass time: gap 14 the
+    detector's 726.42 (h078 curve; the detector works below gap 19); gap 21 the locked ridge measure in the same run.
+M2  Re 300 (tau 0.51), gap 17.5, 128^3: onset / pass time in 0.49 to 0.55, pass by the locked ridge measure.
+M3  Gap 21 pass time, ridge middle: 1745 +- 2% (1710.1 to 1779.9), the power law through 19 (1378.3) and 20 (1555.3)
+    extended one step (exponent 2.355).
