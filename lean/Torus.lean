@@ -552,8 +552,9 @@ theorem shift_flat : 775 - 745 ≤ 100 := by decide
 /-! ## v0+44 — the edge of the instrument (H099–H101) -/
 /-- H099 · the single region at gap 19 appeared within 2% of the curve's time (1343.75 vs 1352.87, hundredths) -/
 theorem met_on_time : (135287 - 134375) * 50 ≤ 135287 := by decide
-/-- H100 · the fold is not a meeting: 10 units in one sample of 12.5 time would need speed 0.8, far above any ring here (< 0.05) -/
-theorem fold_not_meeting : 1000 * 100 > 5 * 1250 * 100 := by decide
+/-- H100 · the fold is not a meeting: covering 10 units in 12.5 time needs speed 0.8, above 0.05 (no ring here is faster):
+    10 / 12.5 > 0.05  ⇔  10 * 1000 > 625 -/
+theorem fold_not_meeting : 10 * 1000 > 625 := by decide
 /-- H100 · circulation is kept through the fold: 0.96 + 0.92 = 1.87 within 0.02 (hundredths) -/
 theorem fold_keeps_circulation : 96 + 92 - 187 ≤ 2 := by decide
 /-- H101 · the front core's computed stretching at gap 12 (−0.043) has the wrong sign for its measured +0.203 (thousandths) -/
