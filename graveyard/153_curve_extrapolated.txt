@@ -1,0 +1,10 @@
+WHAT IT WAS   G1a (v0+43): the crossing curve extended past its last measured gap (14-16 power law, exponent 1.988)
+              forecasts gaps 18 and 20 within 2%.
+KILLED BY     H097: gap 18 crosses at 1209.4 (the forecast was 1.0% early: inside); gap 20 does not cross by t = 1575,
+              where the forecast said 1476. At t = 1500 the rings were still 10 units apart, and the rear ring's peak
+              had fallen to 0.42 of the front's; the detector lost it at 1506.
+CAUSE         the curve is not a power law beyond 16. The rear ring weakens as it is drawn in (its peak swirl falls
+              faster than the front's), and at gap 20 it weakens before it gets there. Interpolation inside the data
+              held (v0+42); extrapolation past it did not.
+REPLACED BY   the curve is good on 8.5-18; past 18 there may be no crossing at Reynolds number 200 (AMBER: one run).
+WHY IT'S KEPT the safe-looking forecast was the one that broke.

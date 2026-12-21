@@ -610,3 +610,21 @@ SCOREBOARD v0+42  caught by a control: F3 by its threshold; the reader audit's o
                   paint; I read each and recorded them as having none
 CANNOT SEE        why the viscosity effect is four times the model's at gap 8.5 but matches at gap 12; what sets the
                   gap^-2.2 lengthening
+
+==== v0+43 · 2026-12-21 · past the edge of the curve (H096–H098) ===================================
+TRACK predictions PREDICTIONS-v0+43.txt: G1 and G3 pushed before any run (a7d331a)
+TRACK blind far   128^3 gaps 18, 20 ~~> 18: curve -1.0% (inside 2%), thin +5.3% (outside 5%) ~~> 20: no crossing by
+                  1575 (curve said 1476); rear ring at 0.42 of the front's peak, lost at 1506 ~~> G1a, G1b DEAD (153, 154)
+TRACK pull        filament-law strain of the other ring ~~> rear core stretched along the path (s_zz > 0) ~~> integral
+                  scales -2.18 vs measured -2.21 ~~> passive-blob share of the stretch 0.84, 0.92, 0.73, 0.61, 0.66 (AMBER)
+TRACK baselines   every step: Re 200 gap 10 367.31 (a rerun of H077's file, tombstone 152), gap 12 527.25; Re 300 gap 12
+                  519.50 ~~> shift 7.75 at 12, 7.45 at 8.5; the model 7.1, 1.8
+TRACK ledger      [standing rule] picture 101 (isotype, drawn from H093/H096 numbers) ~~> its reader counted the figures
+                  and caught my first caption ("nine-tenths everywhere"; the real share is 61-92%) ~~> caption fixed,
+                  and the geometria summary with it · three older pages (wire, sand, string art) now read their own
+                  pixels, each with a known-bad
+SCOREBOARD v0+43  caught by a control: G1a, G1b, G3a by their thresholds; the isotype page's reader caught an overclaim of
+                  mine before it reached either repo's text; the headless gate caught a planted value that flipped
+                  nothing · by a person (me): G3a's run was already on disk (H077) - found after the fact
+CANNOT SEE        whether gap 20 ever crosses at Re 200; what stretches the front core; why the Re 300 shift is flat
+                  across gaps while the model's is not

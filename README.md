@@ -448,6 +448,16 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+43 — past the edge of the curve (H096–H098)
+
+[H096](docs/h096-pull-and-stretch.html) · [H097](docs/h097-blind-far-gaps.html) · [H098](docs/h098-every-step-baselines.html).
+Blind past the last measured gap: at 18 the extended curve is 1.0% early (inside), the thin model 5.3% late (outside its
+band); at 20 the rings never meet by t = 1575 — the rear ring fades first (G1a, G1b DEAD; tombstones 153, 154). The front
+ring's pull stretches the rear core along the path; its integral scales with gap like the measured stretch (−2.18 vs
+−2.21) and explains 84–92% of it at close starts, 61–73% further out (AMBER). Every-step baselines: Re 300 speeds the
+crossing by 7.45 (gap 8.5) and 7.75 (gap 12); the model says 1.8 and 7.1. One baseline was a rerun of a file already on
+disk (tombstone 152).
+
 ## v0+42 — blind, and right (H093–H095)
 
 [H093](docs/h093-rear-core-lengthens.html) · [H094](docs/h094-blind-gaps.html) · [H095](docs/h095-re200-every-step.html).

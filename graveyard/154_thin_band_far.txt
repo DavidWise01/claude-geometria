@@ -1,0 +1,6 @@
+WHAT IT WAS   G1b (v0+43): the thin model stays late by 1-5% at gaps 18 and 20.
+KILLED BY     H097: +5.27% at gap 18; gap 20 never crossed inside the run, so its 1623.4 was not reached.
+CAUSE         the model's lateness grows with gap: 2.3% (14), 3.1% (13), 3.3% (15), 3.7% (16), 5.3% (18). Its band was
+              drawn from gaps up to 16.
+REPLACED BY   the lateness is not a fixed offset; it grows about 0.5% per unit of gap past 14.
+WHY IT'S KEPT the band I called steady last turn was steady only over the range it was drawn from.
