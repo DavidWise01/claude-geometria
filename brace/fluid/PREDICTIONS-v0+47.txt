@@ -1,0 +1,8 @@
+v0+47 · 2026-12-21 · written and pushed before any run below starts. The ridge measure is still v45_head.py (sha256
+prefix 41ed918546175483), unchanged.
+K2  Blind on a finer grid: 160^3 (core 5), gap 17.5, maps every 25 steps from lattice 6400 to 7800. The locked ridge
+    measure's middle passes within 1% of 128^3's 1135.6 (1124.2 to 1147.0).
+K1  The ridge forming: 128^3 gap 17.5 rerun with maps every 50 steps from t = 0. The rear core's shape from the maps
+    (length along the axis over width across, of its region above 80% of its maximum) first exceeds 2 before t = 400,
+    and the front core's never does before t = 400. (H093's half-peak measure had the rear at 1.4-1.9 by t = 100-150
+    for gaps 8.5-16, so a fast start is expected; the threshold is mine.)
