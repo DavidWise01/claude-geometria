@@ -28,7 +28,7 @@ canvas{width:100%;background:radial-gradient(ellipse at 50% 40%,#fffdf6,#efe6d2)
 1311 PRINT "fitted, gap 17.5: cores 3–8 15.958, 16.336, 17.078, 17.750, 17.932, 17.883 · core 8 on 160³ 17.894 · radius 24 (gap 35, core 4) 19.055 · scaled radius 24: 128³ 19.904, 160³ 19.865 (sealed within 0.2 of 19.603: X4 DEAD)"
 1312 FOR I=499 TO 503: CHECK I: NEXT I
 1312.1 FAILED PREDICTIONS STAY ON THE PAGE, STAMPED DEAD
-1313 PLANT E.fit[5]=18.1
+1313 PLANT E.r24s[0]=19.5
 1313.1 THE PLANT MUST BREAK A CLAIM
 1314 LIMIT "A re-measure of runs on file. Core 8's turnover is within the ruler's jitter. The radius-20 reference was not rerun on 160³."</pre></div>
 <div class="orn">Ornament, declared: background numeral, gold rules, tube thickness and colours of drawn tori, bar shading. Every count, position and curve is measured.</div>
@@ -41,8 +41,8 @@ function evalIds(E){return IDS.map(([t,x,exp],i)=>{let v;try{v=Function("E","R",
 function show(rows,el){el.innerHTML="<table><tr><th>id</th><th>claim</th><th>expected</th><th>stamp</th></tr>"+rows.map(r=>"<tr><td>I"+String(r.i).padStart(3,"0")+"</td><td>"+r.t+"</td><td>"+(r.exp?"holds":"fails (a recorded break)")+"</td><td><span class='st "+(r.stamp==="BROKEN"?"DEAD":r.stamp)+"'>"+(r.stamp==="BROKEN"?"BROKEN":r.stamp)+"</span></td></tr>").join("")+"</table>";}
 function runAll(){const fp=fnv(JSON.stringify(E0));const rows=evalIds(JSON.parse(JSON.stringify(E0)));show(rows,$("ids"));
   const broken=rows.filter(r=>r.stamp==="BROKEN").length;$("out").textContent="fingerprint stamped "+STAMP+" · recomputed "+fp+" → "+(fp===STAMP?"MATCH  LIT":"MISMATCH  DEAD")+"\nidentities re-checked here: "+rows.length+" · as expected: "+(rows.length-broken)+" · broken: "+broken+"\n→ "+(broken===0&&fp===STAMP?"INSTRUMENT HOLDS":"INSTRUMENT BROKEN");return{fp:fp===STAMP,broken};}
-function plantBad(){const E=JSON.parse(JSON.stringify(E0));(Function("E","R","E.fit[5]=18.1"))(E,R);const rows=evalIds(E);const broken=rows.filter(r=>r.stamp==="BROKEN").length;
-  $("out").textContent="KNOWN-BAD planted: "+"E.fit[5]=18.1"+"\nidentities broken by it: "+broken+" → "+(broken>0?"CAUGHT  LIT":"MISSED  DEAD (the instrument is blind)");return broken;}
+function plantBad(){const E=JSON.parse(JSON.stringify(E0));(Function("E","R","E.r24s[0]=19.5"))(E,R);const rows=evalIds(E);const broken=rows.filter(r=>r.stamp==="BROKEN").length;
+  $("out").textContent="KNOWN-BAD planted: "+"E.r24s[0]=19.5"+"\nidentities broken by it: "+broken+" → "+(broken>0?"CAUGHT  LIT":"MISSED  DEAD (the instrument is blind)");return broken;}
 let ang=0.7;const E=E0;function _unused(){const cv=$("cv"),g=cv&&cv.getContext?cv.getContext("2d"):null;if(!g)return;const W=cv.width,H=cv.height;g.clearRect(0,0,W,H);
   const rows=BARS.rows,cols=BARS.cols,vals=BARS.vals;let mx=0;vals.forEach(r=>r.forEach(v=>mx=Math.max(mx,Math.abs(v))));mx=mx||1;
   const nr=rows.length,nc=cols.length,P=(x,y,z)=>{x-=nc/2;z-=nr/2;let X=x*Math.cos(ang)-z*Math.sin(ang),Z=x*Math.sin(ang)+z*Math.cos(ang);let Y=-y*Math.cos(.5)-Z*Math.sin(.5);Z=-y*Math.sin(.5)+Z*Math.cos(.5);const s=Math.min(W,H)*0.9/(Z+Math.max(nr,nc)+4);return[W/2+X*s*1.6,H*0.62+Y*s*1.6,Z];};
