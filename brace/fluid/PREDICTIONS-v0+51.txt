@@ -1,0 +1,15 @@
+v0+51 · 2026-12-22 · written and pushed before any run below starts. Ridge measure v45_head.py unchanged (sha256 prefix
+41ed918546175483). Onset = v49.onset (the one ruler, interpolated). Rear ring chosen at
+half a reference pass: 1135.6 for gap 17.5, 2631 for gap 25 (the 19-20-21 pass law carried on).
+
+Correction before sealing: v0+50 asked for gap 25 "below the power law, since the local exponent keeps falling". The
+local exponents between neighbouring gaps are 2.70 (14-16), 2.04, 2.09, 1.89, 2.05 (21-23): they do not keep falling;
+only the 14-16 step is steep. A power law through 16-23 has exponent 2.006 and, fitted to 16-21 alone, would have called
+gap 23 at 1036.3 against the measured 1035.8. So the forecast below uses 16-23, not 14-23, and is not pushed lower.
+
+P1  Core 3 (a = 3), 128^3, gap 17.5, Re 200: rear radius at onset 15.57 +- 0.5 cells (15.07 to 16.07). Basis: the
+    onset radius rose 0.777 cells from core 4 (16.346) to core 5 (17.123); straight line, one step down.
+P2  Core 6 (a = 6), same: 17.90 +- 0.5 cells (17.40 to 18.40). Same line, one step up.
+    (Fitting starting separation over radius was tried: the gap trend is not monotonic (gap 14 sits above 16), so with
+    seven runs and two core sizes nothing beyond the straight line in core size is supported.)
+P3  Gap 25 (128^3, core 4, Re 200): onset time 1224.6 +- 4% (1175.6 to 1273.6), the power law through gaps 16-23.
