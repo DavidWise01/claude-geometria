@@ -872,3 +872,24 @@ SCOREBOARD v0+56  caught by a control: U1, U1b DEAD and U2, U3 LIT by their rule
                   repeated trial loads (dropped, not shipped); the oscilloscope's edge glow by its first trial load
                   caught by a person (me): none
 CANNOT SEE        whether gaps 17.5, 18, 19, 21 also have two answers; which branch a given lattice position picks, or why
+
+==== v0+57 · 2026-12-22 · the fork was in the ruler; the step curve has no cliff (H128-H129) =================
+TRACK predictions V1-V3 pushed before the runs (c3db314); W1-W2 (fitted ruler, v57_fit.py) appended and pushed
+                  (86f143e) after recommendation 3's look at runs on file, before any v0+57 run output was read
+TRACK tip         no run: the moved and unmoved 18.5 runs agree row by row (rear radius within 0.07 to t 600); core 5's
+                  sigma_z/sigma_r climbs through 2 at 0.11-0.27 per 100 t against core 4's 0.30-0.35, with +-0.03 row
+                  jitter: the first row over 2 is chance. There is no branch to tip (AMBER)
+TRACK forks       gap 18 moved ~~> first-row step 0.374 (was 0.790) ~~> V1 DEAD [x]; gap 19 moved ~~> 0.284 ~~> V2 LIT;
+                  gap 18.5 at 0/0.12/0.25/0.37/0.5 ~~> 0.296/0.296/0.282/0.760/0.494 ~~> V3 DEAD [x]
+TRACK ruler       fitted radii at 18.5: 16.975/16.988/17.003/17.039/17.010 ~~> W1 LIT; gaps 18, 19 moved within 0.04
+                  ~~> W2 LIT
+TRACK curve       re-measured (AMBER, unsealed): step 0.742, 0.691, 0.625, 0.527, 0.528, 0.365 at gaps 17.5-21. Core 5
+                  sits at 16.98-17.11 to gap 19; core 4 moves. RETRACTED as readings, pages kept: H122 "holds then
+                  falls", H124 "cliff between 18 and 18.5", H126 "two answers" (and H126's U1 framing)
+TRACK ledger      readers for makie (carp above and between the bridges), petroglyph (staff at the bowl's lowest point,
+                  within 1 px), tapa (carving gap 21 < 42 < 60 over three rubbings); picture 115 illuminated manuscript
+SCOREBOARD v0+57  caught by a control: V1, V3 DEAD and V2, W1, W2 LIT by their rules; the illumination reader's first
+                  bound (0.15) by its own seed test (19-to-21 is two gap units)
+                  caught by a person (me): the first-row ruler's jitter, by reading two runs side by side (rec. 3)
+CANNOT SEE        whether core 8 (H120) and the radius-24 results (H123, H125, H127), scored by the first-row ruler, move
+                  under the fitted one

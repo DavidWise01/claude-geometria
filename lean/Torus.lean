@@ -681,5 +681,14 @@ theorem two_answers : 357 - 308 < 776 - 296 := by decide
 theorem gap1825_low : 286 < 574 := by decide
 /-- H127 · U3 LIT: the scaled ring on 160³ (19.797) lies in 19.785–20.185 (thousandths) -/
 theorem scaled_fine_in : 19785 ≤ 19797 ∧ 19797 ≤ 20185 := by decide
+/-! ## v0+57 — the fork was in the ruler; the step curve has no cliff (H128–H129) -/
+/-- H128 · V1 DEAD: gap 18 moved 0.37 cells reads a step of 374 thousandths, not over 574 -/
+theorem gap18_moved_low : ¬ (574 < 374) := by decide
+/-- H128 · W1 LIT: the fitted gap-18.5 radii 16.988, 17.003, 17.010 all lie in 16.93–17.09 (thousandths) -/
+theorem fitted_in : (16930 ≤ 16988 ∧ 16988 ≤ 17090) ∧ (16930 ≤ 17003 ∧ 17003 ≤ 17090) ∧ (16930 ≤ 17010 ∧ 17010 ≤ 17090) := by decide
+/-- H128 · five positions: fitted spread 17.039 − 16.975 = 64 is under a fifth of the first-row spread 17.217 − 16.739 = 478 -/
+theorem fitted_tighter : 5 * (17039 - 16975) < 17217 - 16739 := by decide
+/-- H129 · fitted steps 742, 691, 625, 527, 528, 365: every neighbouring change under 200 (thousandths) -/
+theorem no_cliff : 742 - 691 < 200 ∧ 691 - 625 < 200 ∧ 625 - 527 < 200 ∧ 528 - 527 < 200 ∧ 528 - 365 < 200 := by decide
 
 end Torus
