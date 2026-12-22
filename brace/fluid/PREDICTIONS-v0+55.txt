@@ -1,0 +1,14 @@
+v0+55 · 2026-12-22 · written and pushed before any run below starts. Ridge measure v45_head.py unchanged (sha256 prefix
+41ed918546175483). Onset = v49.onset. Radii in 128^3 cells. Rear ring chosen at half a
+reference pass: 1297 for gap 18.5 (the midpoint of 18's 1217 and 19's 1378), 1300 for the scaled radius-24 ring.
+
+Checked before sealing (no new run; recommendation 2): the locked ridge measure looks only inside half the front ring's
+radius plus 4 cells, so before onset the rear core (radius 16 to 20 cells) is outside its window: it cannot say whether
+a ridge exists before onset. What it can say, from maps already on file: the rear ridge's length at the pass grows
+smoothly with gap, 28, 29, 31, 35, 38 cells at gaps 17.5, 18, 19, 20, 21. No jump between 18 and 19, so nothing on file
+ties the core-step cliff to the change that broke the detector.
+
+T1  Gap 18.5 (core 4 and core 5, 128^3, Re 200): the core-4-to-5 step behaves like gap 18, not 19: it is over 0.574 (the
+    midpoint of 0.790 and 0.357).
+T3  Radius 24 with gap and core scaled with the ring (gap 42 cells, core 4.8): onset radius 0.82 x 24 = 19.7 +- 0.5
+    (19.2 to 20.2).

@@ -839,3 +839,19 @@ SCOREBOARD v0+54  caught by a control: S1, S1b DEAD and S2, S2b, S3 LIT by their
                   repeated trial loads
                   caught by a person (me): none
 CANNOT SEE        where between gaps 18 and 19 the step falls, or why; which ratio moved the radius-24 onset
+
+==== v0+55 · 2026-12-22 · the cliff is between gap 18 and 18.5; the scaled ring scales (H124-H125) ===========
+TRACK predictions T1, T3 pushed before the runs (67110dc), with the ridge-at-the-pass check recorded in the seal
+TRACK cliff       core 4 and 5 at gap 18.5 ~~> 16.457 and 16.753, step 0.296 (sealed over 0.574) ~~> T1 DEAD [x]: the
+                  cliff lies between 18 and 18.5; 0.296 is under the gap-19 step 0.357 (single runs: noise not ruled out)
+TRACK ridge       no run: the locked measure's window (r < front radius / 2 + 4) cannot see the rear core before onset;
+                  at the pass the ridge is 28, 29, 31, 35, 38 cells at gaps 17.5-21: smooth, no jump at the cliff (AMBER)
+TRACK ring shape  R = 24, gap 42, core 4.8 (radius-20 shape x 1.2) ~~> 19.985 (sealed 19.2-20.2) ~~> T3 LIT; onset at
+                  t 856.9 against 598.8 x 1.44 = 862.3 (0.6% off; unsealed, AMBER)
+TRACK ledger      readers for encaustic (left summit higher by ~130 px), gyotaku (ruler ends within 2 px of the ink),
+                  lithophane (the three common panels are pixel-identical; the odd one differs by ~8.2) [nobody asked
+                  for the identical finding]; picture 113 bargello. Hash check before re-recording.
+SCOREBOARD v0+55  caught by a control: T1 DEAD and T3 LIT by their rules; the gyotaku reader's empty ruler (fractional
+                  row index) by its own trial loads
+                  caught by a person (me): the Lean 2% band first written tighter than 2%, corrected before commit
+CANNOT SEE        what happens inside 18-18.5; whether the 18.5 step under the 19 step is real or run-to-run noise

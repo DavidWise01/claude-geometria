@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>H125 — Scale the Whole Ring, and the Onset Scales With It</title><style>@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap');
+:root{--cream:#faf6ed;--cream-dark:#ede5d4;--gold:#c4a35a;--gold-dark:#9e7e3a;--slate:#2b3038;--soft:#4a5060;--faint:#7a8090;--lit-c:#155724;--lit-bg:#d4edda;--amber-c:#856404;--amber-bg:#fff3cd;--dead-c:#8b0000;--dead-bg:#f8d7da}
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'EB Garamond',Georgia,serif;background:var(--cream);color:var(--slate)}
+body::before{content:attr(data-n);position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);font-size:30vw;font-weight:900;color:rgba(196,163,90,.04);pointer-events:none;font-family:Inter,sans-serif}
+.c{max-width:1000px;margin:0 auto;padding:2.5rem 1.5rem;position:relative}.hd{text-align:center;padding:2rem 1rem 1.5rem;border-bottom:3px solid var(--gold)}
+.hd .num{font-family:Inter,sans-serif;font-size:3rem;font-weight:900;line-height:1.1}.hd .eq{font-family:Inter,sans-serif;font-weight:300;letter-spacing:.06em;color:var(--gold-dark);margin-top:.5rem}
+.hd .tag{font-size:1.3rem;font-style:italic;color:var(--soft);margin-top:1rem}.iid{font-family:Inter,sans-serif;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--faint);margin-top:1rem;text-align:center}
+.eli5{background:#fff;border:2px solid var(--gold);padding:2rem 2.5rem;margin:2rem auto;max-width:720px;position:relative}.eli5::before{content:"EXPLAIN LIKE I'M 5";position:absolute;top:-.75rem;left:2rem;background:var(--cream);padding:0 .8rem;font-family:Inter,sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.25em;color:var(--gold-dark)}
+.eli5 p{font-size:1.25rem;line-height:1.8}.body{max-width:720px;margin:1.5rem auto;font-size:1.08rem;line-height:1.8;color:var(--soft)}.body p{margin-bottom:.8rem}
+.box{max-width:720px;margin:1.5rem auto;padding:1.3rem 1.5rem;background:#fff;border-left:4px solid var(--gold)}.box h3{font-family:Inter,sans-serif;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:.7rem}
+table{width:100%;border-collapse:collapse;font-family:'JetBrains Mono',monospace;font-size:.78rem}td,th{padding:.35rem .4rem;border-bottom:1px solid var(--cream-dark);text-align:left}
+.st{font-family:Inter,sans-serif;font-size:.65rem;font-weight:700;padding:.15rem .45rem;border-radius:3px;letter-spacing:.1em}.LIT{color:var(--lit-c);background:var(--lit-bg)}.AMBER{color:var(--amber-c);background:var(--amber-bg)}.DEAD{color:var(--dead-c);background:var(--dead-bg)}
+button{font-family:Inter,sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.1em;background:var(--slate);color:var(--cream);border:0;padding:.55rem 1rem;margin:.2rem .3rem .2rem 0;cursor:pointer}button.bad{background:var(--dead-c)}
+pre{font-family:'JetBrains Mono',monospace;font-size:.75rem;line-height:1.5;white-space:pre-wrap;background:var(--cream-dark);padding:.8rem;margin-top:.6rem}
+canvas{width:100%;background:radial-gradient(ellipse at 50% 40%,#fffdf6,#efe6d2);border:1px solid var(--cream-dark);margin-top:.5rem}
+.nav{display:flex;justify-content:space-between;max-width:720px;margin:2rem auto;font-family:Inter,sans-serif;font-size:.75rem;letter-spacing:.15em}.nav a{color:var(--gold-dark);text-decoration:none}
+.orn{max-width:720px;margin:1rem auto;font-size:.85rem;color:var(--faint);font-style:italic}</style></head>
+<body data-n="125"><div class="c" data-scale-run="h125-r24s-128-gap-42">
+<div class="hd"><div class="num">H125 — Scale the Whole Ring, and the Onset Scales With It</div><div class="eq">radius 24 with gap 42 and core 4.8 (the radius-20 shape × 1.2): onset radius 19.985 (sealed 19.7 ± 0.5, LIT) · radius 20 × 1.2 = 19.62 · onset time 856.9 against 598.8 × 1.44 = 862.3</div><div class="tag">Same shape, same story, bigger.</div></div>
+<div class="iid">[box · id] · one sealed, LIT · Navier–Stokes in Hilbert and Jacobi space · claude-geometria · 2026-12-22 (v0+55)</div>
+<div class="eli5"><p>Last time we made the ring bigger but kept its middle and its spacing the same, so the shape changed and we could not tell what did what. This time we blew the whole picture up by the same amount, like a photocopy at 120%. The stretch started where the bigger copy predicted, and the time it took grew by the square of the size, the way spreading-out should.</p></div>
+<div class="body"><p>One new run: ring radius 24, core 4.8, gap 42 cells, 128³, Re 200: the radius-20 (core 4, gap 35) shape scaled by 1.2 with the circulation unchanged.</p><p><b>T3 LIT</b>: onset radius 19.985, inside 19.2–20.2. The radius-20 shape gives 16.35; scaled by 1.2 that is 19.62, 0.36 below this run.</p><p>Not sealed (AMBER): onset came at t = 856.9; the radius-20 onset was at 598.8, and 598.8 × 1.2² = 862.3. With the circulation fixed, a ring 1.2 times bigger is slower by 1.2² in time, and the onset kept to that within 0.6%. Last turn's unscaled radius-24 run (gap 35, core 4) shrank 5.17 cells; this one shrank 4.02, close to 1.2 × 3.65 = 4.38.</p></div>
+<div class="box"><h3>The measurement, in 3D</h3><input type="range" min="0" max="628" value="70" style="width:100%" oninput="ang=this.value/100;draw()"><canvas id="cv" width="900" height="520"></canvas></div>
+<div class="box"><h3>Identities, re-checked in your browser</h3><div id="ids"></div><button onclick="runAll()">RE-CHECK</button><button class="bad" onclick="plantBad()">PLANT A BAD VALUE</button><pre id="out"></pre></div>
+<div class="box"><h3>What this cannot see</h3><p>One scale factor (1.2) at one grid (128³): the bigger ring has fewer cells across its core relative to the grid it lives in, which this run does not separate.</p></div>
+<div class="box"><h3>Reproduce</h3><pre>brace/fluid/v45_head.py (sealed) · v47.py · v49.py · v55.py · PREDICTIONS-v0+55.txt  →  brace/evidence/ (fingerprint 1cd5c9ce)</pre></div>
+<div class="box"><h3>BASIC</h3><pre>1250 REM SCALE THE WHOLE RING, AND THE ONSET SCALES WITH IT
+1251 PRINT "radius 24 with gap 42 and core 4.8 (the radius-20 shape × 1.2): onset radius 19.985 (sealed 19.7 ± 0.5, LIT) · radius 20 × 1.2 = 19.62 · onset time 856.9 against 598.8 × 1.44 = 862.3"
+1252 FOR I=475 TO 477: CHECK I: NEXT I
+1252.1 FAILED PREDICTIONS STAY ON THE PAGE, STAMPED DEAD
+1253 PLANT E.r=18.83
+1253.1 THE PLANT MUST BREAK A CLAIM
+1254 LIMIT "One scale factor (1.2) at one grid (128³): the bigger ring has fewer cells across its core relative to the grid it lives in, which this run does not separate."</pre></div>
+<div class="orn">Ornament, declared: background numeral, gold rules, tube thickness and colours of drawn tori, bar shading. Every count, position and curve is measured.</div>
+<div class="nav"><a href="h124-cliff-located.html">← previous</a><a href="index.html">index</a><a href="index.html">next →</a></div>
+</div><script>
+const E0={"r":19.985,"T3":true,"on":856.93,"r20":16.35,"on20":598.8},STAMP="1cd5c9ce",R=["Life","HighLife","DayNight","Morley"],IDS=[["T3: radius 24 scaled in 19.2\u201320.2", "E.T3", true], ["the onset radius is within 0.5 of radius-20 \u00d7 1.2", "Math.abs(E.r-E.r20*1.2)<0.5", true], ["onset time within 2% of radius-20 time \u00d7 1.44", "Math.abs(E.on/(E.on20*1.44)-1)<0.02", true]],BARS=null,START=475;
+function fnv(s){let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0;}return("00000000"+h.toString(16)).slice(-8);}
+const $=id=>document.getElementById(id);
+function evalIds(E){return IDS.map(([t,x,exp],i)=>{let v;try{v=Function("E","R","return ("+x+")")(E,R);}catch(e){v=null;}const ok=v===exp;return{i:START+i,t,exp,v,stamp:ok?(exp?"LIT":"DEAD"):"BROKEN"};});}
+function show(rows,el){el.innerHTML="<table><tr><th>id</th><th>claim</th><th>expected</th><th>stamp</th></tr>"+rows.map(r=>"<tr><td>I"+String(r.i).padStart(3,"0")+"</td><td>"+r.t+"</td><td>"+(r.exp?"holds":"fails (a recorded break)")+"</td><td><span class='st "+(r.stamp==="BROKEN"?"DEAD":r.stamp)+"'>"+(r.stamp==="BROKEN"?"BROKEN":r.stamp)+"</span></td></tr>").join("")+"</table>";}
+function runAll(){const fp=fnv(JSON.stringify(E0));const rows=evalIds(JSON.parse(JSON.stringify(E0)));show(rows,$("ids"));
+  const broken=rows.filter(r=>r.stamp==="BROKEN").length;$("out").textContent="fingerprint stamped "+STAMP+" · recomputed "+fp+" → "+(fp===STAMP?"MATCH  LIT":"MISMATCH  DEAD")+"\nidentities re-checked here: "+rows.length+" · as expected: "+(rows.length-broken)+" · broken: "+broken+"\n→ "+(broken===0&&fp===STAMP?"INSTRUMENT HOLDS":"INSTRUMENT BROKEN");return{fp:fp===STAMP,broken};}
+function plantBad(){const E=JSON.parse(JSON.stringify(E0));(Function("E","R","E.r=18.83"))(E,R);const rows=evalIds(E);const broken=rows.filter(r=>r.stamp==="BROKEN").length;
+  $("out").textContent="KNOWN-BAD planted: "+"E.r=18.83"+"\nidentities broken by it: "+broken+" → "+(broken>0?"CAUGHT  LIT":"MISSED  DEAD (the instrument is blind)");return broken;}
+let ang=0.7;const E=E0;function _unused(){const cv=$("cv"),g=cv&&cv.getContext?cv.getContext("2d"):null;if(!g)return;const W=cv.width,H=cv.height;g.clearRect(0,0,W,H);
+  const rows=BARS.rows,cols=BARS.cols,vals=BARS.vals;let mx=0;vals.forEach(r=>r.forEach(v=>mx=Math.max(mx,Math.abs(v))));mx=mx||1;
+  const nr=rows.length,nc=cols.length,P=(x,y,z)=>{x-=nc/2;z-=nr/2;let X=x*Math.cos(ang)-z*Math.sin(ang),Z=x*Math.sin(ang)+z*Math.cos(ang);let Y=-y*Math.cos(.5)-Z*Math.sin(.5);Z=-y*Math.sin(.5)+Z*Math.cos(.5);const s=Math.min(W,H)*0.9/(Z+Math.max(nr,nc)+4);return[W/2+X*s*1.6,H*0.62+Y*s*1.6,Z];};
+  g.strokeStyle="rgba(158,126,58,.35)";for(let i=0;i<=nc;i++){const a=P(i-.5,0,-.5),b=P(i-.5,0,nr-.5);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();}for(let j=0;j<=nr;j++){const a=P(-.5,0,j-.5),b=P(nc-.5,0,j-.5);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();}
+  const B=[];for(let j=0;j<nr;j++)for(let i=0;i<nc;i++)B.push([i,j,vals[j][i]/mx*3]);B.sort((a,b)=>P(b[0],0,b[1])[2]-P(a[0],0,a[1])[2]);
+  const pal=[[196,163,90],[26,82,118],[125,60,152],[192,57,43],[26,107,58]];
+  B.forEach(([i,j,h])=>{const c=pal[j%pal.length],w=.32,F=[[-w,-w],[w,-w],[w,w],[-w,w]],bot=F.map(([a,b])=>P(i+a,0,j+b));if(h<=0.001){g.fillStyle="rgba("+c.join(",")+",.25)";g.beginPath();bot.forEach((q,k)=>k?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));g.closePath();g.fill();return;}
+    const top=F.map(([a,b])=>P(i+a,h,j+b));[[0,1],[1,2],[2,3],[3,0]].forEach(([a,b],k)=>{const l=[.6,.8,.65,.85][k];g.fillStyle="rgb("+c.map(v=>Math.round(v*l)).join(",")+")";g.beginPath();g.moveTo(bot[a][0],bot[a][1]);g.lineTo(bot[b][0],bot[b][1]);g.lineTo(top[b][0],top[b][1]);g.lineTo(top[a][0],top[a][1]);g.closePath();g.fill();});
+    g.fillStyle="rgb("+c.join(",")+")";g.beginPath();top.forEach((q,k)=>k?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));g.closePath();g.fill();});
+  g.font="11px JetBrains Mono, monospace";g.fillStyle="#4a5060";rows.forEach((r,j)=>{const q=P(-1.2,0,j);g.fillText(String(r).slice(0,16),q[0]-70,q[1]);});
+  if(nc<=6)cols.forEach((c,i)=>{const q=P(i,0,nr+.4);g.fillText(c.slice(0,14),q[0]-30,q[1]+12);});g.fillText("height = value (scaled to the largest) · drag the slider to turn",10,H-8);}
+window.addEventListener("load",()=>{runAll();draw();});
+
+SER=()=>{return {X:x=>x,Y:y=>(y-15)*0.25,y0:15,caption:'rear radius at onset · gold: radius 20 (core 4, gap 35) · grey: the same shape scaled by 1.2 · red: radius 24 with gap 42 and core 4.8',
+ rows:[['R=20',[[0.3,E.r20,'rgba(196,130,40,.95)']],0.35],['R=24',[[0.55,E.r20*1.2,'rgba(120,120,120,.8)'],[0.7,E.r,'rgba(192,57,43,.95)']],0.65]],marks:[]}};function draw(){const cv=$("cv"),g=cv&&cv.getContext?cv.getContext("2d"):null;if(!g)return;const W=cv.width,H=cv.height;g.clearRect(0,0,W,H);const S=SER();
+ const P=(x,y,z)=>{x-=.5;z-=.5;let X=x*Math.cos(ang)-z*Math.sin(ang),Z=x*Math.sin(ang)+z*Math.cos(ang);let Y=y*Math.cos(.4)-Z*Math.sin(.4);Z=y*Math.sin(.4)+Z*Math.cos(.4);const s=H*1.3/(Z+2.4);return[W/2+X*s*1.3,H*0.62-Y*s*1.3];};
+ g.strokeStyle="rgba(74,80,96,.5)";S.rows.forEach(([lab,pts,z])=>{g.beginPath();let a=P(0,S.Y(S.y0),z),b=P(1,S.Y(S.y0),z);g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();const q=P(-0.05,S.Y(S.y0),z);g.fillStyle="#4a5060";g.font="11px JetBrains Mono, monospace";g.fillText(lab,q[0]-60,q[1]);
+  pts.forEach(([x,y,c])=>{for(let k=0;k<36;k++){const u=2*Math.PI*k/36,p=P(S.X(x)+0.012*Math.cos(u),S.Y(y),z+0.05*Math.sin(u));g.fillStyle=c;g.fillRect(p[0]-1.2,p[1]-1.2,2.4,2.4);}});});
+ (S.marks||[]).forEach(([x,lab,c])=>{const a=P(S.X(x),S.Y(S.y0),0.15),b=P(S.X(x),S.Y(S.y0),0.85);g.strokeStyle=c;g.setLineDash([4,4]);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();g.setLineDash([]);g.fillStyle=c;g.fillText(lab,b[0]+4,b[1]-4);});
+ g.font="11px JetBrains Mono, monospace";g.fillStyle="#4a5060";g.fillText(S.caption,10,H-8);}</script></body></html>

@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+55 — the cliff is between gap 18 and 18.5; the scaled ring scales (H124–H125)
+
+[H124](docs/h124-cliff-located.html) · [H125](docs/h125-scaled-ring.html).
+At gap 18.5 the core-4-to-5 step is already down to 0.296 (sealed on the gap-18 side, over 0.574: T1 DEAD), so the
+cliff lies between gaps 18 and 18.5. The rear ridge's length at the pass grows smoothly across 17.5–21, so nothing on
+file ties the cliff to the detector break. The radius-20 shape scaled by 1.2 (radius 24, gap 42, core 4.8) reached
+onset at 19.985 (sealed 19.7 ± 0.5: T3 LIT), and at t 856.9, within 0.6% of 1.2² times the radius-20 onset time.
+
 ## v0+54 — the core step holds to 18, then falls (H122–H123)
 
 [H122](docs/h122-step-cliff.html) · [H123](docs/h123-core8-fine-and-r24.html).

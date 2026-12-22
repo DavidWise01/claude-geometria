@@ -182,6 +182,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+55 · the cliff is between 18 and 18.5; the scaled ring scales (H124–H125)
+- [H124 — The Cliff Is Between Gap 18 and 18.5](../docs/h124-cliff-located.html) · T1 DEAD
+- [H125 — Scale the Whole Ring, and the Onset Scales With It](../docs/h125-scaled-ring.html) · T3 LIT
+
 ## v0+54 · the core step holds to 18, then falls (H122–H123)
 - [H122 — The Core Step Holds to 18, Then Falls](../docs/h122-step-cliff.html) · S1, S1b DEAD
 - [H123 — Core 8 Turns on a Finer Grid; a Bigger Ring Shrinks More](../docs/h123-core8-fine-and-r24.html) · S2, S2b, S3 LIT
