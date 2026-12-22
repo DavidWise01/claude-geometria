@@ -448,6 +448,15 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+57 — the fork was in the ruler; the step curve has no cliff (H128–H129)
+
+[H128](docs/h128-the-ruler-forked.html) · [H129](docs/h129-step-curve-refitted.html).
+Moving the rings 0, 0.12, 0.25, 0.37, 0.5 cells at gap 18.5 gives first-row core-5 onset radii spread over 0.48 cells,
+and gap 18 flips too (V1, V3 DEAD; V2 LIT). The rear ring's σz/σr climbs slowly through 2 and jitters, so the first row
+over 2 is chance. A fitted ruler (sealed before any v0+57 output was read) gives all five within 0.064 (W1, W2 LIT).
+Re-measured, the core-4-to-5 step fades smoothly, 0.74 to 0.37 from gap 17.5 to 21. The cliff (H122, H124) and the
+fork (H126) are retracted as readings; their pages stay as they were.
+
 ## v0+56 — gap 18.5 has two answers; the scaled ring holds on 160³ (H126–H127)
 
 [H126](docs/h126-two-branches.html) · [H127](docs/h127-scaled-ring-fine.html).

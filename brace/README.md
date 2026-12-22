@@ -182,6 +182,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+57 · the fork was in the ruler (H128–H129)
+- [H128 — The Fork Was in the Ruler](../docs/h128-the-ruler-forked.html) · V2, W1, W2 LIT; V1, V3 DEAD
+- [H129 — The Step Curve, Re-measured: No Cliff](../docs/h129-step-curve-refitted.html) · unsealed re-measure (AMBER); retracts the H122/H124/H126 readings
+
 ## v0+56 · gap 18.5 has two answers (H126–H127)
 - [H126 — Gap 18.5 Has Two Answers](../docs/h126-two-branches.html) · U1, U1b DEAD; U2 LIT
 - [H127 — The Scaled Ring on a Finer Grid](../docs/h127-scaled-ring-fine.html) · U3 LIT at the edge
