@@ -10,3 +10,11 @@ V1  Gap 18, core 5, both rings moved 0.37 cells: same branch as before (high: st
 V2  Gap 19, core 5, both rings moved 0.37 cells: same branch as before (low: step under 0.574).
 V3  Gap 18.5, core 5, moves 0.12, 0.25, 0.5: together with 0 (low) and 0.37 (high), the branch changes exactly once
     going from 0 to 0.5 (low, then high, never back).
+
+---- appended 2026-12-22, after recommendation 3's look at runs ALREADY on file, and before any v0+57 run output was
+read (only each run's step-0 line had printed). Fitted ruler: brace/fluid/v57_fit.py, sha256 prefix 46c64b51a9b2c586.
+On runs already on file it gives core 5 at gap 18.5 16.975 (unshifted) and 17.039 (shifted 0.37): the 0.46 fork shrinks
+to 0.064. Sealed for the new runs, fitted ruler, core 5 radii in 128^3 cells:
+W1  Gap 18.5 at moves 0.12, 0.25, 0.5: every fitted radius in 16.93-17.09 (the two on file, widened by 0.045 each side).
+W2  Gap 18 shifted within 0.1 of its unshifted fitted value (17.083); gap 19 shifted within 0.1 of its unshifted 17.108.
+The first-row ruler (v49) still scores V1-V3 exactly as sealed above.
