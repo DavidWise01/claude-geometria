@@ -690,5 +690,14 @@ theorem fitted_in : (16930 ≤ 16988 ∧ 16988 ≤ 17090) ∧ (16930 ≤ 17003 �
 theorem fitted_tighter : 5 * (17039 - 16975) < 17217 - 16739 := by decide
 /-- H129 · fitted steps 742, 691, 625, 527, 528, 365: every neighbouring change under 200 (thousandths) -/
 theorem no_cliff : 742 - 691 < 200 ∧ 691 - 625 < 200 ∧ 625 - 527 < 200 ∧ 528 - 527 < 200 ∧ 528 - 365 < 200 := by decide
+/-! ## v0+58 — the fitted ruler holds; the second reading (H130–H131) -/
+/-- H130 · X1, X2 LIT: core 4 at gap 18 moved 0.25 and 0.5 cells reads 16.391 and 16.398, both in 16.34–16.44 (thousandths) -/
+theorem moved_core4_in : (16340 ≤ 16391 ∧ 16391 ≤ 16440) ∧ (16340 ≤ 16398 ∧ 16398 ≤ 16440) := by decide
+/-- H131 · X3 LIT: fitted core 8 (17.883 on 128³, 17.894 on 160³) under core 7 (17.932) -/
+theorem core8_under_core7 : 17883 < 17932 ∧ 17894 < 17932 := by decide
+/-- H131 · X4 DEAD: the scaled ring on 128³ (19.904) is more than 0.2 above 19.603 -/
+theorem scaled_misses : 19603 + 200 < 19904 := by decide
+/-- H131 · the two grids agree on the scaled ring within 0.05: 19.904 − 19.865 = 39 thousandths -/
+theorem grids_agree : 19904 - 19865 < 50 := by decide
 
 end Torus

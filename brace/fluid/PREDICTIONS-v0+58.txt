@@ -1,0 +1,14 @@
+v0+58 · 2026-12-22 · written and pushed before any run below starts and before any fitted value below is computed.
+Fitted ruler: brace/fluid/v57_fit.py (sha256 prefix 46c64b51a9b2c586), unchanged since v0+57. Radii in 128^3 cells.
+Fitted values already on file (v0+57): core 4 gap 17.5 16.336, gap 18 16.392.
+
+New runs (recommendation 2):
+X1  Core 4, gap 18, both rings moved 0.25 cells: fitted onset radius 16.39 +- 0.05.
+X2  Core 4, gap 18, both rings moved 0.5 cells: fitted onset radius 16.39 +- 0.05.
+
+Re-scoring runs already on file with the fitted ruler (recommendation 1); none of these fitted values has been computed:
+X3  Core 8 at gap 17.5 lies under core 7, on 128^3 and on 160^3 (as the first-row ruler said, H120/H123).
+X4  The scaled radius-24 setup (gap 42, core 4.8): fitted onset radius within 0.2 of 1.2 x 16.336 = 19.603, on 128^3
+    and on 160^3.
+X5  The core line at gap 17.5 (cores 3 to 7, 128^3) rises with core size from core 3 to core 7, each step up positive.
+X6  The unscaled radius-24 ring (gap 35, core 4): fitted onset radius in 18.74-20.66 (H123's sealed band).

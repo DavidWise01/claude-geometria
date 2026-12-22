@@ -1,0 +1,7 @@
+WHAT IT WAS   Three readings of the core-4-to-5 step: H122 "the step holds to gap 18, then falls"; H124 "the cliff is
+              between gaps 18 and 18.5"; H126 "gap 18.5 has two answers, and the lattice position picks one".
+KILLED BY     v0+57: the same runs re-measured with the fitted ruler give 0.742, 0.691, 0.625, 0.527, 0.528, 0.365 at
+              gaps 17.5 to 21, every neighbouring change under 0.17; five lattice positions at 18.5 within 0.064.
+CAUSE         All three were read off the first-row ruler (tombstone 160), whose jitter was half a cell for core 5.
+REPLACED BY   H129: the step fades as the gap grows, because core 4 reaches onset later; core 5 barely moves.
+WHY IT'S KEPT Each was sealed and scored honestly. The stamps stand as scored; what they were taken to mean did not.

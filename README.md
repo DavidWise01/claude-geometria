@@ -448,6 +448,15 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+58 — the fitted ruler holds and becomes the default; the second reading (H130–H131)
+
+[H130](docs/h130-fitted-ruler-holds.html) · [H131](docs/h131-second-reading.html).
+Core 4 at gap 18 moved 0.25 and 0.5 cells: fitted 16.391 and 16.398 (sealed 16.39 ± 0.05: X1, X2 LIT). brace/fluid/onset.py
+is now the one onset import (fitted by default, first-row kept); tombstones 160 and 161. Re-scored with the fitted ruler:
+core 8 still under core 7 on both grids, by about the ruler's jitter (X3 LIT); the core line rises 3 to 7 (X5 LIT); the
+unscaled radius-24 ring in band (X6 LIT); the scaled ring lands 19.90 and 19.87 on the two grids, agreeing, but 0.26-0.30
+above exact scaling (X4 DEAD).
+
 ## v0+57 — the fork was in the ruler; the step curve has no cliff (H128–H129)
 
 [H128](docs/h128-the-ruler-forked.html) · [H129](docs/h129-step-curve-refitted.html).
