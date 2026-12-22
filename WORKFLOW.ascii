@@ -787,3 +787,22 @@ SCOREBOARD v0+51  caught by a control: P1-P3 by their rules; the star chart's ov
                   caught by a person (me): the falling-exponent premise
 CANNOT SEE        why core size moves the onset radius; whether the line bends beyond 3 and 6; a third grid for core 3,
                   which is only 3 cells across on 128^3
+
+==== v0+52 · 2026-12-22 · core 3 holds on a finer grid; core and gap do not simply add (H118-H119) =====
+TRACK predictions Q1-Q4 pushed before the runs (04a65a3)
+TRACK grid        core 3 on 160^3 ~~> 15.955 (128^3 15.977; sealed 15.68-16.28) ~~> Q1 LIT; onset t 647.7 vs 640.3
+TRACK core line   core 7 ~~> 17.93 (line through 5 and 6 said 18.21; sealed 17.71-18.71) ~~> Q2 LIT; steps 0.37, 0.78,
+                  0.54, 0.26: the line flattens above core 5 (AMBER)
+TRACK interaction gap 21, forecasts = gap-21 core-4 value + gap-17.5 core step ~~> core 5 17.25 vs 17.72 +- 0.4 ~~>
+                  Q3 DEAD [x]; core 3 16.76 vs 16.57 +- 0.4 ~~> Q4 LIT; both steps about half size at gap 21
+TRACK ledger      readers for punch card, letterpress, tapestry; silkscreen skipped (its claim sits under the colour
+                  band); picture 110 split-flap board
+TRACK ledger      [x] my new gallery_splitflap_test.py overwrote an older test of the same name, the same fault as
+                  v0+46. The hash check built for exactly this would have named it, but I ran `hashes` (re-record)
+                  before `check`, so it saw nothing. Restored; mine renamed; re-checked against main's hashes first:
+                  only the two new files changed. The picture's style (split-flap) also repeats an earlier gallery page, split-flap-four-lanes (2026-12-18).
+SCOREBOARD v0+52  caught by a control: Q1, Q2, Q4 LIT and Q3 DEAD by their rules; the overwrite by the shard check's
+                  count (117 steps over 115 files), not by the hash check, which I had defeated
+                  caught by a person (me): the overwrite's cause; two known-bad tests I wrote wrong at first (letterpress
+                  ink colour; tapestry fringe row) before they fired
+CANNOT SEE        why the core effect halves at the wider gap; whether the flattening above core 5 continues

@@ -1,0 +1,13 @@
+v0+52 · 2026-12-22 · written and pushed before any run below starts. Ridge measure v45_head.py unchanged (sha256 prefix
+41ed918546175483). Onset = v49.onset (the one ruler, interpolated). Radii are given in
+128^3 cells (R0 = 20); a 160^3 radius is multiplied by 2/2.5. Rear ring chosen at half a reference pass: 1135.6 at gap
+17.5, 1746.04 at gap 21.
+
+Q1  Core 3 on 160^3 (a = 3.75 cells, gap 17.5, Re 200): onset radius 15.98 +- 0.3 (15.68 to 16.28), i.e. the 128^3
+    value holds on the finer grid.
+Q2  Core 7 (a = 7) on 128^3, gap 17.5: onset radius 18.21 +- 0.5 (17.71 to 18.71), the line through cores 5 (17.123)
+    and 6 (17.665), slope 0.542 per cell, one step on.
+Q3  Core 5 at gap 21 (128^3): onset radius = gap 21's core-4 value (16.939) + the core-4-to-5 step at gap 17.5 (+0.777)
+    = 17.72 +- 0.4 (17.32 to 18.12).
+Q4  Core 3 at gap 21 (128^3): 16.939 + the core-4-to-3 step at gap 17.5 (-0.369) = 16.57 +- 0.4 (16.17 to 16.97).
+    Q3 and Q4 together test whether core size and gap add (no interaction) in the onset radius.
