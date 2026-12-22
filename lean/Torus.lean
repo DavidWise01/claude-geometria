@@ -646,4 +646,12 @@ theorem core5_gap21_out : 17247 < 17320 := by decide
 /-- H119 · the core-4-to-5 step at gap 21 (308) is under half the step at gap 17.5 (777), in thousandths -/
 theorem core_gap_interact : 2 * 308 < 777 := by decide
 
+/-! ## v0+53 — the core line turns over; the core step shrinks fast (H120–H121) -/
+/-- H120 · R2 DEAD: core 8's onset radius 17.830 is under core 7's 17.926 and under the sealed 17.93 (thousandths) -/
+theorem core8_turns : 17830 < 17926 ∧ 17830 < 17930 := by decide
+/-- H120 · R3 LIT: core 5 at gap 21 on 160³ (17.281 in 128³ cells) lies in 17.05–17.45 (thousandths) -/
+theorem gap21_miss_real : 17050 ≤ 17281 ∧ 17281 ≤ 17450 := by decide
+/-- H121 · R1 LIT: core 5 at gap 19 (16.898) lies in 16.87–17.37 (thousandths), inside by 28 -/
+theorem step_gap19 : 16870 ≤ 16898 ∧ 16898 ≤ 17370 := by decide
+
 end Torus

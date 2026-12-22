@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+53 — the core line turns over; the core step shrinks fast (H120–H121)
+
+[H120](docs/h120-core-line-turns.html) · [H121](docs/h121-core-step-by-gap.html).
+Core 8 at gap 17.5 reaches onset at 17.83 cells, under core 7 (17.93): the core line turns over (sealed 17.93–18.19,
+DEAD). Core 5 at gap 21 on 160³ gives 17.28 against 17.25 on 128³ (LIT): v0+52's miss of the additive forecast is real,
+not the grid. Core 5 at gap 19, sealed on a straight-line fall of the core step (17.12 ± 0.25), came in at 16.90 (LIT by
+0.03): the step falls about 90% of the way between gap 17.5 and 19.
+
 ## v0+52 — core 3 holds on a finer grid; core and gap do not simply add (H118–H119)
 
 [H118](docs/h118-core-line-ends.html) · [H119](docs/h119-core-and-gap-interact.html).
