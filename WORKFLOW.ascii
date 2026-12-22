@@ -806,3 +806,19 @@ SCOREBOARD v0+52  caught by a control: Q1, Q2, Q4 LIT and Q3 DEAD by their rules
                   caught by a person (me): the overwrite's cause; two known-bad tests I wrote wrong at first (letterpress
                   ink colour; tapestry fringe row) before they fired
 CANNOT SEE        why the core effect halves at the wider gap; whether the flattening above core 5 continues
+
+==== v0+53 · 2026-12-22 · the core line turns over; the core step shrinks fast (H120-H121) ===========
+TRACK arithmetic  [x] v0+52's recommendation wrote the gap-19 step as 0.54; the straight line gives 0.576. Corrected in
+                  the seal before the runs (55c087b).
+TRACK step by gap core 5 at gap 19 ~~> 16.898 (sealed 16.87-17.37) ~~> R1 LIT by 0.03; step 0.357, not 0.576: ~90% of
+                  the fall from 0.777 (17.5) to 0.308 (21) is done by 19 (AMBER)
+TRACK core line   core 8 at gap 17.5 ~~> 17.83, under core 7 (17.93) and under the band 17.93-18.19 ~~> R2 DEAD [x]
+TRACK grid        core 5 at gap 21 on 160^3 ~~> 17.28 (128^3 17.25, band 17.05-17.45) ~~> R3 LIT: the v0+52 miss is real
+TRACK ledger      readers for rorschach (real wear breaks 33-42% of thin-line points, the fake ~0%), sgraffito,
+                  quipu; shadowpuppet skipped (blurred, clipped shadows); picture 111 bookplate. The hash check was
+                  run BEFORE re-recording: it named only the new test files.
+SCOREBOARD v0+53  caught by a control: R1, R3 LIT and R2 DEAD by their rules; the sgraffito reader's first count
+                  (the shadow line splitting cuts; the last turn ending short of the ray) by its own trial runs
+                  caught by a person (me): the 0.54 arithmetic, before sealing
+CANNOT SEE        why the core line turns over at core 8 (0.4 of the ring's radius); the shape of the core step
+                  between gaps 17.5 and 19

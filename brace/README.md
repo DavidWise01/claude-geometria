@@ -182,6 +182,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+53 · the core line turns over (H120–H121)
+- [H120 — The Core Line Turns Over; the Gap-21 Miss Is Real](../docs/h120-core-line-turns.html) · R2 DEAD, R3 LIT
+- [H121 — The Core Step Shrinks Fast, Then Levels](../docs/h121-core-step-by-gap.html) · R1 LIT at the edge
+
 ## v0+52 · core and gap do not simply add (H118–H119)
 - [H118 — Core 3 Holds on a Finer Grid; the Core Line Bends](../docs/h118-core-line-ends.html) · Q1, Q2 LIT
 - [H119 — Core Size and Gap Do Not Simply Add](../docs/h119-core-and-gap-interact.html) · Q3 DEAD, Q4 LIT
