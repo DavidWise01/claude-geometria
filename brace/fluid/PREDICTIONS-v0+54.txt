@@ -1,0 +1,14 @@
+v0+54 · 2026-12-22 · written and pushed before any run below starts. Ridge measure v45_head.py unchanged (sha256 prefix
+41ed918546175483). Onset = v49.onset. Radii in 128^3 cells (160^3 x 2/2.5). Rear ring
+chosen at half a reference pass: 1135.6 (gap 17.5), 1217.2 (gap 18).
+
+Found before sealing (no new run): core 4 at gap 18 already exists (h106-maps-128-gap-36, from t = 0): onset 630.96,
+rear radius 16.435.
+
+S1  Core 5 at gap 18 (128^3, Re 200): the core-4-to-5 step lies between the gap-19 step and the gap-17.5 step, so the
+    onset radius is in 16.435 + 0.357 to 16.435 + 0.777 = 16.79 to 17.21.
+S1b The step has mostly collapsed by gap 18 (the lower half of that range): onset radius under 17.00.
+S2  Core 8 on 160^3 (a = 10 cells, gap 17.5): onset radius 17.83 +- 0.2 (17.63 to 18.03) in 128^3 cells.
+S2b ...and under core 7's 17.926 (the turnover is not a coarse-grid effect).
+S3  Ring radius 24 (core 4, gap 35 cells as at R = 20, 128^3): onset radius 0.82 x 24 = 19.7 +- 0.96 (18.74 to 20.66),
+    the R = 20 rule (16.3 +- 0.8) scaled with the ring.
