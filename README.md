@@ -448,6 +448,17 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+59 — not the box; core 8's dip survives a nudge (H132–H133)
+
+[H132](docs/h132-not-the-box.html) · [H133](docs/h133-core8-dip-holds.html).
+Recommendation 1 was replaced before running: Re = Γ/ν was already 200 in the scaled run, and with Γ and ν fixed a
+1.2× ring is the same flow. The one unscaled length was the periodic box; radius 20 in a 107-cell box (5.35 radii)
+lands at 16.355, not 16.587 (Y1 DEAD): the box is innocent. Resolution is the remaining candidate (AMBER). Core 7 and
+core 8 moved 0.25 cells: core 8 still under, each within 0.03 (Y2, Y2b LIT).
+
+Local gates now block commits: `git config core.hooksPath .githooks` runs the headless check, the frozen-page guard
+and the Lean name check before every commit (needs `npm i --no-save jsdom`).
+
 ## v0+58 — the fitted ruler holds and becomes the default; the second reading (H130–H131)
 
 [H130](docs/h130-fitted-ruler-holds.html) · [H131](docs/h131-second-reading.html).

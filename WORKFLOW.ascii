@@ -914,3 +914,21 @@ SCOREBOARD v0+58  caught by a control: X4 DEAD, X1-X3, X5, X6 LIT by their rules
                   caught by a control AFTER a push: H131's planted bad value broke no claim (headless gate);
                   committed before the gate's FAIL was read, fixed in the next commit [x]
 CANNOT SEE        why the scaled ring overshoots exact scaling (viscosity is the guess, not measured)
+
+==== v0+59 · 2026-12-22 · not the box; core 8's dip survives a nudge (H132-H133) ===============================
+TRACK predictions Y1-Y2b pushed before the runs (77b6022)
+TRACK premise     recommendation 1 replaced before running [x]: Re = Gamma/nu was already 200 in the scaled run; with
+                  Gamma and nu fixed a 1.2x ring is the same flow. Raising Gamma would have tested nothing. Caught by me
+                  while writing the seal, from the equations, not by a run
+TRACK box         radius 20 in a 107-cell box (5.35 radii, like the scaled runs) ~~> 16.355 (sealed 16.587 +- 0.12)
+                  ~~> Y1 DEAD: the box is innocent. Left (AMBER): resolution; in radius-20 units scalings 1.0/1.2/1.5
+                  read 16.336/16.587/16.554; but core 3 on 160^3 vs 128^3 moves only +0.095
+TRACK core 8      core 7 / core 8 moved 0.25 ~~> 17.958 / 17.883: Y2, Y2b LIT; dip 0.049-0.075 vs nudge 0.026
+TRACK gates       .githooks/pre-commit in both repos (set -e); enabled with core.hooksPath. KNOWN-BAD: a planted value
+                  that breaks no claim is refused (geometria); an unrecorded test hash is refused (ledger)
+TRACK ledger      readers for ikat (held 498-501; slipped panel 25-26 px lower), guilloche (hard landing 3.2x the soft
+                  plate's waviness; a first bound "soft within 1.3x" dropped: 1.26 every load), millefiori (the pair
+                  rgb 192 vs 194: one shade); picture 117 memphis
+SCOREBOARD v0+59  caught by a control: Y1 DEAD, Y2, Y2b LIT by their rules; the new hooks by their own known-bads
+                  caught by a person (me): recommendation 1's wrong Reynolds premise, before any run
+CANNOT SEE        whether resolution explains the scaled-ring miss (core 3's grid pair argues against it)
