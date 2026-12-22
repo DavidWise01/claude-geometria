@@ -822,3 +822,20 @@ SCOREBOARD v0+53  caught by a control: R1, R3 LIT and R2 DEAD by their rules; th
                   caught by a person (me): the 0.54 arithmetic, before sealing
 CANNOT SEE        why the core line turns over at core 8 (0.4 of the ring's radius); the shape of the core step
                   between gaps 17.5 and 19
+
+==== v0+54 · 2026-12-22 · the core step holds to 18, then falls (H122-H123) ========================
+TRACK predictions S1-S3 pushed before the runs (6a7bdba); core 4 at gap 18 found already on file (h106, from t = 0:
+                  16.435) and used in the seal
+TRACK step        core 5 at gap 18 ~~> 17.225 (sealed 16.79-17.21; lower half under 17.00) ~~> S1 DEAD, S1b DEAD [x];
+                  steps 0.777, 0.790, 0.357, 0.308: the drop is between 18 and 19, the stretch where the basin
+                  detector also first failed (AMBER on any link)
+TRACK grid        core 8 on 160^3 ~~> 17.82 (sealed 17.63-18.03, and under core 7) ~~> S2, S2b LIT: the turnover is real
+TRACK ring size   R = 24, core 4, gap 35 cells ~~> 18.83 (sealed 18.74-20.66) ~~> S3 LIT by 0.09; shrank 5.17 vs 3.65
+                  (1.42x for a 1.2x ring); three ratios changed at once (AMBER)
+TRACK ledger      readers for pyrography, jali, kintsugi; shadowpuppet and repousse skipped (claims not cleanly in
+                  their pixels); jali's first sky test counted the mid-sky blend as stone on ~1 load in 5, replaced by
+                  "not stone"; picture 112 fresco. Hash check before re-recording: only new test files named.
+SCOREBOARD v0+54  caught by a control: S1, S1b DEAD and S2, S2b, S3 LIT by their rules; the jali sky rule by its own
+                  repeated trial loads
+                  caught by a person (me): none
+CANNOT SEE        where between gaps 18 and 19 the step falls, or why; which ratio moved the radius-24 onset

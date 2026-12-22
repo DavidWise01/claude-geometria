@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+54 — the core step holds to 18, then falls (H122–H123)
+
+[H122](docs/h122-step-cliff.html) · [H123](docs/h123-core8-fine-and-r24.html).
+At gap 18 the core-4-to-5 step is 0.79, as large as at 17.5 (0.777); it was sealed between the 19 and 17.5 values and
+missed above (S1, S1b DEAD). Nearly the whole drop to 0.36 lies between gaps 18 and 19. Core 8 on 160³ again lands
+under core 7 (17.82; S2, S2b LIT). A ring of radius 24 reached onset at 18.83, inside the scaled band by 0.09 (S3 LIT),
+having shrunk 1.42 times as much as the radius-20 ring.
+
 ## v0+53 — the core line turns over; the core step shrinks fast (H120–H121)
 
 [H120](docs/h120-core-line-turns.html) · [H121](docs/h121-core-step-by-gap.html).
