@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# v0+59: the local gates, run before every commit; any failure stops the commit (set -e).
+# Enable once per clone:  git config core.hooksPath .githooks
+# Needs jsdom for the headless check:  npm i --no-save jsdom
+# Added after v0+58, when a commit was made while the headless check had just printed FAIL (H131's planted value).
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+[ -d node_modules/jsdom ] || { echo "pre-commit: jsdom missing (npm i --no-save jsdom); refusing to commit unchecked"; exit 1; }
+out=$(node tools/headless_brace.js 2>&1) || { echo "$out" | grep -v '  PASS ' | tail -20; echo "pre-commit: headless check FAILED"; exit 1; }
+echo "$out" | tail -1
+python3 tools/frozen_pages.py | tail -1
+python3 tools/lean_names.py | tail -1

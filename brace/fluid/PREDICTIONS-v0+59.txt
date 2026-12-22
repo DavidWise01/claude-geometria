@@ -1,0 +1,15 @@
+v0+59 · 2026-12-22 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586). Radii in lattice cells (L = 2 throughout: same cell size as the 128^3 runs).
+
+Recommendation 1 is replaced before running it. Its premise was wrong: the Reynolds number here is Re = Gamma/nu, and
+the scaled radius-24 run already had the same Gamma and nu as radius 20, so it already had the same Re (200). With Gamma
+and nu fixed, a ring scaled by 1.2 in every length is the same flow, exactly, in the Navier-Stokes equations: time
+stretches by 1.44 (R^2/Gamma and R^2/nu both), nothing else changes. Raising Gamma by 1.2 would have made Re 240 and
+tested nothing. What the scaled runs did NOT scale is the periodic box: 128/20 = 6.4 radii across for radius 20, but
+128/24 = 160/30 = 5.33 for both scaled runs, which is also why those two grids agreed with each other. So the test is
+the box: radius 20, core 4, gap 35, Re 200, in a 107-cell box (107/20 = 5.35 radii).
+
+Y1  Radius 20 in the 107 box: onset radius 19.904 / 1.2 = 16.587 +- 0.12 (the box explains the X4 miss). If it lands
+    near 16.336 instead (the 128-box value), the box does not explain it.
+Y2  Core 7 and core 8 at gap 17.5, both rings moved 0.25 cells: core 8 still under core 7.
+Y2b Each moved value within 0.03 of its unmoved value (core 7 17.932, core 8 17.883).

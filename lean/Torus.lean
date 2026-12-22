@@ -699,5 +699,12 @@ theorem core8_under_core7 : 17883 < 17932 ∧ 17894 < 17932 := by decide
 theorem scaled_misses : 19603 + 200 < 19904 := by decide
 /-- H131 · the two grids agree on the scaled ring within 0.05: 19.904 − 19.865 = 39 thousandths -/
 theorem grids_agree : 19904 - 19865 < 50 := by decide
+/-! ## v0+59 — not the box; core 8's dip survives a nudge (H132–H133) -/
+/-- H132 · Y1 DEAD: radius 20 in the 107 box (16.355) lies outside 16.587 ± 0.12 (thousandths) -/
+theorem box_not_it : 16355 < 16587 - 120 := by decide
+/-- H133 · Y2 LIT: moved 0.25 cells, core 8 (17.883) is under core 7 (17.958) -/
+theorem core8_under_moved : 17883 < 17958 := by decide
+/-- H133 · the smaller dip (17.932 − 17.883 = 49) exceeds the largest nudge movement (17.958 − 17.932 = 26) -/
+theorem dip_over_jitter : 17958 - 17932 < 17932 - 17883 := by decide
 
 end Torus
