@@ -1,0 +1,14 @@
+v0+53 · 2026-12-22 · written and pushed before any run below starts. Ridge measure v45_head.py unchanged (sha256 prefix
+41ed918546175483). Onset = v49.onset. Radii in 128^3 cells (160^3 x 2/2.5). Rear ring
+chosen at half a reference pass: 1135.6 (gap 17.5), 1378.3 (gap 19), 1746.04 (gap 21).
+
+Arithmetic corrected before sealing: v0+52 wrote the gap-19 core step as 0.54. A straight line in gap between the
+measured steps (+0.777 at 17.5, +0.308 at 21) gives 0.777 + (0.308 - 0.777) x 1.5/3.5 = +0.576 at gap 19, so the
+forecast is 16.541 + 0.576 = 17.12, not 17.08.
+
+R1  Core 5 at gap 19 (128^3, Re 200): onset radius 17.12 +- 0.25 (16.87 to 17.37). The core step shrinks linearly
+    with gap between 17.5 and 21.
+R2  Core 8 at gap 17.5 (128^3): onset radius 17.93 to 18.19 (a step from core 7 of 0 to 0.26, no larger than the
+    last one): the core line keeps flattening.
+R3  Core 5 at gap 21 on 160^3 (a = 6.25 cells): onset radius 17.25 +- 0.2 (17.05 to 17.45), i.e. v0+52's miss (17.247
+    on 128^3) is not a coarse-grid effect.
