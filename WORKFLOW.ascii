@@ -893,3 +893,22 @@ SCOREBOARD v0+57  caught by a control: V1, V3 DEAD and V2, W1, W2 LIT by their r
                   caught by a person (me): the first-row ruler's jitter, by reading two runs side by side (rec. 3)
 CANNOT SEE        whether core 8 (H120) and the radius-24 results (H123, H125, H127), scored by the first-row ruler, move
                   under the fitted one
+
+==== v0+58 · 2026-12-22 · the fitted ruler holds and becomes the default; the second reading (H130-H131) ========
+TRACK predictions X1-X6 pushed before the runs and before any fitted re-score (a1f7e35)
+TRACK ruler test  core 4 gap 18 moved 0.25 / 0.5 ~~> fitted 16.391 / 16.398 (sealed 16.39 +- 0.05) ~~> X1, X2 LIT
+TRACK default     brace/fluid/onset.py: onset.onset = fitted (default), onset.first_row = retired v49, onset.both for
+                  every new page; graveyard/160 (first-row ruler) and 161 (the cliff and fork readings)
+TRACK re-score    core 8 under core 7, 128^3 and 160^3, by 0.05 and 0.04 ~~> X3 LIT (inside the ruler's jitter: AMBER);
+                  core line rises 3 to 7 ~~> X5 LIT; radius 24 unscaled 19.055 in band ~~> X6 LIT; scaled radius 24
+                  19.904 / 19.865 against 19.603 +- 0.2 ~~> X4 DEAD [x] (grids agree within 0.04; first-row had 0.19)
+TRACK [nobody asked] the 160^3 scaled run (v0+56) was scored with a pass of 2031, the 128^3 one with 1300, in the same
+                  time units; the pass only picks the rear ring at half-pass and both runs pick the same ring, so no
+                  number moves, but the 2031 was wrong and is noted here (AMBER)
+TRACK ledger      readers for mola (hem stitched edge to edge), silkscreen (glide path slope 1.7 early, 0.85 late),
+                  beadloom (17 crests fine, 3 coarse: 20 - 17); scrimshaw and nomogram skipped (claims not cleanly in
+                  their pixels); picture 116 cameo
+SCOREBOARD v0+58  caught by a control: X4 DEAD, X1-X3, X5, X6 LIT by their rules; the cameo panel clipping at 19.67 by
+                  its own seed test
+                  caught by a person (me): the 2031 pass, while writing v58.py
+CANNOT SEE        why the scaled ring overshoots exact scaling (viscosity is the guess, not measured)
