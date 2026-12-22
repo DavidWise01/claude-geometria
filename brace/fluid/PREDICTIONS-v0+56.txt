@@ -1,0 +1,13 @@
+v0+56 · 2026-12-22 · written and pushed before any run below starts. Onset = v49.onset, unchanged. Radii in 128^3
+cells. Rear ring chosen at half a reference pass: 1297 for gaps 18.25 and 18.5, 1300 x 1.5625 = 2031 for the 160^3 run.
+
+The solver is deterministic: rerunning gap 18.5 as it was gives the same numbers to the last digit. "Run-to-run noise"
+here means sensitivity to where the rings sit on the lattice. The repeat moves both rings by Z_SHIFT = 0.37 cells (a new
+optional switch in rings_run.py, default 0, so no earlier run changes); the gap is unchanged.
+
+U1  Gap 18.5 repeated, both rings shifted 0.37 cells (core 4 and core 5): the step stays under 0.4.
+U1b Its distance from the first gap-18.5 step (0.296) is under 0.061, the gap between 0.296 and the gap-19 step 0.357:
+    if it lands that close, 0.296 sitting under 0.357 is inside the lattice-position wobble.
+U2  Gap 18.25 (core 4 and core 5): the step is on the low side, under 0.574 (already fallen).
+U3  The scaled radius-24 setup on 160^3 (radius 30, core 6, gap 52.5 lattice cells, L = 2.5): onset radius in 128^3
+    cells 19.985 +- 0.2 (19.785 to 20.185).
