@@ -767,3 +767,23 @@ SCOREBOARD v0+50  caught by a control: N1, N4 DEAD and N2, N3 LIT by their rules
                   caught by a person (me): 1 (that sentence)
 CANNOT SEE        what sets the onset radius; a third core size; whether the gap trend is the ring's starting
                   separation relative to its radius
+
+==== v0+51 · 2026-12-22 · fatter cores stretch sooner; the clock at gap 25 (H116-H117) ===============
+TRACK premise     [x] v0+50's recommendation said the onset exponent "keeps falling"; the local exponents from gap 16
+                  on are 2.04, 2.09, 1.89, 2.05. Caught before sealing, written into PREDICTIONS-v0+51.txt.
+TRACK predictions P1-P3 pushed before the runs (341369e)
+TRACK fit         separation over radius tried for the onset radius: the gap trend is not monotonic (14 above 16),
+                  so with seven runs only the straight line in core size (0.777 per cell, through 4 and 5) was sealed
+TRACK core size   core 3 ~~> 15.98 (sealed 15.07-16.07) ~~> P1 LIT; core 6 ~~> 17.67 (17.40-18.40) ~~> P2 LIT;
+                  onset times 640, 599, 508, 421: fatter cores stretch sooner, at a bigger ring
+TRACK clock       power law 16-23 (exp 2.006) ~~> gap 25 at 1224.6 +- 4% ~~> 1233.4 (+0.72%) ~~> P3 LIT
+TRACK ledger      readers for watercolour-two-ships (standing waves where whole half-waves put them), stamps (one
+                  reversed), star chart; the star chart's story says "four times brighter", the chart shows ~11x,
+                  so the reader says AMBER and a dated note sits under the story [nobody asked]; riso and knotwork
+                  skipped (claims not cleanly readable from pixels); picture 109 magic-lantern slide
+SCOREBOARD v0+51  caught by a control: P1-P3 by their rules; the star chart's overstatement by its new reader; the
+                  ships reader's first rule (rest within 2 px at 3 px from a hull) read DEAD on a correct seed and was
+                  replaced by a check against each wave's own predicted lift, before shipping
+                  caught by a person (me): the falling-exponent premise
+CANNOT SEE        why core size moves the onset radius; whether the line bends beyond 3 and 6; a third grid for core 3,
+                  which is only 3 cells across on 128^3

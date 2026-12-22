@@ -626,4 +626,14 @@ theorem gap23_out : 17100 < 17371 := by decide
 /-- H115 · N3 LIT: gap 23's onset 1035.77 lies in 1003–1154 (hundredths) -/
 theorem clock_called : 100300 ≤ 103577 ∧ 103577 ≤ 115400 := by decide
 
+/-! ## v0+51 — fatter cores stretch sooner; the clock at gap 25 (H116–H117) -/
+/-- H116 · P1 LIT: core 3's onset radius 15.977 lies in 15.07–16.07 (thousandths) -/
+theorem core3_in : 15070 ≤ 15977 ∧ 15977 ≤ 16070 := by decide
+/-- H116 · P2 LIT: core 6's onset radius 17.665 lies in 17.40–18.40 (thousandths) -/
+theorem core6_in : 17400 ≤ 17665 ∧ 17665 ≤ 18400 := by decide
+/-- H116 · the onset comes sooner with core size: 640.31 > 598.79 > 508.18 > 420.64 (hundredths) -/
+theorem fatter_sooner : 42064 < 50818 ∧ 50818 < 59879 ∧ 59879 < 64031 := by decide
+/-- H117 · P3 LIT: gap 25's onset 1233.38 lies in 1175.6–1273.6 (hundredths) -/
+theorem gap25_clock : 117560 ≤ 123338 ∧ 123338 ≤ 127360 := by decide
+
 end Torus

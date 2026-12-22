@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+51 — fatter cores stretch sooner; the clock at gap 25 (H116–H117)
+
+[H116](docs/h116-core-size.html) · [H117](docs/h117-gap-25-clock.html).
+On the straight line through cores 4 and 5, core 3 was sealed at 15.57 ± 0.5 cells and came in at 15.98, and core 6 at
+17.90 ± 0.5 and came in at 17.67 (P1, P2 LIT): fatter cores stretch sooner and at a bigger ring. The recommendation's
+premise that the onset-clock exponent keeps falling was wrong (2.04, 2.09, 1.89, 2.05 from gap 16 on); the power law
+through 16–23 called gap 25 at 1224.6 and it came in at 1233.4 (+0.72%, P3 LIT).
+
 ## v0+50 — the radius rule, tested three ways (H114–H115)
 
 [H114](docs/h114-radius-rule-tested.html) · [H115](docs/h115-clock-from-the-curve.html).

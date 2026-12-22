@@ -182,6 +182,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+51 · fatter cores stretch sooner (H116–H117)
+- [H116 — Fatter Cores Stretch Sooner](../docs/h116-core-size.html) · cores 3 and 6 landed inside bands sealed on the line through 4 and 5
+- [H117 — The Onset Clock at Gap 25](../docs/h117-gap-25-clock.html) · sealed 1224.6 ± 4%, measured 1233.4
+
 ## v0+50 · the radius rule, tested three ways (H114–H115)
 - [H114 — The Radius Rule, Tested Three Ways](../docs/h114-radius-rule-tested.html) · holds across viscosity (LIT), not core size or gap 23 (DEAD ×2)
 - [H115 — The Onset Clock at Gap 23](../docs/h115-clock-from-the-curve.html) · sealed 1078 ± 7%, measured 1035.8 (LIT)
