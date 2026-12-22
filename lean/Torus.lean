@@ -663,5 +663,14 @@ theorem step_cliff : 13 + 49 < 790 - 357 := by decide
 theorem core8_fine : 17630 ≤ 17821 ∧ 17821 ≤ 18030 ∧ 17821 < 17926 := by decide
 /-- H123 · S3 LIT: the radius-24 ring's onset radius 18.833 lies in 18.74–20.66 (thousandths) -/
 theorem r24_in : 18740 ≤ 18833 ∧ 18833 ≤ 20660 := by decide
+/-! ## v0+55 — the cliff is between gap 18 and 18.5; the scaled ring scales (H124–H125) -/
+/-- H124 · T1 DEAD: the gap-18.5 step (296 thousandths) is not over the sealed 574 -/
+theorem gap185_fallen : ¬ (574 < 296) := by decide
+/-- H124 · the step at 18.5 is under half the step at 18 (thousandths) -/
+theorem cliff_bracket : 2 * 296 < 790 := by decide
+/-- H125 · T3 LIT: the scaled radius-24 ring's onset radius 19.985 lies in 19.2–20.2 (thousandths) -/
+theorem scaled_r24_in : 19200 ≤ 19985 ∧ 19985 ≤ 20200 := by decide
+/-- H125 · onset time 856.93 lies within 2% of 598.8 × 1.44 = 862.272 (hundredths: 85693 against 84503–87951) -/
+theorem time_scales : 84503 ≤ 85693 ∧ 85693 ≤ 87951 := by decide
 
 end Torus
