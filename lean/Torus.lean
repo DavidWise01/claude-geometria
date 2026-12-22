@@ -672,5 +672,14 @@ theorem cliff_bracket : 2 * 296 < 790 := by decide
 theorem scaled_r24_in : 19200 ≤ 19985 ∧ 19985 ≤ 20200 := by decide
 /-- H125 · onset time 856.93 lies within 2% of 598.8 × 1.44 = 862.272 (hundredths: 85693 against 84503–87951) -/
 theorem time_scales : 84503 ≤ 85693 ∧ 85693 ≤ 87951 := by decide
+/-! ## v0+56 — gap 18.5 has two answers; the scaled ring holds on 160³ (H126–H127) -/
+/-- H126 · U1 DEAD: the shifted gap-18.5 step (776 thousandths) is not under 400 -/
+theorem shifted_not_under : ¬ (776 < 400) := by decide
+/-- H126 · two answers at one gap: 776 − 296 = 480 thousandths, more than the whole 17.5-to-21 spread of the other gaps' low steps (357 − 308 = 49) -/
+theorem two_answers : 357 - 308 < 776 - 296 := by decide
+/-- H126 · U2 LIT: the gap-18.25 step (286) is under 574 (thousandths) -/
+theorem gap1825_low : 286 < 574 := by decide
+/-- H127 · U3 LIT: the scaled ring on 160³ (19.797) lies in 19.785–20.185 (thousandths) -/
+theorem scaled_fine_in : 19785 ≤ 19797 ∧ 19797 ≤ 20185 := by decide
 
 end Torus

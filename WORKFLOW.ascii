@@ -855,3 +855,20 @@ SCOREBOARD v0+55  caught by a control: T1 DEAD and T3 LIT by their rules; the gy
                   row index) by its own trial loads
                   caught by a person (me): the Lean 2% band first written tighter than 2%, corrected before commit
 CANNOT SEE        what happens inside 18-18.5; whether the 18.5 step under the 19 step is real or run-to-run noise
+
+==== v0+56 · 2026-12-22 · gap 18.5 has two answers; the scaled ring holds on 160^3 (H126-H127) ================
+TRACK predictions U1-U3 pushed before the runs (4ed7ebf); rings_run.py gains Z_SHIFT (default 0: no earlier run changes)
+TRACK repeat      gap 18.5 with both rings moved 0.37 cells ~~> core 4 16.441 (was 16.457), core 5 17.217 (was 16.753):
+                  step 0.776 (sealed under 0.4) ~~> U1 DEAD, U1b DEAD [x]. Core 5 has two outcomes here and its lattice
+                  position picks one; H124's "cliff between 18 and 18.5" is a fork, not an edge (AMBER)
+TRACK quarter     gap 18.25 ~~> step 0.286 (sealed under 0.574) ~~> U2 LIT; a single lattice position, so it may also fork
+TRACK grid        scaled radius-24 setup on 160^3 ~~> 19.797 (sealed 19.785-20.185) ~~> U3 LIT by 0.012; onset 2.3% later
+TRACK ledger      readers for delft (flour trail from under the mill), isometric (gold flag at the top's middle),
+                  oscilloscope (the lean walks off; the plain trace stays). Etched tried three ways (rod palms lost in
+                  frost grain; reeds by brightness missed 3 in 6; reeds by whiteness missed 2 in 10) and dropped [x].
+                  [nobody asked] the oscilloscope's plain trace sits ~130-175 px from centre at the sweep's end, about
+                  twice the 64 px that sqrt(N)*k*0.2 gives: not checked further (AMBER). Picture 114 art nouveau.
+SCOREBOARD v0+56  caught by a control: U1, U1b DEAD and U2, U3 LIT by their rules; the etched readers by their own
+                  repeated trial loads (dropped, not shipped); the oscilloscope's edge glow by its first trial load
+                  caught by a person (me): none
+CANNOT SEE        whether gaps 17.5, 18, 19, 21 also have two answers; which branch a given lattice position picks, or why

@@ -9,7 +9,8 @@ PI_EVERY=int(os.environ.get('PI_EVERY','4'))
 WIN=[int(x) for x in os.environ['SAMPLE_WINDOW'].split(',')] if os.environ.get('SAMPLE_WINDOW') else None
 SHARES=[float(x) for x in os.environ.get('SHARES','').split(',') if x]   # v0+36: the second ring at other basin shares
 MAPT=set(int(x) for x in os.environ.get('MAP_TIMES','').split(',') if x); MAPS={}; SHR=[]   # v0+32: swirl maps kept at these steps   # v0+31: every step inside [lo,hi]   # v0+27: store Pi(k) every PI_EVERY samples (default 4, as before)
-Z1=N*0.4; u0=lbm.velocity_from_vorticity(lbm.ring_vorticity(N,R,A,G,Z1)+lbm.ring_vorticity(N,R,A,G2,Z1-D)); an=Analyzer(N)
+Z1=N*0.4+float(os.environ.get('Z_SHIFT','0')); u0=lbm.velocity_from_vorticity(lbm.ring_vorticity(N,R,A,G,Z1)+lbm.ring_vorticity(N,R,A,G2,Z1-D)); an=Analyzer(N)
+# v0+56: Z_SHIFT moves both rings together by a fraction of a cell (default 0: every earlier run unchanged); the gap is untouched
 rows=[]; prev=None; t0=time.time()
 for t,u in lbmc.run(u0,TAU,STEPS,1 if WIN else EVERY):
     if WIN and not (t%EVERY==0 or WIN[0]<=t<=WIN[1]): continue
