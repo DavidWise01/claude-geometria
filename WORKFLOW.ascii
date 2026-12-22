@@ -911,4 +911,6 @@ TRACK ledger      readers for mola (hem stitched edge to edge), silkscreen (glid
 SCOREBOARD v0+58  caught by a control: X4 DEAD, X1-X3, X5, X6 LIT by their rules; the cameo panel clipping at 19.67 by
                   its own seed test
                   caught by a person (me): the 2031 pass, while writing v58.py
+                  caught by a control AFTER a push: H131's planted bad value broke no claim (headless gate);
+                  committed before the gate's FAIL was read, fixed in the next commit [x]
 CANNOT SEE        why the scaled ring overshoots exact scaling (viscosity is the guess, not measured)
