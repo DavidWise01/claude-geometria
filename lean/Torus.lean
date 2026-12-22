@@ -636,4 +636,14 @@ theorem fatter_sooner : 42064 < 50818 ∧ 50818 < 59879 ∧ 59879 < 64031 := by 
 /-- H117 · P3 LIT: gap 25's onset 1233.38 lies in 1175.6–1273.6 (hundredths) -/
 theorem gap25_clock : 117560 ≤ 123338 ∧ 123338 ≤ 127360 := by decide
 
+/-! ## v0+52 — core 3 holds on a finer grid; core and gap do not simply add (H118–H119) -/
+/-- H118 · Q1 LIT: core 3 on 160³ (15.955 in 128³ cells) lies in 15.68–16.28 (thousandths) -/
+theorem core3_fine : 15680 ≤ 15955 ∧ 15955 ≤ 16280 := by decide
+/-- H118 · Q2 LIT: core 7's onset radius 17.926 lies in 17.71–18.71 (thousandths) -/
+theorem core7_in : 17710 ≤ 17926 ∧ 17926 ≤ 18710 := by decide
+/-- H119 · Q3 DEAD: core 5 at gap 21 (17.247) is under the sealed 17.32 (thousandths) -/
+theorem core5_gap21_out : 17247 < 17320 := by decide
+/-- H119 · the core-4-to-5 step at gap 21 (308) is under half the step at gap 17.5 (777), in thousandths -/
+theorem core_gap_interact : 2 * 308 < 777 := by decide
+
 end Torus

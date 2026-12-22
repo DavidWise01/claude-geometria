@@ -448,6 +448,13 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+52 — core 3 holds on a finer grid; core and gap do not simply add (H118–H119)
+
+[H118](docs/h118-core-line-ends.html) · [H119](docs/h119-core-and-gap-interact.html).
+Core 3 on 160³ reaches onset at 15.96 cells (128³: 15.98; sealed ±0.3, LIT). Core 7 at 17.93 (sealed 18.21 ± 0.5, LIT),
+so the core line flattens above core 5. At gap 21 a forecast that added gap and core effects missed core 5 (17.25 against
+17.72 ± 0.4, DEAD) and caught core 3 (16.76, LIT): both core steps there are about half their size at gap 17.5.
+
 ## v0+51 — fatter cores stretch sooner; the clock at gap 25 (H116–H117)
 
 [H116](docs/h116-core-size.html) · [H117](docs/h117-gap-25-clock.html).
