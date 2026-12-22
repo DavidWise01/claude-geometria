@@ -654,4 +654,14 @@ theorem gap21_miss_real : 17050 ≤ 17281 ∧ 17281 ≤ 17450 := by decide
 /-- H121 · R1 LIT: core 5 at gap 19 (16.898) lies in 16.87–17.37 (thousandths), inside by 28 -/
 theorem step_gap19 : 16870 ≤ 16898 ∧ 16898 ≤ 17370 := by decide
 
+/-! ## v0+54 — the core step holds to 18, then falls; core 8 turns on 160³ (H122–H123) -/
+/-- H122 · S1 DEAD: core 5 at gap 18 (17.225) is over the sealed 17.21 (thousandths) -/
+theorem gap18_step_holds : 17210 < 17225 := by decide
+/-- H122 · the drop from gap 18 to 19 (790 − 357) exceeds the other two changes (13 + 49), in thousandths -/
+theorem step_cliff : 13 + 49 < 790 - 357 := by decide
+/-- H123 · S2, S2b LIT: core 8 on 160³ (17.821) lies in 17.63–18.03 and under core 7's 17.926 (thousandths) -/
+theorem core8_fine : 17630 ≤ 17821 ∧ 17821 ≤ 18030 ∧ 17821 < 17926 := by decide
+/-- H123 · S3 LIT: the radius-24 ring's onset radius 18.833 lies in 18.74–20.66 (thousandths) -/
+theorem r24_in : 18740 ≤ 18833 ∧ 18833 ≤ 20660 := by decide
+
 end Torus
