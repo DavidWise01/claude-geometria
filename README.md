@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+56 — gap 18.5 has two answers; the scaled ring holds on 160³ (H126–H127)
+
+[H126](docs/h126-two-branches.html) · [H127](docs/h127-scaled-ring-fine.html).
+Rerunning gap 18.5 with both rings moved 0.37 cells along the lattice (new Z_SHIFT switch, default 0) gave a core-4-to-5
+step of 0.776, not 0.296 (U1, U1b DEAD): core 4 moved 0.016, core 5 jumped 0.46. Near 18.5 the core-5 ring has two
+outcomes and its lattice position picks one, so the H124 "cliff" is a fork. Gap 18.25 came out low, 0.286 (U2 LIT).
+The scaled radius-24 setup on 160³ reached onset at 19.797 (sealed 19.985 ± 0.2: U3 LIT by 0.012).
+
 ## v0+55 — the cliff is between gap 18 and 18.5; the scaled ring scales (H124–H125)
 
 [H124](docs/h124-cliff-located.html) · [H125](docs/h125-scaled-ring.html).
