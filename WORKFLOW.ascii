@@ -932,3 +932,21 @@ TRACK ledger      readers for ikat (held 498-501; slipped panel 25-26 px lower),
 SCOREBOARD v0+59  caught by a control: Y1 DEAD, Y2, Y2b LIT by their rules; the new hooks by their own known-bads
                   caught by a person (me): recommendation 1's wrong Reynolds premise, before any run
 CANNOT SEE        whether resolution explains the scaled-ring miss (core 3's grid pair argues against it)
+
+==== v0+60 · 2026-12-23 · not resolution either (H134) ==========================================================
+TRACK predictions Z1-Z3 pushed before any onset was computed (c97210f); the runs were already on file (v0+44, h104,
+                  h109, h082 x2), scored before only by the basin detector [nobody asked: found while setting up the run]
+TRACK partner     h079-basin-128-gap-32 stores no ring radii; swapped for h110-form-128-gap-32 before its values were
+                  read; the swap is appended to the seal [x]
+TRACK grid        160^3 over 128^3, fitted: +0.9% (14), +0.4% (16), +0.3% (17.5), +0.1% (19) ~~> Z1, Z2, Z3 DEAD
+TRACK suspects    cleared without runs: pass time (4 values, 5 runs, no onset moves), initial rings (exact Gaussian),
+                  measurer thresholds (all relative to each ring's own peak). Left: tight box AND core >= 4.8 cells,
+                  the only shared trait of the two high readings (two runs: a lead, AMBER)
+TRACK gates       ocho.yml runs .githooks/pre-commit as-is; ledger CI runs its hook too. The v0+59 ledger hook
+                  refused correctly but printed nothing (set -e exited inside $(...) before the message) [x]: fixed
+TRACK ledger      readers for kirigami (six slits a side every 46 px, widths spread 7-10 px), pietra-dura (crack
+                  starts 111 px below the stone and climbs into it), popart (pigs 52985 and 52987 px, mirrored); the
+                  popart reader first written as an arrow function the audit could not see [x]; picture 118 tarot
+SCOREBOARD v0+60  caught by a control: Z1-Z3 DEAD by their rules; the missing-radii file by the scoring script's own stop
+                  caught by a person (me): that the asked-for runs already existed
+CANNOT SEE        why the scaled ring is 0.25 cells late in radius when every scaled ingredient checks out

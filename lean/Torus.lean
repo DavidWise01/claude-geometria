@@ -706,5 +706,10 @@ theorem box_not_it : 16355 < 16587 - 120 := by decide
 theorem core8_under_moved : 17883 < 17958 := by decide
 /-- H133 · the smaller dip (17.932 − 17.883 = 49) exceeds the largest nudge movement (17.958 − 17.932 = 26) -/
 theorem dip_over_jitter : 17958 - 17932 < 17932 - 17883 := by decide
+/-! ## v0+60 — not resolution either (H134) -/
+/-- H134 · Z1 DEAD: gap 17.5 on 160³ (16.385) lies below 16.57 − 0.06 (thousandths) -/
+theorem fine_not_enough : 16385 < 16570 - 60 := by decide
+/-- H134 · the finer grid's lift at 17.5 (16.385 − 16.336 = 49) is under a fifth of the scaled ring's miss (16.587 − 16.336 = 251) -/
+theorem lift_small : 5 * (16385 - 16336) < 16587 - 16336 := by decide
 
 end Torus

@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+60 — not resolution either (H134)
+
+[H134](docs/h134-not-resolution-either.html). The 160³ runs the recommendation asked for were already on file (v0+44),
+scored before only by the basin detector. Sealed first, then scored: the finer grid lifts core 4 by 0.1–0.9%, not the
+1.4% the scaled ring needs (Z1, Z2, Z3 DEAD). Pass time, initial rings and measurer thresholds also checked: none
+explain it. The two high scaled readings are the only runs with both a tight box and a core of 4.8+ cells (AMBER lead).
+CI now runs .githooks/pre-commit as-is.
+
 ## v0+59 — not the box; core 8's dip survives a nudge (H132–H133)
 
 [H132](docs/h132-not-the-box.html) · [H133](docs/h133-core8-dip-holds.html).
