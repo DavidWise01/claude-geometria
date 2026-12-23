@@ -1040,3 +1040,30 @@ SCOREBOARD v0+64  caught by a control: T1, T2 LIT by their rules; the guard's lo
                   shadowpuppet first measure and the pointillism occlusion by their own readers
                   caught by a person (me): that v0+63's "measured" memory were snapshots, not peaks
 CANNOT SEE        whether the tight 5-cell run h137 would hold under a shift
+
+==== v0+65 · 2026-12-23 · the last suspect; the step at nineteen (H142-H143) ====================================
+TRACK predictions S1, S2, S3 pushed before the runs (f2982b7); drawer: S1 matched h137 (its unshifted twin), the rest
+                  empty. Five runs through tools/launch.py --wait, now under a launch lock
+TRACK guard       ran 133+139 side by side (5.43 of 6.44 GB), then 154, 167, 154 alone. 167 peaked 4.07 GB against its
+                  4.10 estimate. CRASHED once [x]: its process parser took the peak logger's own `pgrep -f
+                  rings_run.py|lbm_c` line for a run and threw; the queued core-4 launch died. Fixed (a run needs an
+                  argument ending rings_run.py followed by a grid size); known-bad added to the self-test; relaunched
+TRACK tight box   h137 moved 0.25 cell ~~> 16.478 vs 16.488 ~~> S1 LIT; all three readings behind 0.20 vs 0.10 are
+                  shift-stable (0.008 / 0.004 / 0.010)
+TRACK resolution  26 cells a radius (139 tight, 167 wide) ~~> 16.467 vs 16.275: push 0.192 ~~> S2 LIT. Pushes at
+                  24/25/26: 0.205 / 0.101 / 0.192. Tight readings 16.587 / 16.488 / 16.467, wide 16.386 / 16.385 /
+                  16.275: neighbour steps up to 0.110 at 4% resolution apart, against shift moves <= 0.010 (AMBER):
+                  the fitted ruler compared ACROSS resolutions carries ~0.1 jitter. The 0.20 vs 0.10 is that jitter.
+                  Cross-resolution comparisons on earlier pages carry it too (not re-stamped here; flagged)
+TRACK step        gap 19 in the 154 box ~~> core 4 16.436, core 5 16.977, step 0.541 vs 0.528 ~~> S3 LIT; both cores
+                  moved ~0.14 down. Step box-free at two gaps
+TRACK note        the session's worker restarted once while 167 ran; the runs carried on
+TRACK ledger      readers for etched (seven reeds, seven palms; four versions: absolute-white frost test [x], median-30
+                  test with low-count cuts [x], 3-column cuts [x], then empty-column cuts at contrast 12 read inside the
+                  end cuts, 20 of 20), chalkboard (three dots falling with distance on the curve, smallest boxed),
+                  atomic textile (the reading lands 28 hairs off; plain mean pulled ~25 px by a label [x], median-centred);
+                  picture 123 swiss poster
+SCOREBOARD v0+65  caught by a control: S1, S2, S3 LIT by their rules; the guard crash by its own exception; the
+                  etched and atomic first versions by their own repeated loads
+                  caught by a person (me): that the 0.20 vs 0.10 is a resolution jitter, read off the two series
+CANNOT SEE        how big the resolution jitter is at one resolution (no repeats), or what in the analysis makes it

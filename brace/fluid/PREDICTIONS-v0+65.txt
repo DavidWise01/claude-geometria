@@ -1,0 +1,16 @@
+v0+65 · 2026-12-23 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586). Radii in radius-20 (128^3) cells: radius-25 runs scaled by 2.0/2.5, radius-26 by 2.0/2.6.
+Every launch goes through tools/launch.py --wait (memory guard, now with a launch lock). Drawer lookups below.
+
+S1  The tight 5-cell run h137 (133^3, radius 25, core 5, gap 43.75) rerun with both rings moved 0.25 cells: fitted
+    onset moves under 0.02 from 16.488. (If it holds, every reading behind the 0.20 vs 0.10 is shift-stable, and the
+    resolution, 24 vs 25 cells a radius, is the only difference left.)
+S2  The same tight/wide pair at 26 cells a radius (radius 26, core 5.2, gap 45.5; tight box 139 = 5.35 radii, wide box
+    167 = 6.42 radii): push = tight - wide between 0.10 and 0.20 inclusive.
+S3  Gap 19 (d0 38) in the 154 box: core 5 minus core 4 within 0.03 of the 128 box's 0.528 (16.580, 17.108).
+    (If it holds, the step is box-free at a second gap.)
+drawer 133 25 5 43.75 ~~> MATCH h137-r25-133-gap-43.75  steps 4000
+drawer 139 26 5.2 45.5 ~~> drawer: empty
+drawer 167 26 5.2 45.5 ~~> drawer: empty
+drawer 154 20 4 38 ~~> drawer: empty
+drawer 154 20 5 38 ~~> drawer: empty

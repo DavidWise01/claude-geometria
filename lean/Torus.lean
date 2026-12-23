@@ -744,4 +744,14 @@ theorem step_at_nine : 672 ≤ 16960 - 16271 ∧ 16960 - 16271 ≤ 732 := by dec
 /-- H141 · the step over three boxes (691, 702, 689) spreads under 20 -/
 theorem step_spread : 702 - 689 < 20 := by decide
 
+/-! ## v0+65 — the last suspect; the step at nineteen (H142–H143) -/
+/-- H142 · S1 LIT: the tight 5-cell run moved 0.25 cell reads 16.478 against 16.488: a move under 0.02 (thousandths) -/
+theorem tight_held : 16488 - 16478 < 20 := by decide
+/-- H142 · S2 LIT: the 26-cell push, 16.467 − 16.275 = 192, lies in 100..200 -/
+theorem push26_in : 100 ≤ 16467 - 16275 ∧ 16467 - 16275 ≤ 200 := by decide
+/-- H142 · the wide readings step 110 between 25 and 26 cells a radius, over 5x the largest shift move (10) -/
+theorem jitter_over_shift : 5 * 10 < 16385 - 16275 := by decide
+/-- H143 · S3 LIT: the step at gap 19 in the 154 box, 16.977 − 16.436 = 541, lies in 528 ± 30 -/
+theorem step19_held : 498 ≤ 16977 - 16436 ∧ 16977 - 16436 ≤ 558 := by decide
+
 end Torus

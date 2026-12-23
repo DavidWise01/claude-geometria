@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+65 — the last suspect; the step at nineteen (H142–H143)
+
+[H142](docs/h142-the-last-suspect.html) · [H143](docs/h143-the-step-at-nineteen.html).
+The tight 5-cell run holds under a quarter-cell shift (16.478 vs 16.488, S1 LIT). At 26 cells a radius the tight-box push
+is 0.192 (S2 LIT, sealed 0.10-0.20). Pushes at 24 / 25 / 26 cells a radius: 0.205 / 0.101 / 0.192. Every reading is
+shift-stable to 0.01, but readings jump up to 0.11 between resolutions 4% apart (AMBER): the 0.20 vs 0.10 difference is
+that resolution jitter. Gap 19 in the 154 box: step 0.541 vs 0.528 (S3 LIT): the step is box-free at two gaps.
+
 ## v0+64 — the benchmark held; the step at nine radii (H140–H141)
 
 [H140](docs/h140-the-benchmark-held.html) · [H141](docs/h141-the-step-at-nine.html).
