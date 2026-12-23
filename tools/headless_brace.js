@@ -2,12 +2,22 @@
 // identity as expected) and its planted bad value must break at least one claim.
 const {JSDOM,VirtualConsole}=require(require('path').join(process.cwd(),'node_modules','jsdom')),fs=require('fs'),path=require('path');
 let fails=0;const ok=(c,m)=>{console.log((c?'  PASS ':'  FAIL ')+m);if(!c)fails++;};
-const files=fs.readdirSync('docs').filter(f=>/^h\d\d\d-.*\.html$/.test(f)).sort();ok(files.length===137,'one hundred and thirty-seven instruments (H001–H137): '+files.length);
-for(const f of files){const vc=new VirtualConsole();const errs=[];vc.on('jsdomError',e=>{if(!/getContext|not implemented/i.test(e.message))errs.push(e.message)});
-  const w=new JSDOM(fs.readFileSync(path.join('docs',f),'utf8'),{runScripts:'dangerously',pretendToBeVisual:true,virtualConsole:vc}).window;w.runAll();const out=w.document.getElementById('out').textContent;
-  ok(errs.length===0,f+': no script errors '+(errs[0]||''));ok(/MATCH  LIT/.test(out)&&/(INSTRUMENT|RECKONING) HOLDS/.test(out),f+': holds');
-  const eli=w.document.querySelector('.eli5');ok(eli&&eli.textContent.length>250,f+': the ELI5 is there and substantial');
-  w.plantBad();ok(/CAUGHT  LIT/.test(w.document.getElementById('out').textContent),f+': the planted bad value is caught');}
+const files=fs.readdirSync('docs').filter(f=>/^h\d\d\d-.*\.html$/.test(f)).sort();ok(files.length===139,'one hundred and thirty-nine instruments (H001–H139): '+files.length);
+// v0+63: each page is checked inside its own try, so a page whose script does not parse (no runAll, no plantBad) is
+// reported by name with its first script error, and the remaining pages are still checked. Before, one broken page
+// (H137's escaped quote, v0+62) stopped the whole run with a stack trace.
+function checkPage(f,html,report){const vc=new VirtualConsole();const errs=[];vc.on('jsdomError',e=>{if(!/getContext|not implemented/i.test(e.message))errs.push(e.message)});
+  try{const w=new JSDOM(html,{runScripts:'dangerously',pretendToBeVisual:true,virtualConsole:vc}).window;
+    if(typeof w.runAll!=='function'){report(false,f+': BROKEN PAGE, its script did not run (no runAll): '+(errs[0]||'no error text'));return false;}
+    w.runAll();const out=w.document.getElementById('out').textContent;
+    report(errs.length===0,f+': no script errors '+(errs[0]||''));report(/MATCH  LIT/.test(out)&&/(INSTRUMENT|RECKONING) HOLDS/.test(out),f+': holds');
+    const eli=w.document.querySelector('.eli5');report(eli&&eli.textContent.length>250,f+': the ELI5 is there and substantial');
+    w.plantBad();report(/CAUGHT  LIT/.test(w.document.getElementById('out').textContent),f+': the planted bad value is caught');return true;}
+  catch(e){report(false,f+': BROKEN PAGE, the check threw: '+String(e.message||e).split('\n')[0]+(errs[0]?' (first script error: '+errs[0]+')':''));return false;}}
+for(const f of files)checkPage(f,fs.readFileSync(path.join('docs',f),'utf8'),ok);
+{const good=fs.readFileSync(path.join('docs',files[files.length-1]),'utf8');const i=good.lastIndexOf('<script>')+8;
+ const msgs=[];const rep=(c,m)=>{if(!c)msgs.push(m)};const r=checkPage('KNOWN-BAD.html',good.slice(0,i)+"const broken='it's';"+good.slice(i),rep);
+ ok(r===false&&msgs.length===1&&/KNOWN-BAD\.html: BROKEN PAGE/.test(msgs[0]),'KNOWN-BAD: a page whose script does not parse is reported by name, and the run goes on: '+(msgs[0]||'nothing reported').slice(0,90));}
 const t=fs.readFileSync('docs/h001-define-self.html','utf8');const w2=new JSDOM(t.replace('"still_shapes_D4":13','"still_shapes_D4":14'),{runScripts:'dangerously',pretendToBeVisual:true}).window;w2.runAll();
 ok(/MISMATCH  DEAD/.test(w2.document.getElementById('out').textContent),'KNOWN-BAD: an edited evidence value is caught by the fingerprint');
 // v0+33 STANDING CONTROL: from H059 on, an identity that asserts a threshold (threshold, cutoff, switch, boundary or step)

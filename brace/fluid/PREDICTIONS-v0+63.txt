@@ -1,0 +1,10 @@
+v0+63 · 2026-12-23 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586). Radii in radius-20 (128^3) cells; radius-24 runs divided by 1.2. Drawer lookups below.
+
+U1  The tight-box push at a 4.8-cell core, rerun with both rings moved 0.25 cells (h125's setup, Z_SHIFT=0.25):
+    push = (onset - 19.663 wide) / 1.2 within 0.20 +/- 0.05, i.e. onset between 19.843 and 19.963.
+    (If it lands near 0.10 instead, the 4.8-cell push is about 0.15 +/- 0.05 and h125's 0.20 was the high end.)
+U2  Core 4 at gap 18 in a 180 box (9 radii): fitted onset within 0.03 of the 154 box's 16.304.
+    (If it holds, 7.7 radii is box-free enough to be the reference.)
+drawer 128 24 4.8 42 ~~> MATCH h125-r24s-128-gap-42  steps 3800
+drawer 180 20 4 36 ~~> drawer: empty
