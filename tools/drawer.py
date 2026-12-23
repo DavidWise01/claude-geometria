@@ -3,7 +3,7 @@
 # radius R, core a, gap d0, tau, rear-ring circulation ratio), so a sealed prediction can be scored from a run on file
 # instead of re-running it (v0+60 found two 45-minute runs already on file). A run made with Z_SHIFT is listed with a
 # mark, since its file name says so but its JSON does not.
-#   python3 tools/drawer.py N R a d0 [tau=0.515] [G2=1]
+#   python3 tools/drawer.py N R a d0 [tau=0.515] [G2=1] [--seal PREDICTIONS-file]
 # Exit 0 always; prints MATCH lines (or "drawer: empty"). Also: python3 tools/drawer.py --selftest
 import sys, os, json, glob
 EV=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','brace','evidence')
@@ -23,6 +23,11 @@ if __name__=='__main__':
         hit=find(160,25.0,5.0,43.75); miss=find(160,25.0,5.0,43.76)
         ok=any(h[0]=='h109-blind-160-gap-43.75' for h in hit) and not miss
         print(('LIT ' if ok else 'DEAD')+' drawer finds h109 (the v0+60 run that was already on file) and nothing at a gap 0.01 off'); sys.exit(0 if ok else 1)
-    a=[float(x) for x in sys.argv[1:]]; N=int(a[0]); hits=find(N,*a[1:])
-    for n,st,sh in hits: print(f"MATCH {n}  steps {st}{'  (moved: Z_SHIFT)' if sh else ''}")
-    if not hits: print('drawer: empty')
+    # v0+62: --seal FILE appends the lookup and its result to a seal file, so every seal shows the drawer was checked
+    args=sys.argv[1:]; seal=None
+    if '--seal' in args: i=args.index('--seal'); seal=args[i+1]; args=args[:i]+args[i+2:]
+    a=[float(x) for x in args]; N=int(a[0]); hits=find(N,*a[1:])
+    lines=[f"MATCH {n}  steps {st}{'  (moved: Z_SHIFT)' if sh else ''}" for n,st,sh in hits] or ['drawer: empty']
+    for l in lines: print(l)
+    if seal:
+        with open(seal,'a') as fh: fh.write(f"drawer {' '.join(args)} ~~> "+'; '.join(lines)+'\n')
