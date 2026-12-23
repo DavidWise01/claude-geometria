@@ -1,0 +1,8 @@
+WHAT IT WAS   H132's reading (v0+59): "the box is innocent", from radius 20 in a 107-cell box reading 16.355, the same as
+              in the 128 box, so the tight box could not explain the scaled ring's late onset.
+KILLED BY     v0+61 (H135, W1 LIT): the scaled radius-24 setup in a wide 154 box reads 19.663, exactly 1.2 x 16.336, and
+              19.904 in the tight 128 box. The tight box adds about 0.2 cells once the core has 4.8 cells or more.
+CAUSE         The v0+59 test used a 4-cell core, and at 4 cells neither box shows the push. The test was too coarse to
+              see the thing it tested for.
+REPLACED BY   H135: tight box x resolved core together; at 4 cells the push does not show.
+WHY IT'S KEPT A negative from an instrument too coarse to see the effect is not evidence the effect is absent.

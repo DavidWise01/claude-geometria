@@ -448,6 +448,13 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+61 — the box after all (H135)
+
+[H135](docs/h135-the-box-after-all.html). The scaled radius-24 setup in a wide 154 box reads 19.663, 1.2 × 16.336 within
+0.06 (W1 LIT); in the tight 128 box it read 19.904. The tight box pushes onset out about 0.2 cells, but only once the
+core has 4.8+ cells; the v0+59 box test used a 4-cell core and could not see it. H132's "the box is innocent" is
+retracted (tombstone 162). New: tools/drawer.py lists any run already on file with the same setup, checked before a seal.
+
 ## v0+60 — not resolution either (H134)
 
 [H134](docs/h134-not-resolution-either.html). The 160³ runs the recommendation asked for were already on file (v0+44),
