@@ -40,8 +40,15 @@ if __name__=='__main__':
         r.append(abs(est(160)-3.61e9)/3.61e9<0.05 and abs(est(180)-5.03e9)/5.03e9<0.05); print(('  LIT  ' if r[-1] else '  DEAD ')+f'estimates within 5% of measured peaks (160: {est(160)/1e9:.2f} vs 3.61, 180: {est(180)/1e9:.2f} vs 5.03 GB)')
         sys.exit(0 if all(r) else 1)
     if a[:1]==['--check']: sys.exit(0 if report(int(a[1]),running()) else 3)
+    # v0+65: the check and the start happen under one lock, so two launchers waiting at once cannot both pass on the
+    # same free memory. The lock's file descriptor is not inherited (PEP 446), so exec releases it, and from then on the
+    # started run is visible to the next launcher's ps.
+    import fcntl
     wait=a[:1]==['--wait']; a=a[1:] if wait else a; N=int(a[1])
-    while not report(N,running()):
+    while True:
+        lk=open('/tmp/rings-launch.lock','w'); fcntl.flock(lk,fcntl.LOCK_EX)
+        if report(N,running()): break
+        lk.close()
         if not wait: sys.exit(3)
         time.sleep(30)
     os.execvp('python3',['python3','-I',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','brace','fluid','rings_run.py')]+a)
