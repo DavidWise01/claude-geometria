@@ -22,9 +22,18 @@ def running():
     out=subprocess.run(['ps','-eo','args'],capture_output=True,text=True).stdout.splitlines(); ns=[]
     for l in out:
         a=l.split()
-        if 'rings_run.py' in l and 'launch.py' not in l:
-            i=[k for k,x in enumerate(a) if x.endswith('rings_run.py')][0]; ns.append(int(a[i+2]))
+        n=parse(l)
+        if n: ns.append(n)
     return ns
+def parse(line):
+    # v0+65: a run is a process with an argument that ENDS in rings_run.py followed by a name and a grid size; a line
+    # that only mentions it (pgrep -f 'rings_run.py|lbm_c', the peak logger) is not a run. Before this, such a line
+    # crashed the guard and killed a queued launch (h144 core 4).
+    a=line.split()
+    if 'launch.py' in line: return None
+    i=[k for k,x in enumerate(a) if x.endswith('rings_run.py')]
+    if not i or len(a)<=i[0]+2 or not a[i[0]+2].isdigit(): return None
+    return int(a[i[0]+2])
 def fits(N,others,lim=None):
     lim=lim or limit(); need=sum(est(n) for n in others)+est(N)+RESERVE; return need<=lim,need,lim
 def report(N,others):
@@ -38,6 +47,7 @@ if __name__=='__main__':
         r.append(not fits(154,[154],lim)[0]); print(('  LIT  ' if r[-1] else '  DEAD ')+'two 154^3 runs side by side are refused (v0+62 ran them so: ~6.4 GB at peak, no room left for the checks)')
         r.append(not fits(160,[180],lim)[0]); print(('  LIT  ' if r[-1] else '  DEAD ')+'a 160^3 beside a 180^3 is refused')
         r.append(abs(est(160)-3.61e9)/3.61e9<0.05 and abs(est(180)-5.03e9)/5.03e9<0.05); print(('  LIT  ' if r[-1] else '  DEAD ')+f'estimates within 5% of measured peaks (160: {est(160)/1e9:.2f} vs 3.61, 180: {est(180)/1e9:.2f} vs 5.03 GB)')
+        r.append(parse("pgrep -f rings_run.py|lbm_c") is None and parse("python3 -I brace/fluid/rings_run.py h1 154 20 4 1 38 0.515 3200 50")==154); print(('  LIT  ' if r[-1] else '  DEAD ')+'KNOWN-BAD: a line that only mentions rings_run.py (the peak logger) is not counted, a real run is')
         sys.exit(0 if all(r) else 1)
     if a[:1]==['--check']: sys.exit(0 if report(int(a[1]),running()) else 3)
     # v0+65: the check and the start happen under one lock, so two launchers waiting at once cannot both pass on the
