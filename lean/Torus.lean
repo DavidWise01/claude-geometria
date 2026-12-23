@@ -711,5 +711,10 @@ theorem dip_over_jitter : 17958 - 17932 < 17932 - 17883 := by decide
 theorem fine_not_enough : 16385 < 16570 - 60 := by decide
 /-- H134 · the finer grid's lift at 17.5 (16.385 − 16.336 = 49) is under a fifth of the scaled ring's miss (16.587 − 16.336 = 251) -/
 theorem lift_small : 5 * (16385 - 16336) < 16587 - 16336 := by decide
+/-! ## v0+61 — the box after all (H135) -/
+/-- H135 · W1 LIT: the scaled ring in the 154 box (19.663) lies in 19.603 ± 0.1 (thousandths) -/
+theorem wide_box_in : 19503 ≤ 19663 ∧ 19663 ≤ 19703 := by decide
+/-- H135 · the tight box adds more than 0.2 cells: 19.904 − 19.663 = 241 thousandths -/
+theorem tight_pushes : 200 < 19904 - 19663 := by decide
 
 end Torus

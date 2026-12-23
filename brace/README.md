@@ -182,6 +182,9 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+61 · the box after all (H135)
+- [H135 — The Box After All](../docs/h135-the-box-after-all.html) · W1 LIT; retracts H132's reading (tombstone 162)
+
 ## v0+60 · not resolution either (H134)
 - [H134 — Not Resolution Either](../docs/h134-not-resolution-either.html) · Z1, Z2, Z3 DEAD
 

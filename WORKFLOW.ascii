@@ -950,3 +950,24 @@ TRACK ledger      readers for kirigami (six slits a side every 46 px, widths spr
 SCOREBOARD v0+60  caught by a control: Z1-Z3 DEAD by their rules; the missing-radii file by the scoring script's own stop
                   caught by a person (me): that the asked-for runs already existed
 CANNOT SEE        why the scaled ring is 0.25 cells late in radius when every scaled ingredient checks out
+
+==== v0+61 · 2026-12-23 · the box after all (H135) ===============================================================
+TRACK drawer      tools/drawer.py: lists runs on file with the same N, R, core, gap, tau, G2; self-test finds h109 and
+                  nothing 0.01 off. Checked before W1: empty
+TRACK predictions W1 pushed before the run (c35fb5e)
+TRACK box         scaled radius 24 in a 154 box ~~> 19.663 (sealed 19.603 +- 0.1) ~~> W1 LIT; tight 128 box 19.904
+TRACK reading     radius-20 cells: tight 16.355/16.587/16.554 at core 4/4.8/6 cells; wide 16.336/16.386/16.385 at
+                  4/4.8/5. The tight box pushes about 0.2 once the core is resolved, not at 4 cells (AMBER)
+TRACK retraction  H132 "the box is innocent" retracted [x] (graveyard/162): its test used a 4-cell core, too coarse to
+                  see the push. Its sealed Y1 DEAD stands as scored
+TRACK ledger      reader audit caches pair ratios: 2m30s to 0.24s, output identical to --no-cache; the hook commit now
+                  ~17 s. Readers for azulejo (the wrong tile 40-180 from the panel's painting, every other 0; first
+                  edge-matching version dropped: tile highlights break edges, 1.1-1.8x), cloisonne bell (dials 82-85%
+                  out; first gold test read the coral band's highlight as gold [x]), marquetry gauge (11 dots stepping
+                  down); the azulejo reader first left the puzzle solved on load [x]; picture 119
+SCOREBOARD v0+61  caught by a control: W1 LIT by its rule; the azulejo and cloisonne first readers by their own trial
+                  loads; the azulejo puzzle left solved by the new test's own check
+                  caught by a person (me): that the v0+59 box test could not see what it tested (H132 retracted)
+                  caught by a control BEFORE commit: H135's first planted value broke no claim; the pre-commit hook
+                  refused the commit (the v0+58 slip, now stopped at the door)
+CANNOT SEE        why a 4-cell core does not feel the tight box
