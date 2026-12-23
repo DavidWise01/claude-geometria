@@ -1,0 +1,18 @@
+v0+66 · 2026-12-23 · written and pushed before any run below starts and before any re-read below is computed. Ruler:
+onset.onset (fitted, v57_fit.py sha256 prefix 46c64b51a9b2c586). Radii in radius-20 (128^3) cells (radius R scaled by
+20/R). Launches through tools/launch.py --wait. Drawer lookups below.
+
+J1  Wide box at 24.5 cells a radius (157 box, 6.41 radii; core 4.9, gap 42.875): within 0.05 of its neighbours' mean,
+    (16.386 + 16.385)/2 = 16.3855.
+J2  Wide box at 25.5 cells a radius (163 box, 6.39 radii; core 5.1, gap 44.625): within 0.05 of (16.385 + 16.275)/2 =
+    16.330. (If either fails, the jitter is real and its size is measured at half-step resolution.)
+G1  Gap 21 (d0 42) in the 154 box: core 5 minus core 4 within 0.03 of the 128 box's 0.365 (16.919, 17.284).
+A1  The jitter is not the fitted ruler's own choices: re-reading the six resolution readings (tight and wide at 24, 25,
+    26 cells a radius) with four ruler variants (fit window 1.6-2.4 and 1.8-2.2; crossing level 1.8 and 2.2), the
+    largest step between neighbouring resolutions stays at least 0.08 in every variant.
+    (The half-peak cut that both the radius and the shape use cannot be re-read on these runs: their swirl maps were not
+    stored. This turn's runs also record a no-cut radius and shape, Rc_w2 and shape_w2; those are read unsealed, AMBER.)
+drawer 157 24.5 4.9 42.875 ~~> drawer: empty
+drawer 163 25.5 5.1 44.625 ~~> drawer: empty
+drawer 154 20 4 42 ~~> drawer: empty
+drawer 154 20 5 42 ~~> drawer: empty

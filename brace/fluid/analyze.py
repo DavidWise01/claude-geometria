@@ -95,5 +95,15 @@ class Analyzer:
                     sh.append([float(np.sqrt((w*(rr-mr)**2).sum()/W)),float(np.sqrt((w*(dz[i]-mz)**2).sum()/W))])
                 else: sh.append([None,None])
             out['shape']=sh
+            # v0+66: the same spread with NO cut: every positive cell nearer the peak, weighted by its swirl squared
+            # (the w2 weights of v0+29). The half-peak cut admits or drops whole cells as the peak changes; this does not.
+            sw=[]
+            for i,p in enumerate(pk):
+                sel=(d2[i]<=d2[1-i])&(M>0)&np.isfinite(M); w=np.where(sel,M,0.0)**2; W=w.sum()
+                if W>0 and p[2]>0:
+                    mr=(w*rr).sum()/W; mz=(w*dz[i]).sum()/W
+                    sw.append([float(np.sqrt((w*(rr-mr)**2).sum()/W)),float(np.sqrt((w*(dz[i]-mz)**2).sum()/W))])
+                else: sw.append([None,None])
+            out['shape_w2']=sw
             out['M']=M
         return out
