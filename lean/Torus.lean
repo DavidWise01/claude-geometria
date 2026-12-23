@@ -716,5 +716,12 @@ theorem lift_small : 5 * (16385 - 16336) < 16587 - 16336 := by decide
 theorem wide_box_in : 19503 ≤ 19663 ∧ 19663 ≤ 19703 := by decide
 /-- H135 · the tight box adds more than 0.2 cells: 19.904 − 19.663 = 241 thousandths -/
 theorem tight_pushes : 200 < 19904 - 19663 := by decide
+/-! ## v0+62 — both feet down; the push at five cells (H136–H137) -/
+/-- H136 · V1 DEAD: core 4 in the wider box (16.304) is more than 0.05 below 16.392 (thousandths) -/
+theorem core4_moved : 16304 + 50 < 16392 := by decide
+/-- H136 · the step holds: 17.083 − 16.392 = 691 and 17.006 − 16.304 = 702 differ by under 30 -/
+theorem step_holds : 702 - 691 < 30 := by decide
+/-- H137 · V2 DEAD: the tight box at 5 cells (16.488) is under 16.535 -/
+theorem push_small : 16488 < 16535 := by decide
 
 end Torus

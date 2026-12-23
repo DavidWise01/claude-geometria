@@ -1,0 +1,12 @@
+v0+62 · 2026-12-23 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586). Radii in radius-20 (128^3) cells. Drawer lookups, appended by tools/drawer.py --seal:
+drawer 154 20 4 36 ~~> drawer: empty
+drawer 154 20 5 36 ~~> drawer: empty
+drawer 133 25 5 43.75 ~~> drawer: empty
+
+V1  Core 4 at gap 18 in a 154 box (7.7 radii): fitted onset within 0.05 of the 128 box's 16.392.
+V1b Core 5 at gap 18 in a 154 box: within 0.05 of the 128 box's 17.083.
+    (If both hold, the 128 box, 6.4 radii, already left the gap curve unsqueezed.)
+V2  Radius 25, core 5, gap 43.75 in a 133 box (5.32 radii: the tight box at 160^3 resolution, the radius-20 setup at
+    1.25x): onset radius, divided by 1.25, at least 0.15 above the wide-box value at the same resolution (h109, 16.385):
+    16.535 or more. That is the push appearing once the core is resolved.

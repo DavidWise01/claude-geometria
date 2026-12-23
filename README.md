@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+62 — both feet down; the push at five cells (H136–H137)
+
+[H136](docs/h136-both-feet-down.html) · [H137](docs/h137-push-at-five-cells.html).
+Gap 18 in a wider 154 box (7.7 radii): core 4 and core 5 both start 0.08 sooner (V1, V1b DEAD), and the step between
+them holds within 0.011: the gap curve's shape stands, its radii carry a 0.5% box offset. The tight box at a 5-cell core
+pushes onset out 0.10, not the sealed 0.15 (V2 DEAD); with 0.20 at 4.8 cells, the push is real past 4 cells but its size
+is not pinned down. Seals now carry their drawer lookups (tools/drawer.py --seal).
+
 ## v0+61 — the box after all (H135)
 
 [H135](docs/h135-the-box-after-all.html). The scaled radius-24 setup in a wide 154 box reads 19.663, 1.2 × 16.336 within

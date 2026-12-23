@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>H136 — The Gap Curve in a Wider Box: Both Cores Move, the Step Holds</title><style>@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap');
+:root{--cream:#faf6ed;--cream-dark:#ede5d4;--gold:#c4a35a;--gold-dark:#9e7e3a;--slate:#2b3038;--soft:#4a5060;--faint:#7a8090;--lit-c:#155724;--lit-bg:#d4edda;--amber-c:#856404;--amber-bg:#fff3cd;--dead-c:#8b0000;--dead-bg:#f8d7da}
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'EB Garamond',Georgia,serif;background:var(--cream);color:var(--slate)}
+body::before{content:attr(data-n);position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);font-size:30vw;font-weight:900;color:rgba(196,163,90,.04);pointer-events:none;font-family:Inter,sans-serif}
+.c{max-width:1000px;margin:0 auto;padding:2.5rem 1.5rem;position:relative}.hd{text-align:center;padding:2rem 1rem 1.5rem;border-bottom:3px solid var(--gold)}
+.hd .num{font-family:Inter,sans-serif;font-size:3rem;font-weight:900;line-height:1.1}.hd .eq{font-family:Inter,sans-serif;font-weight:300;letter-spacing:.06em;color:var(--gold-dark);margin-top:.5rem}
+.hd .tag{font-size:1.3rem;font-style:italic;color:var(--soft);margin-top:1rem}.iid{font-family:Inter,sans-serif;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--faint);margin-top:1rem;text-align:center}
+.eli5{background:#fff;border:2px solid var(--gold);padding:2rem 2.5rem;margin:2rem auto;max-width:720px;position:relative}.eli5::before{content:"EXPLAIN LIKE I'M 5";position:absolute;top:-.75rem;left:2rem;background:var(--cream);padding:0 .8rem;font-family:Inter,sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.25em;color:var(--gold-dark)}
+.eli5 p{font-size:1.25rem;line-height:1.8}.body{max-width:720px;margin:1.5rem auto;font-size:1.08rem;line-height:1.8;color:var(--soft)}.body p{margin-bottom:.8rem}
+.box{max-width:720px;margin:1.5rem auto;padding:1.3rem 1.5rem;background:#fff;border-left:4px solid var(--gold)}.box h3{font-family:Inter,sans-serif;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:.7rem}
+table{width:100%;border-collapse:collapse;font-family:'JetBrains Mono',monospace;font-size:.78rem}td,th{padding:.35rem .4rem;border-bottom:1px solid var(--cream-dark);text-align:left}
+.st{font-family:Inter,sans-serif;font-size:.65rem;font-weight:700;padding:.15rem .45rem;border-radius:3px;letter-spacing:.1em}.LIT{color:var(--lit-c);background:var(--lit-bg)}.AMBER{color:var(--amber-c);background:var(--amber-bg)}.DEAD{color:var(--dead-c);background:var(--dead-bg)}
+button{font-family:Inter,sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.1em;background:var(--slate);color:var(--cream);border:0;padding:.55rem 1rem;margin:.2rem .3rem .2rem 0;cursor:pointer}button.bad{background:var(--dead-c)}
+pre{font-family:'JetBrains Mono',monospace;font-size:.75rem;line-height:1.5;white-space:pre-wrap;background:var(--cream-dark);padding:.8rem;margin-top:.6rem}
+canvas{width:100%;background:radial-gradient(ellipse at 50% 40%,#fffdf6,#efe6d2);border:1px solid var(--cream-dark);margin-top:.5rem}
+.nav{display:flex;justify-content:space-between;max-width:720px;margin:2rem auto;font-family:Inter,sans-serif;font-size:.75rem;letter-spacing:.15em}.nav a{color:var(--gold-dark);text-decoration:none}
+.orn{max-width:720px;margin:1rem auto;font-size:.85rem;color:var(--faint);font-style:italic}</style></head>
+<body data-n="136"><div class="c" data-scale-run="h136-core5-154-gap-36">
+<div class="hd"><div class="num">H136 — The Gap Curve in a Wider Box: Both Cores Move, the Step Holds</div><div class="eq">gap 18, 154 box (7.7 radii) against 128 box (6.4 radii), fitted: core 4 16.304 vs 16.392 (V1 DEAD), core 5 17.006 vs 17.083 (V1b DEAD) · step 0.702 vs 0.691</div><div class="tag">The box nudged both rings the same way. The difference between them never moved.</div></div>
+<div class="iid">[box · id] · two sealed, both DEAD · Navier–Stokes in Hilbert and Jacobi space · claude-geometria · 2026-12-23 (v0+62)</div>
+<div class="eli5"><p>We gave two smoke rings, one with a thin middle and one with a fat middle, a roomier box. Both started stretching a tiny bit sooner. We had guessed they wouldn't change at all, so our guess was wrong. But they both moved by the same amount, so the difference between them, which is what our whole curve is about, stayed the same.</p></div>
+<div class="body"><p>Drawer checked and recorded in the seal: empty. Two new runs: radius 20, core 4 and core 5, gap 18, Re 200, in a 154-cell box.</p><p><b>V1 DEAD</b>: core 4 reads 16.304, 0.088 below the 128 box. <b>V1b DEAD</b>: core 5 reads 17.006, 0.077 below. The 128 box was not box-free: going from 6.4 to 7.7 radii moves both onsets by about 0.08 cells (0.5%).</p><p>What it shows (AMBER): the step, core 5 minus core 4, is 0.702 in the wide box and 0.691 in the 128 box: the gap curve (H129) is a curve of steps, and the box moved the two cores together. Its shape stands; its absolute radii carry about a 0.5% box offset.</p></div>
+<div class="box"><h3>The measurement, in 3D</h3><input type="range" min="0" max="628" value="70" style="width:100%" oninput="ang=this.value/100;draw()"><canvas id="cv" width="900" height="520"></canvas></div>
+<div class="box"><h3>Identities, re-checked in your browser</h3><div id="ids"></div><button onclick="runAll()">RE-CHECK</button><button class="bad" onclick="plantBad()">PLANT A BAD VALUE</button><pre id="out"></pre></div>
+<div class="box"><h3>What this cannot see</h3><p>One gap, two cores, two box sizes. Whether 7.7 radii is box-free is not tested.</p></div>
+<div class="box"><h3>Reproduce</h3><pre>brace/fluid/v45_head.py (sealed) · v47.py · v49.py · onset.py · v57_fit.py · v62.py · tools/drawer.py --seal · PREDICTIONS-v0+62.txt  →  brace/evidence/ (fingerprint ca1fa9fa)</pre></div>
+<div class="box"><h3>BASIC</h3><pre>1360 REM THE GAP CURVE IN A WIDER BOX: BOTH CORES MOVE, THE STEP HOLDS
+1361 PRINT "gap 18, 154 box (7.7 radii) against 128 box (6.4 radii), fitted: core 4 16.304 vs 16.392 (V1 DEAD), core 5 17.006 vs 17.083 (V1b DEAD) · step 0.702 vs 0.691"
+1362 FOR I=521 TO 524: CHECK I: NEXT I
+1362.1 FAILED PREDICTIONS STAY ON THE PAGE, STAMPED DEAD
+1363 PLANT E.w[1]=17.083
+1363.1 THE PLANT MUST BREAK A CLAIM
+1364 LIMIT "One gap, two cores, two box sizes. Whether 7.7 radii is box-free is not tested."</pre></div>
+<div class="orn">Ornament, declared: background numeral, gold rules, tube thickness and colours of drawn tori, bar shading. Every count, position and curve is measured.</div>
+<div class="nav"><a href="h135-the-box-after-all.html">← previous</a><a href="index.html">index</a><a href="h137-push-at-five-cells.html">next →</a></div>
+</div><script>
+const E0={"n":[16.392,17.083],"w":[16.304,17.006],"V1":false,"V1b":false},STAMP="ca1fa9fa",R=["Life","HighLife","DayNight","Morley"],IDS=[["V1: core 4 within 0.05 in the wider box", "E.V1", false], ["V1b: core 5 within 0.05", "E.V1b", false], ["both cores move down by 0.05-0.12", "[0,1].every(i=>E.n[i]-E.w[i]>=0.05&&E.n[i]-E.w[i]<=0.12)", true], ["the step holds within 0.03", "Math.abs((E.w[1]-E.w[0])-(E.n[1]-E.n[0]))<=0.03", true]],BARS=null,START=521;
+function fnv(s){let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0;}return("00000000"+h.toString(16)).slice(-8);}
+const $=id=>document.getElementById(id);
+function evalIds(E){return IDS.map(([t,x,exp],i)=>{let v;try{v=Function("E","R","return ("+x+")")(E,R);}catch(e){v=null;}const ok=v===exp;return{i:START+i,t,exp,v,stamp:ok?(exp?"LIT":"DEAD"):"BROKEN"};});}
+function show(rows,el){el.innerHTML="<table><tr><th>id</th><th>claim</th><th>expected</th><th>stamp</th></tr>"+rows.map(r=>"<tr><td>I"+String(r.i).padStart(3,"0")+"</td><td>"+r.t+"</td><td>"+(r.exp?"holds":"fails (a recorded break)")+"</td><td><span class='st "+(r.stamp==="BROKEN"?"DEAD":r.stamp)+"'>"+(r.stamp==="BROKEN"?"BROKEN":r.stamp)+"</span></td></tr>").join("")+"</table>";}
+function runAll(){const fp=fnv(JSON.stringify(E0));const rows=evalIds(JSON.parse(JSON.stringify(E0)));show(rows,$("ids"));
+  const broken=rows.filter(r=>r.stamp==="BROKEN").length;$("out").textContent="fingerprint stamped "+STAMP+" · recomputed "+fp+" → "+(fp===STAMP?"MATCH  LIT":"MISMATCH  DEAD")+"\nidentities re-checked here: "+rows.length+" · as expected: "+(rows.length-broken)+" · broken: "+broken+"\n→ "+(broken===0&&fp===STAMP?"INSTRUMENT HOLDS":"INSTRUMENT BROKEN");return{fp:fp===STAMP,broken};}
+function plantBad(){const E=JSON.parse(JSON.stringify(E0));(Function("E","R","E.w[1]=17.083"))(E,R);const rows=evalIds(E);const broken=rows.filter(r=>r.stamp==="BROKEN").length;
+  $("out").textContent="KNOWN-BAD planted: "+"E.w[1]=17.083"+"\nidentities broken by it: "+broken+" → "+(broken>0?"CAUGHT  LIT":"MISSED  DEAD (the instrument is blind)");return broken;}
+let ang=0.7;const E=E0;function _unused(){const cv=$("cv"),g=cv&&cv.getContext?cv.getContext("2d"):null;if(!g)return;const W=cv.width,H=cv.height;g.clearRect(0,0,W,H);
+  const rows=BARS.rows,cols=BARS.cols,vals=BARS.vals;let mx=0;vals.forEach(r=>r.forEach(v=>mx=Math.max(mx,Math.abs(v))));mx=mx||1;
+  const nr=rows.length,nc=cols.length,P=(x,y,z)=>{x-=nc/2;z-=nr/2;let X=x*Math.cos(ang)-z*Math.sin(ang),Z=x*Math.sin(ang)+z*Math.cos(ang);let Y=-y*Math.cos(.5)-Z*Math.sin(.5);Z=-y*Math.sin(.5)+Z*Math.cos(.5);const s=Math.min(W,H)*0.9/(Z+Math.max(nr,nc)+4);return[W/2+X*s*1.6,H*0.62+Y*s*1.6,Z];};
+  g.strokeStyle="rgba(158,126,58,.35)";for(let i=0;i<=nc;i++){const a=P(i-.5,0,-.5),b=P(i-.5,0,nr-.5);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();}for(let j=0;j<=nr;j++){const a=P(-.5,0,j-.5),b=P(nc-.5,0,j-.5);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();}
+  const B=[];for(let j=0;j<nr;j++)for(let i=0;i<nc;i++)B.push([i,j,vals[j][i]/mx*3]);B.sort((a,b)=>P(b[0],0,b[1])[2]-P(a[0],0,a[1])[2]);
+  const pal=[[196,163,90],[26,82,118],[125,60,152],[192,57,43],[26,107,58]];
+  B.forEach(([i,j,h])=>{const c=pal[j%pal.length],w=.32,F=[[-w,-w],[w,-w],[w,w],[-w,w]],bot=F.map(([a,b])=>P(i+a,0,j+b));if(h<=0.001){g.fillStyle="rgba("+c.join(",")+",.25)";g.beginPath();bot.forEach((q,k)=>k?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));g.closePath();g.fill();return;}
+    const top=F.map(([a,b])=>P(i+a,h,j+b));[[0,1],[1,2],[2,3],[3,0]].forEach(([a,b],k)=>{const l=[.6,.8,.65,.85][k];g.fillStyle="rgb("+c.map(v=>Math.round(v*l)).join(",")+")";g.beginPath();g.moveTo(bot[a][0],bot[a][1]);g.lineTo(bot[b][0],bot[b][1]);g.lineTo(top[b][0],top[b][1]);g.lineTo(top[a][0],top[a][1]);g.closePath();g.fill();});
+    g.fillStyle="rgb("+c.join(",")+")";g.beginPath();top.forEach((q,k)=>k?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));g.closePath();g.fill();});
+  g.font="11px JetBrains Mono, monospace";g.fillStyle="#4a5060";rows.forEach((r,j)=>{const q=P(-1.2,0,j);g.fillText(String(r).slice(0,16),q[0]-70,q[1]);});
+  if(nc<=6)cols.forEach((c,i)=>{const q=P(i,0,nr+.4);g.fillText(c.slice(0,14),q[0]-30,q[1]+12);});g.fillText("height = value (scaled to the largest) · drag the slider to turn",10,H-8);}
+window.addEventListener("load",()=>{runAll();draw();});
+
+SER=()=>{return {X:x=>x,Y:y=>(y-16.1)*1.0,y0:16.1,caption:'gap 18, fitted onset radius · gold: 128 box (6.4 radii) · blue: 154 box (7.7 radii)',
+ rows:[['core 4',[[0.3,E.n[0],'rgba(196,130,40,.95)'],[0.6,E.w[0],'rgba(26,82,118,.95)']],0.35],['core 5',[[0.3,E.n[1],'rgba(196,130,40,.95)'],[0.6,E.w[1],'rgba(26,82,118,.95)']],0.65]],marks:[]}};function draw(){const cv=$("cv"),g=cv&&cv.getContext?cv.getContext("2d"):null;if(!g)return;const W=cv.width,H=cv.height;g.clearRect(0,0,W,H);const S=SER();
+ const P=(x,y,z)=>{x-=.5;z-=.5;let X=x*Math.cos(ang)-z*Math.sin(ang),Z=x*Math.sin(ang)+z*Math.cos(ang);let Y=y*Math.cos(.4)-Z*Math.sin(.4);Z=y*Math.sin(.4)+Z*Math.cos(.4);const s=H*1.3/(Z+2.4);return[W/2+X*s*1.3,H*0.62-Y*s*1.3];};
+ g.strokeStyle="rgba(74,80,96,.5)";S.rows.forEach(([lab,pts,z])=>{g.beginPath();let a=P(0,S.Y(S.y0),z),b=P(1,S.Y(S.y0),z);g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();const q=P(-0.05,S.Y(S.y0),z);g.fillStyle="#4a5060";g.font="11px JetBrains Mono, monospace";g.fillText(lab,q[0]-60,q[1]);
+  pts.forEach(([x,y,c])=>{for(let k=0;k<36;k++){const u=2*Math.PI*k/36,p=P(S.X(x)+0.012*Math.cos(u),S.Y(y),z+0.05*Math.sin(u));g.fillStyle=c;g.fillRect(p[0]-1.2,p[1]-1.2,2.4,2.4);}});});
+ (S.marks||[]).forEach(([x,lab,c])=>{const a=P(S.X(x),S.Y(S.y0),0.15),b=P(S.X(x),S.Y(S.y0),0.85);g.strokeStyle=c;g.setLineDash([4,4]);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();g.setLineDash([]);g.fillStyle=c;g.fillText(lab,b[0]+4,b[1]-4);});
+ g.font="11px JetBrains Mono, monospace";g.fillStyle="#4a5060";g.fillText(S.caption,10,H-8);}</script></body></html>
