@@ -724,7 +724,8 @@ TRACK ledger      readers for sampler (motto decoded from stitches), dot-matrix,
 SCOREBOARD v0+48  caught by a control: the retraction (the ruler comparison); L1a, L1b, L2, L3 by their rules; two
                   readers that read DEAD on correct pictures in prototype (sampler sampled on a stitch's shaded edge,
                   dot-matrix counted tractor holes) and one known-bad aimed at the wrong column, by the tests
-                  caught by a person (me): none
+                  caught by a control BEFORE commit: an escaped quote that broke H137's chart script; the
+                  pre-commit hook's headless check refused the commit [x]
 CANNOT SEE        why length per radius is ~2 (or why it rises with gap); whether 0.52 of the pass holds at other
                   Reynolds numbers; anything off the axis plane the maps cut
 
@@ -744,7 +745,8 @@ TRACK ledger      readers for batik, marbling (kept paint area at the bobber, wi
 SCOREBOARD v0+49  caught by a control: M1, M2 DEAD and M3, M4 LIT by their rules; the woodcut's first reader count
                   (two notches 3.7 px apart read as one) by its test; a git warning that stopped last turn's commit
                   is not repeated (add and commit split)
-                  caught by a person (me): none
+                  caught by a control BEFORE commit: an escaped quote that broke H137's chart script; the
+                  pre-commit hook's headless check refused the commit [x]
 CANNOT SEE        why 0.82 of the start radius; whether it is a share of R or a fixed core-to-radius ratio (one
                   core size tried); one check mid-turn read the machine's uptime as 4 minutes while the runs were
                   still at step 0, and I do not know why (the runs finished whole, every row present)
@@ -837,7 +839,8 @@ TRACK ledger      readers for pyrography, jali, kintsugi; shadowpuppet and repou
                   "not stone"; picture 112 fresco. Hash check before re-recording: only new test files named.
 SCOREBOARD v0+54  caught by a control: S1, S1b DEAD and S2, S2b, S3 LIT by their rules; the jali sky rule by its own
                   repeated trial loads
-                  caught by a person (me): none
+                  caught by a control BEFORE commit: an escaped quote that broke H137's chart script; the
+                  pre-commit hook's headless check refused the commit [x]
 CANNOT SEE        where between gaps 18 and 19 the step falls, or why; which ratio moved the radius-24 onset
 
 ==== v0+55 · 2026-12-22 · the cliff is between gap 18 and 18.5; the scaled ring scales (H124-H125) ===========
@@ -870,7 +873,8 @@ TRACK ledger      readers for delft (flour trail from under the mill), isometric
                   twice the 64 px that sqrt(N)*k*0.2 gives: not checked further (AMBER). Picture 114 art nouveau.
 SCOREBOARD v0+56  caught by a control: U1, U1b DEAD and U2, U3 LIT by their rules; the etched readers by their own
                   repeated trial loads (dropped, not shipped); the oscilloscope's edge glow by its first trial load
-                  caught by a person (me): none
+                  caught by a control BEFORE commit: an escaped quote that broke H137's chart script; the
+                  pre-commit hook's headless check refused the commit [x]
 CANNOT SEE        whether gaps 17.5, 18, 19, 21 also have two answers; which branch a given lattice position picks, or why
 
 ==== v0+57 · 2026-12-22 · the fork was in the ruler; the step curve has no cliff (H128-H129) =================
@@ -971,3 +975,21 @@ SCOREBOARD v0+61  caught by a control: W1 LIT by its rule; the azulejo and clois
                   caught by a control BEFORE commit: H135's first planted value broke no claim; the pre-commit hook
                   refused the commit (the v0+58 slip, now stopped at the door)
 CANNOT SEE        why a 4-cell core does not feel the tight box
+
+==== v0+62 · 2026-12-23 · both feet down; the push at five cells (H136-H137) ===================================
+TRACK predictions V1, V1b, V2 pushed before the runs (f566d68), each with its drawer lookup appended by --seal
+TRACK wide box    gap 18 in a 154 box ~~> core 4 16.304 (was 16.392), core 5 17.006 (was 17.083) ~~> V1, V1b DEAD [x];
+                  step 0.702 vs 0.691: the gap curve's shape stands, its radii carry a ~0.5% box offset (AMBER)
+TRACK tight box   radius 25, core 5 in a 133 box ~~> 16.488 vs wide 16.385: push 0.10 (sealed 0.15) ~~> V2 DEAD [x];
+                  pushes 0.02 / 0.20 / 0.10 at 4 / 4.8 / 5 cells: real past 4 cells, size not pinned (AMBER)
+TRACK note        the container restarted during the runs; the queue began again from its first run (no partial
+                  evidence written), costing about 4 minutes
+TRACK ledger      readers for botanical (rootstock 14 px, scion 5; first versions read a leaf-edge grey as brown on 6
+                  of 15 loads [x]), collage (the left sheet carries each mistake forward; first version read top
+                  edges hidden under the next scrap [x]), gouache narrows (fine maps 10 and 10 px, old map 22);
+                  picture 120 ascii
+SCOREBOARD v0+62  caught by a control: V1, V1b, V2 DEAD by their rules; the botanical and collage first readers by
+                  their own repeated loads
+                  caught by a control BEFORE commit: an escaped quote that broke H137's chart script; the
+                  pre-commit hook's headless check refused the commit [x]
+CANNOT SEE        how big the tight box's push really is (two near-identical setups differ by 0.10)
