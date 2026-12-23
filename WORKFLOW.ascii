@@ -993,3 +993,27 @@ SCOREBOARD v0+62  caught by a control: V1, V1b, V2 DEAD by their rules; the bota
                   caught by a control BEFORE commit: an escaped quote that broke H137's chart script; the
                   pre-commit hook's headless check refused the commit [x]
 CANNOT SEE        how big the tight box's push really is (two near-identical setups differ by 0.10)
+
+==== v0+63 · 2026-12-23 · the tie moved; nine radii (H138-H139) ================================================
+TRACK predictions U1, U2 pushed before the runs (8ae0f3b), drawer lookups appended by --seal (U1 matched h125, its
+                  unshifted twin; U2 empty)
+TRACK tight box   h125's setup moved 0.25 cell ~~> 19.914 vs 19.904: push 0.209 vs 0.201 ~~> U1 LIT; the retired
+                  first-row ruler moved 0.285 under the same shift, the fitted 0.010. Placement is not why the 5-cell
+                  setup pushes 0.10 (AMBER: resolution or the wide reference)
+TRACK wide box    core 4 gap 18 in a 180 box (9 radii) ~~> 16.271 vs 16.304: 0.033 ~~> U2 DEAD [x] by 0.003;
+                  moves 0.088 then 0.033; three-point fit f_inf + A L^-p: p 4.7, box-free 16.241 (AMBER, no error
+                  bar). REVISES v0+62's AMBER "the 128 box adds ~0.5%": on this fit it adds 0.151, ~0.9%
+TRACK memory      the first 180 launch was OOM-killed beside the page check (6 GB shared limit; the run needs ~4.3) and
+                  ran again alone after the 128 run; the container also restarted once (no evidence lost)
+TRACK checker     headless_brace.js checks each page inside its own try: a page whose script does not parse is
+                  reported BY NAME with its first script error, the rest still run; KNOWN-BAD: an unparseable copy of
+                  H139 is reported by name, exactly once. [nobody asked] the first known-bad was valid JS (an escaped
+                  quote that parses) and reported nothing; its own check caught it [x]
+TRACK ledger      readers for herbarium (vine 1111-1136 px on 9 nodes vs meadow 979-992 on 40), papercut folded garden
+                  (0.001-0.007% unmatched across the fold), persian (off-screen frames: hills swing red 33 / blue 34
+                  opposite, gate moves white 24); persian's still tolerance widened 1 to 2 px (turning petals moved a
+                  median 1 px); picture 121 shibori
+SCOREBOARD v0+63  caught by a control: U2 DEAD by its rule; the checker's own known-bad that parsed
+                  caught by a control, not a person: the OOM (the kernel; the run's empty-series crash named it)
+                  caught by a person (me): that the 0.5% offset read last turn was low (three boxes now)
+CANNOT SEE        why two setups matched in box and core ratio push 0.20 and 0.10

@@ -724,4 +724,14 @@ theorem step_holds : 702 - 691 < 30 := by decide
 /-- H137 · V2 DEAD: the tight box at 5 cells (16.488) is under 16.535 -/
 theorem push_small : 16488 < 16535 := by decide
 
+/-! ## v0+63 — the tie moved; nine radii (H138–H139) -/
+/-- H138 · U1 LIT: the shifted push, (19.914 − 19.663)/1.2, lies in 0.20 ± 0.05: 1.2·150 ≤ 251 ≤ 1.2·250 (thousandths) -/
+theorem shifted_push_in : 180 ≤ 19914 - 19663 ∧ 19914 - 19663 ≤ 300 := by decide
+/-- H138 · the fitted ruler moves 10 thousandths under the shift; the retired ruler moves 285 -/
+theorem fitted_still : 19914 - 19904 < 20 ∧ 200 < 19985 - 19700 := by decide
+/-- H139 · U2 DEAD: the 180 box (16.271) is more than 0.03 below the 154 box (16.304) -/
+theorem nine_radii_moved : 16271 + 30 < 16304 := by decide
+/-- H139 · the moves shrink: the second (33) is under half the first (88) -/
+theorem moves_shrink : 2 * (16304 - 16271) < 16392 - 16304 := by decide
+
 end Torus

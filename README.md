@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+63 — the tie moved; nine radii (H138–H139)
+
+[H138](docs/h138-the-tie-moved.html) · [H139](docs/h139-nine-radii.html).
+The tight box's push at a 4.8-cell core, rerun with both rings moved a quarter cell: 0.209 against 0.201 (U1 LIT). The
+push is a real reading, and placement is not why the 5-cell setup pushes only 0.10. Gap 18, core 4 in a 9-radius box:
+16.271, 0.033 below the 7.7-radius box (U2 DEAD, sealed 0.03). The moves shrink (0.088, 0.033); a three-point power fit
+(AMBER) puts box-free at 16.241, 0.15 below the everyday 128 box. The page checker now names a broken page and goes on.
+
 ## v0+62 — both feet down; the push at five cells (H136–H137)
 
 [H136](docs/h136-both-feet-down.html) · [H137](docs/h137-push-at-five-cells.html).
