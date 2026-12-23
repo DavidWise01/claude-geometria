@@ -1,0 +1,13 @@
+v0+60 · 2026-12-23 · written and pushed before any onset below is computed. Ruler: onset.onset (fitted, v57_fit.py
+sha256 prefix 46c64b51a9b2c586). Radii in radius-20 (128^3) cells: a 160^3 run's radius is divided by 1.25.
+
+No new runs needed. While setting up recommendation 1, the evidence folder already held the exact run it asked for:
+h109-blind-160-gap-43.75 (radius 25, core 5, gap 43.75, Re 200, 7800 steps, from v0+44), and recommendation 2's gap-19
+run too: h104-blind-160-gap-47.5. Both were scored before only by the older basin detector, never by the onset rulers.
+Also on file: 160^3 at gaps 14 and 16 (h082-basin-160-gap-35, h082-basin-160-gap-40), with 128^3 partners
+h112-onset-128-gap-28 and h079-basin-128-gap-32. Passes used: 17.5: 1135.65, 19: 1378.4 (as their pages); 14: 569,
+16: 893 (straight-line from 17.5 and 19; only used to pick the rear ring).
+
+Z1  Gap 17.5 on 160^3: fitted onset radius 16.57 +- 0.06 (128^3 reads 16.336).
+Z2  Gap 19 on 160^3: up from 128^3 (16.580) by the same share as Z1's centre, 16.57/16.336: 16.817 +- 0.06.
+Z3  Gaps 14 and 16 on 160^3 both read above their 128^3 partners, by 0.5% to 2.5%.
