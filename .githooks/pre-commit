@@ -10,3 +10,6 @@ out=$(node tools/headless_brace.js 2>&1) || { echo "$out" | grep -v '  PASS ' | 
 echo "$out" | tail -1
 python3 tools/frozen_pages.py | tail -1
 python3 tools/lean_names.py | tail -1
+# v0+64: the run launcher's memory guard must still refuse the v0+63 launch (its known-bad) and fit its measured peaks
+g=$(python3 tools/launch.py --selftest 2>&1) || { echo "$g"; echo "pre-commit: launch guard self-test FAILED"; exit 1; }
+echo "launch guard: $(echo "$g" | grep -c "  LIT ") self-tests LIT"

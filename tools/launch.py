@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # v0+64 MEMORY GUARD for rings_run.py launches. A run's peak memory (python analyser + lbm_c) is estimated from its grid:
-# 645 bytes a cell plus 190 MB, fitted exactly to v0+63's measured runs (128^3: 1.54 GB, 180^3: 3.95 GB). A launch is refused
+# 880 bytes a cell, fitted to the PEAKS (VmHWM) of v0+64's runs: h140 160^3 3.61 GB (881 B/cell), h141 180^3 5.03 GB
+# (862). A first fit (645 B/cell + 190 MB) used v0+63's RSS snapshots, which miss the analyser's peaks, and ran 16% low. A launch is refused
 # while the runs already going plus this one plus a 1.0 GB reserve for the page and reader checks would cross the
 # shared memory limit (read from the cgroup; 6 GB here). The v0+63 loss: a 180^3 run started beside a 128^3 run and the
 # page check, all three under one 6 GB limit; the kernel killed the 180 run.
@@ -8,7 +9,7 @@
 #   launch.py [--wait] NAME N ...  same arguments as rings_run.py; refuses (exit 3) or, with --wait, waits until it fits
 #   launch.py --selftest           the known-bad (v0+63's launch) must be refused, a lone 180 must fit
 import os, sys, subprocess, time, glob
-RESERVE=1.0e9; PER_CELL=645; BASE=190e6
+RESERVE=1.0e9; PER_CELL=880; BASE=0
 def limit():
     for f in glob.glob('/sys/fs/cgroup/memory/process_api/*/claude-code-bash/memory.limit_in_bytes')+['/sys/fs/cgroup/memory.max']:
         try:
@@ -34,9 +35,9 @@ if __name__=='__main__':
         lim=6*1024**3; r=[]
         r.append(not fits(180,[128],lim)[0]); print(('  LIT  ' if r[-1] else '  DEAD ')+'KNOWN-BAD: v0+63 launch, 180^3 beside a running 128^3, is refused')
         r.append(fits(180,[],lim)[0]); print(('  LIT  ' if r[-1] else '  DEAD ')+'a lone 180^3 fits')
-        r.append(fits(154,[154],lim)[0]); print(('  LIT  ' if r[-1] else '  DEAD ')+'two 154^3 runs side by side fit (v0+62 ran them so)')
+        r.append(not fits(154,[154],lim)[0]); print(('  LIT  ' if r[-1] else '  DEAD ')+'two 154^3 runs side by side are refused (v0+62 ran them so: ~6.4 GB at peak, no room left for the checks)')
         r.append(not fits(160,[180],lim)[0]); print(('  LIT  ' if r[-1] else '  DEAD ')+'a 160^3 beside a 180^3 is refused')
-        r.append(abs(est(128)-1.54e9)/1.54e9<0.15 and abs(est(180)-3.95e9)/3.95e9<0.15); print(('  LIT  ' if r[-1] else '  DEAD ')+f'estimates within 15% of measured (128: {est(128)/1e9:.2f}, 180: {est(180)/1e9:.2f} GB)')
+        r.append(abs(est(160)-3.61e9)/3.61e9<0.05 and abs(est(180)-5.03e9)/5.03e9<0.05); print(('  LIT  ' if r[-1] else '  DEAD ')+f'estimates within 5% of measured peaks (160: {est(160)/1e9:.2f} vs 3.61, 180: {est(180)/1e9:.2f} vs 5.03 GB)')
         sys.exit(0 if all(r) else 1)
     if a[:1]==['--check']: sys.exit(0 if report(int(a[1]),running()) else 3)
     wait=a[:1]==['--wait']; a=a[1:] if wait else a; N=int(a[1])

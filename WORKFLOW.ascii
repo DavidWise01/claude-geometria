@@ -1017,3 +1017,26 @@ SCOREBOARD v0+63  caught by a control: U2 DEAD by its rule; the checker's own kn
                   caught by a control, not a person: the OOM (the kernel; the run's empty-series crash named it)
                   caught by a person (me): that the 0.5% offset read last turn was low (three boxes now)
 CANNOT SEE        why two setups matched in box and core ratio push 0.20 and 0.10
+
+==== v0+64 · 2026-12-23 · the benchmark held; the step at nine radii (H140-H141) ================================
+TRACK predictions T1, T2 pushed before the runs (ede2fa8) with tools/launch.py; drawer: T1 matched h109 (its unshifted
+                  twin), T2 empty
+TRACK guard       tools/launch.py: estimate a run's memory from its grid, refuse a launch that would cross the shared
+                  limit with 1 GB left for checks; --wait queues. It held h141 back until h140 ended (worked as meant).
+                  First fit (645 B/cell) used v0+63's RSS snapshots and ran 16% LOW against this turn's measured peaks
+                  (VmHWM: h140 3.61 GB, h141 5.03 GB) [x]; refitted to 880 B/cell. At that size v0+62's two 154 runs sat
+                  ~6.4 of 6.44 GB: the guard now refuses that pair. Self-test is in the pre-commit hook
+TRACK wide ref    h109 moved 0.25 cell ~~> 16.389 vs 16.385 ~~> T1 LIT. The 5-cell push is 0.10 against either; with
+                  H138, both pushes (0.20, 0.10) are shift-stable. Left unshifted: the tight 5-cell run h137 (AMBER:
+                  if it holds, the factor-two gap comes from 24 vs 25 cells a radius)
+TRACK step        core 5 in the 180 box ~~> 16.960; step 0.689 ~~> T2 LIT; steps 0.691 / 0.702 / 0.689 over 6.4 /
+                  7.7 / 9.0 radii: the gap curve's shape is box-free at gap 18, its radii are not
+TRACK note        the container restarted once while h140 ran; processes came back and the run finished
+TRACK ledger      readers for nomogram (the red ruler on the cheapest step, its dot on it), scrimshaw (nine sails lean
+                  the same way, the low row 7-10 px harder), shadowpuppet (near shadows 1.44x the area; far edges 3.9x
+                  as steep; first edge-ramp version read the traveller's edge too and failed 9 of 10 loads [x]);
+                  picture 122 pointillism (its dashed line first covered a post's top and the reader caught it [x])
+SCOREBOARD v0+64  caught by a control: T1, T2 LIT by their rules; the guard's low fit by its own peak log; the
+                  shadowpuppet first measure and the pointillism occlusion by their own readers
+                  caught by a person (me): that v0+63's "measured" memory were snapshots, not peaks
+CANNOT SEE        whether the tight 5-cell run h137 would hold under a shift
