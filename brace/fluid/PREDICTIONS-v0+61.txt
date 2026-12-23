@@ -1,0 +1,7 @@
+v0+61 · 2026-12-23 · written and pushed before the run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586). Radii in lattice cells (same cell size as the 128^3 runs; L = 2).
+Drawer checked first (tools/drawer.py 154 24 4.8 42): empty. The run below is new.
+
+W1  The scaled radius-24 setup (radius 24, core 4.8, gap 42, Re 200) in a 154-cell box (6.4 radii, as wide as the
+    radius-20 runs' box): onset radius 1.2 x 16.336 = 19.603 +- 0.1 (19.503-19.703). If it lands, the 128-box value
+    19.904 came from the tight box acting together with the thick core.
