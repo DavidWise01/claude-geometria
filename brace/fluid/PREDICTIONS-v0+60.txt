@@ -11,3 +11,7 @@ h112-onset-128-gap-28 and h079-basin-128-gap-32. Passes used: 17.5: 1135.65, 19:
 Z1  Gap 17.5 on 160^3: fitted onset radius 16.57 +- 0.06 (128^3 reads 16.336).
 Z2  Gap 19 on 160^3: up from 128^3 (16.580) by the same share as Z1's centre, 16.57/16.336: 16.817 +- 0.06.
 Z3  Gaps 14 and 16 on 160^3 both read above their 128^3 partners, by 0.5% to 2.5%.
+
+---- appended 2026-12-23, after the scoring script stopped on h079-basin-128-gap-32: that file has no ring radii stored
+(an older format), so no onset could be read from it. Its partner for Z3 is replaced by h110-form-128-gap-32 (radius 20,
+core 4, gap 32 cells, Re 200, the same setup). Gap 14's values had printed before the stop; gap 16's had not.
