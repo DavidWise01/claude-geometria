@@ -1,0 +1,11 @@
+v0+64 · 2026-12-23 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586). Radii in radius-20 (128^3) cells; radius-25 runs scaled by 2.0/2.5. Drawer lookups below.
+Launches go through tools/launch.py (memory guard, v0+64).
+
+T1  The 5-cell setup's wide reference rerun moved 0.25 cells (h109's setup: 160^3, radius 25, core 5, gap 43.75,
+    Z_SHIFT=0.25): fitted onset moves under 0.02 from h109's 16.385.
+    (If it moves about 0.1, the wide reference is what wobbles, and the 5-cell push of 0.10 is that wobble.)
+T2  Core 5 at gap 18 in the 180 box (9 radii): the step over core 4 there (16.271) is 0.702 +/- 0.03, i.e. core 5
+    between 16.943 and 17.003. (If it holds, the gap curve's shape is box-free even though its radii are not.)
+drawer 160 25 5 43.75 ~~> MATCH h109-blind-160-gap-43.75  steps 7800
+drawer 180 20 5 36 ~~> drawer: empty

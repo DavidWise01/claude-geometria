@@ -734,4 +734,14 @@ theorem nine_radii_moved : 16271 + 30 < 16304 := by decide
 /-- H139 · the moves shrink: the second (33) is under half the first (88) -/
 theorem moves_shrink : 2 * (16304 - 16271) < 16392 - 16304 := by decide
 
+/-! ## v0+64 — the benchmark held; the step at nine radii (H140–H141) -/
+/-- H140 · T1 LIT: the wide reference moved 0.25 cell reads 16.389 against 16.385: a move under 0.02 (thousandths) -/
+theorem reference_held : 16389 - 16385 < 20 := by decide
+/-- H140 · the 5-cell push against either reference (103, 99) stays at least 90 under the 4.8-cell pushes (201, 209) -/
+theorem pushes_apart : 16488 - 16385 + 90 ≤ 201 ∧ 16488 - 16389 + 90 ≤ 201 := by decide
+/-- H141 · T2 LIT: the step at 9 radii, 16.960 − 16.271 = 689, lies in 702 ± 30 -/
+theorem step_at_nine : 672 ≤ 16960 - 16271 ∧ 16960 - 16271 ≤ 732 := by decide
+/-- H141 · the step over three boxes (691, 702, 689) spreads under 20 -/
+theorem step_spread : 702 - 689 < 20 := by decide
+
 end Torus

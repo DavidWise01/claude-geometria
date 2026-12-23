@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+64 — the benchmark held; the step at nine radii (H140–H141)
+
+[H140](docs/h140-the-benchmark-held.html) · [H141](docs/h141-the-step-at-nine.html).
+The 5-cell setup's wide reference, moved a quarter cell, reads 16.389 against 16.385 (T1 LIT): the 5-cell push of 0.10
+is real, like the 4.8-cell push of 0.20; only the tight 5-cell run itself is left unshifted. Core 5 at gap 18 in the
+9-radius box: step 0.689 over core 4 (T2 LIT). The step reads 0.691 / 0.702 / 0.689 over three boxes, so the gap curve's
+shape is box-free and its radii are not. Runs now launch through tools/launch.py, a memory guard fitted to measured peaks.
+
 ## v0+63 — the tie moved; nine radii (H138–H139)
 
 [H138](docs/h138-the-tie-moved.html) · [H139](docs/h139-nine-radii.html).

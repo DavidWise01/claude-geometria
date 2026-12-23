@@ -182,6 +182,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+64 · the benchmark held; the step at nine radii (H140–H141)
+- [H140 — The Wide Reference, Moved a Quarter Cell](../docs/h140-the-benchmark-held.html) · T1 LIT
+- [H141 — The Step at Nine Radii](../docs/h141-the-step-at-nine.html) · T2 LIT
+
 ## v0+63 · the tie moved; nine radii (H138–H139)
 - [H138 — The Tight Box at 4.8 Cells, Moved a Quarter Cell](../docs/h138-the-tie-moved.html) · U1 LIT
 - [H139 — Gap 18 in a Nine-Radius Box](../docs/h139-nine-radii.html) · U2 DEAD
