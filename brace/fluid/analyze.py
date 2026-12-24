@@ -44,7 +44,8 @@ class Analyzer:
         if __import__('os').environ.get('NYQ0') and N%2==0:   # v0+68 option (default off): derivatives taken with the Nyquist
             kd=k.copy(); kd[N//2]=0.0; s.K=np.stack(np.meshgrid(kd,kd,kd,indexing='ij'))   # wavenumber zeroed; shells keep it
         s.SH=np.rint(np.sqrt(K2)/(2*np.pi/N)).astype(int).ravel(); s.nsh=N//2
-        x=np.arange(N)-N/2+0.5; s.X,s.Y=np.meshgrid(x,x,indexing='ij'); s.RR=np.sqrt(s.X**2+s.Y**2); s.RB=np.clip(np.rint(s.RR).astype(int),0,N//2).ravel()
+        x=np.arange(N)-N/2+0.5-float(__import__('os').environ.get('ANA_SHIFT','0'))   # v0+69: ANA_SHIFT moves the analyser's axis (default 0: at N/2-0.5, as always)
+        s.X,s.Y=np.meshgrid(x,x,indexing='ij'); s.RR=np.sqrt(s.X**2+s.Y**2); s.RB=np.clip(np.rint(s.RR).astype(int),0,N//2).ravel()
         s.RC=np.bincount(s.RB,minlength=N//2+1)
     def __call__(s,u,want_rings=True):
         N=s.N; uh=np.fft.fftn(u,axes=(1,2,3)); K=s.K
