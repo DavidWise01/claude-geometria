@@ -26,7 +26,10 @@ def vorticity(u):
     return np.stack([d(u[2],1)-d(u[1],2), d(u[0],2)-d(u[2],0), d(u[1],0)-d(u[0],1)])
 def velocity_from_vorticity(w):
     """u = curl psi with -lap psi = w, solved exactly in Fourier space on the torus (zero mean flow)"""
-    N=w.shape[1]; k=np.fft.fftfreq(N)*2*np.pi; K=np.stack(np.meshgrid(k,k,k,indexing='ij')); k2=(K*K).sum(0); k2[0,0,0]=1
+    N=w.shape[1]; k=np.fft.fftfreq(N)*2*np.pi
+    K=np.stack(np.meshgrid(k,k,k,indexing='ij')); k2=(K*K).sum(0); k2[0,0,0]=1
+    if __import__('os').environ.get('NYQ0') and N%2==0:   # v0+68 option (default off): the FIRST derivative at the Nyquist
+        kd=k.copy(); kd[N//2]=0.0; K=np.stack(np.meshgrid(kd,kd,kd,indexing='ij'))   # wavenumber is zeroed; the Laplacian keeps it
     wh=np.fft.fftn(w,axes=(1,2,3)); psih=wh/k2; psih[:,0,0,0]=0
     uh=np.stack([1j*(K[1]*psih[2]-K[2]*psih[1]),1j*(K[2]*psih[0]-K[0]*psih[2]),1j*(K[0]*psih[1]-K[1]*psih[0])])
     return np.real(np.fft.ifftn(uh,axes=(1,2,3)))
