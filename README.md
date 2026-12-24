@@ -733,3 +733,12 @@ The even 160 box with only the ring moved half a cell reads 16.255, not the 16.3
 an addendum pushed mid-run that predicted a drop, R2', DEAD too). Six placements of one ring read 16.255 to 16.405.
 Re-reading every sealed bet since v0+66 on four places: only v0+69's Q3 sat on its edge. Runs now record their options;
 the drawer shows them. Gallery: a weekly 3-pass flake sweep in CI.
+
+## v0+71 — four rulers; the band (H154–H155)
+
+[H154](docs/h154-four-rulers.html) · [H155](docs/h155-the-band.html).
+One even-box run read from four analyser centres spans 0.078 (S1 LIT; new ANA_MULTI option, every centre on the
+same vorticity). Averaging the ring over four placements leaves even 16.321 and odd 16.208, 0.113 apart (S2
+DEAD). Sorted by the analyser's offset from the ring's axis, the offset carries most of the spread. With a ±0.075
+placement band, every LIT level verdict since v0+66 becomes can't tell; P2 and R2' stay DEAD. Gallery: the sweep
+clears the oscilloscope (S3 LIT) and caught etched, fixed with a reverse control.

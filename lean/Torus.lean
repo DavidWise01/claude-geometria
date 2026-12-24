@@ -804,4 +804,14 @@ theorem odd_analyser_climbs : 163150 + 200 < 164051 ∧ 162210 + 200 < 164051 :=
 /-- H152 · six placements of one ring span over 0.14 -/
 theorem placement_spread : 164051 - 162553 > 1400 := by decide
 
+/-! ## v0+71 — four rulers; the band (H154–H155), readings in 1e-4 -/
+/-- H154 · S1 LIT: four analyser centres on one even-box run span over 0.05 -/
+theorem four_rulers_span : 163851 - 163071 ≥ 500 := by decide
+/-- H154 · S2 DEAD: placement means, even 16.3208 and odd 16.2077, lie over 0.03 apart -/
+theorem placement_mean_gap : 162077 + 300 < 163208 := by decide
+/-- H154 · the sealed control misses by 3e-4 (h147 sampled every 25 steps, the rerun every 50) -/
+theorem control_off_by_three : 163854 - 163851 = 3 := by decide
+/-- H155 · P2 stays DEAD under the ±0.075 band: its miss, less 0.075, still exceeds the 0.03 bar -/
+theorem p2_survives_band : 1091 > 750 + 300 := by decide
+
 end Torus
