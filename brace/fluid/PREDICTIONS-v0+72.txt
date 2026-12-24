@@ -1,0 +1,20 @@
+v0+72 · 2026-12-24 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586) read through v66_rulers.fit on four places. Launches through tools/launch.py --wait.
+New analyser options (default off, extra analysers only; the main analyser is unchanged):
+  auto  re-centre each step on the rings' axis, the vorticity-magnitude centroid in x and y (sub-cell).
+  cic   split each cell's swirl between its two nearest radius bins (floor r and floor r + 1) instead of rounding.
+Smoke tests (48^3): auto finds the ring placed at (24, 24) at (24.0, 24.0); KNOWN-BAD: a ring placed at (24.75, 24.5)
+is found at (24.75, 24.5). The default centre as an extra analyser still matches the main one exactly.
+Every run below carries ANA_MULTI='0,0,cic;0.5,0,cic;0,0.5,cic;0.5,0.5,cic;auto;auto,cic;0,0;0.5,0;0,0.5;0.5,0.5'.
+
+T1  Centred: with auto (rounded bins), the even 160 box and the odd 161 box as built (radius 25, gap 43.75) read
+    within 0.03 of each other. (Default analyser: 16.385 and 16.266.)
+T2  Fractional bins: on the even 160 run, the four fixed centres with cic span under 0.02 (rounded: 0.078, v0+71).
+T3  Steps: the 128 box, radius 20, gap 18.5 (d0 37), core 4 (2900 steps) and core 5 (2600 steps), the h124 setups
+    rerun: across the four fixed rounded centres, the step (core 5 minus core 4) moves under 0.02.
+Controls: centre 0,0 (rounded) of each run equals that run's main reading; the 160 and 161 runs reproduce h155 multi
+and h150 at their sampling (every 50), and the 128 runs reproduce h124 (every 50).
+drawer 160 25 5 43.75 ~~> MATCH h109-blind-160-gap-43.75  steps 7800  (plain); MATCH h140-blind-160-gap-43.75-s25  steps 4600  (options: Z_SHIFT=?); MATCH h147-r25-160-gap-43.75-fresh  steps 4600  (plain); MATCH h149-r25-160-gap-43.75-nyq0  steps 4600  (options: NYQ0=1); MATCH h152-r25-160-gap-43.75-anacentre  steps 4600  (options: ANA_SHIFT=0.5); MATCH h152-r25-160-gap-43.75-oddgeom  steps 4600  (options: XY_SHIFT=0.5, ANA_SHIFT=0.5); MATCH h154-r25-160-gap-43.75-ringonly  steps 4600  (options: XY_SHIFT=0.5); MATCH h155-r25-160-gap-43.75-multi  steps 4600  (options: ANA_MULTI=0,0;0.5,0;0,0.5;0.5,0.5); MATCH h155-r25-160-gap-43.75-x05  steps 4600  (options: X_SHIFT=0.5, ANA_MULTI=0,0;0.5,0;0,0.5;0.5,0.5)
+drawer 161 25 5 43.75 ~~> MATCH h150-r25-161-gap-43.75  steps 4600  (plain); MATCH h154-r25-161-gap-43.75-anacentre  steps 4600  (options: ANA_SHIFT=0.5); MATCH h155-r25-161-gap-43.75-x05  steps 4600  (options: X_SHIFT=0.5, ANA_MULTI=0,0;0.5,0;0,0.5;0.5,0.5); MATCH h155-r25-161-gap-43.75-xy05  steps 4600  (options: XY_SHIFT=0.5, ANA_MULTI=0,0;0.5,0;0,0.5;0.5,0.5)
+drawer 128 20 4 37 ~~> MATCH h124-core4-128-gap-37  steps 2900  (plain); MATCH h127-core4-128-gap-37-shift  steps 2900  (options: Z_SHIFT=?)
+drawer 128 20 5 37 ~~> MATCH h124-core5-128-gap-37  steps 2600  (plain); MATCH h127-core5-128-gap-37-shift  steps 2600  (options: Z_SHIFT=?); MATCH h130-core5-128-gap-37-s12  steps 2600  (options: Z_SHIFT=?); MATCH h130-core5-128-gap-37-s25  steps 2600  (options: Z_SHIFT=?); MATCH h130-core5-128-gap-37-s50  steps 2600  (options: Z_SHIFT=?)
