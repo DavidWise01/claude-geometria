@@ -329,3 +329,7 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 ## v0+70 · four corners; four places (H152–H153)
 - [H152 — Four Corners](../docs/h152-four-corners.html) · R1, R2, R2' DEAD
 - [H153 — Four Places](../docs/h153-four-places.html) · re-reading, no runs
+
+## v0+71 · four rulers; the band (H154–H155)
+- [H154 — Four Rulers on One Run](../docs/h154-four-rulers.html) · S1 LIT; S2 DEAD
+- [H155 — The Band](../docs/h155-the-band.html) · re-reading, no runs; S3 LIT

@@ -1179,3 +1179,28 @@ SCOREBOARD v0+70  caught by a control: R1, R2, R2' DEAD by their rules; Q3 as th
                   caught by a person (me): that the drawer listed shifted runs as plain matches; that the R1 result
                   called for a dated forecast before R2 was read
 CANNOT SEE        how much of the 0.15 spread is the analyser alone: every run so far used one analyser centre
+
+==== v0+71 · 2026-12-24 · four rulers; the band (H154-H155) ===================================================
+TRACK predictions S1, S2, S3 pushed before the runs (9472dc8); drawer: 160 six matches, 161 two (options shown)
+TRACK options     X_SHIFT / Y_SHIFT (one direction), ANA_MULTI (extra analysers on the same vorticity, keys Rc_c<i>);
+                  smoke test 48^3: the default centre as an extra analyser matches the main one exactly, x and y
+                  half-cell centres match each other (the mirror), shifted centres differ by up to 0.35 cells
+TRACK rulers      even 160 as built, four centres ~~> 16.3851 / 16.3071 / 16.3071 / 16.3355, span 0.078 ~~> S1 LIT.
+                  Centre (0.5,0.5) reproduces v0+69's ANA_SHIFT run bit for bit. Sealed control (h147 16.3854) DEAD by
+                  0.0003 [x]: h147 sampled every 25 steps, the rerun every 50 (the fit sees other points)
+TRACK placement   even (0,0) (0.5,0)x2 (0.5,0.5): 16.3854 16.3212 16.2553 ~~> mean 16.3208; odd 16.2656 16.2055x2
+                  16.1543 ~~> mean 16.2077; apart 0.113 ~~> S2 DEAD [x]. Moving the ring also moves it against the
+                  analyser. Sorted by that offset (19 readings): centred 16.336 / 16.405; one cell off in x 16.238 /
+                  16.234; one cell off in both 16.255 / 16.154. AMBER: the offset carries most of the spread
+TRACK band        [recommendation 4] v71_widen.py: 13 level bets since v0+66 with +-0.075 ~~> LIT to can't tell: K1,
+                  K2, P1a, P1b, Q1; still DEAD: P2, R2'; the rest can't tell. Steps left out (shared placement, AMBER)
+TRACK ledger      sweep run 51651834289 (after the oscilloscope fix) ~~> oscilloscope clean in 3 passes ~~> S3 LIT;
+                  caught etched once (a lone empty column read as an eighth cut) [x] ~~> a cut needs 2 empty columns
+                  (the mask clears 2 whole columns at a real cut); reverse control: a 1-px empty column must not cut
+                  (fails under the old rule, passes now). Merged (#42). Picture 129 Roman mosaic
+TRACK note        the session worker restarted once during run C; the queue carried on
+SCOREBOARD v0+71  caught by a control: S1 LIT, S2 DEAD, the h147 control DEAD by its rule; S3 LIT and the etched
+                  flake by the weekly sweep (built v0+70); the bitwise reproduction by the extra-centre control
+                  caught by a person (me): why the control missed (sampling cadence); that ring placement and analyser
+                  offset are tied, so S2's average was not the clean test it looked like
+CANNOT SEE        a reading with the analyser on the ring's measured axis and radius binned by fraction; none exists yet
