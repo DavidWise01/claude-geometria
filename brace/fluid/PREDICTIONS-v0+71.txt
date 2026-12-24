@@ -1,0 +1,19 @@
+v0+71 · 2026-12-24 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586) read through v66_rulers.fit on four places. Launches through tools/launch.py --wait.
+New options (default off): X_SHIFT / Y_SHIFT move the rings' axis in one direction only; ANA_MULTI adds analysers at
+other centres reading the same vorticity each step (keys Rc_c<i>, shape_c<i>, ...). Smoke test (48^3, 400 steps):
+an extra analyser at the default centre gives the main analyser's radii and shapes exactly; centres (0.5,0) and (0,0.5)
+give identical radii (the x-y mirror), and every shifted centre differs from the main one (up to 0.35 cells).
+Every run below carries ANA_MULTI='0,0;0.5,0;0,0.5;0.5,0.5' (centre 0 = the default, a control).
+
+S1  Analyser share: on the even 160 box as built (ring at a node; h147's setup rerun), the four analyser centres'
+    fitted readings span at least 0.05.
+S2  Placement average: with the default analyser, the mean over the four ring placements (0 and 0.5 cell in x and y;
+    (0.5,0) and (0,0.5) are mirror images, so one run serves both) puts the even 160 box and the odd 161 box within
+    0.03 of each other. Even: h147 (0,0) 16.3854, h154 ringonly (0.5,0.5) 16.2553, new X_SHIFT run (0.5,0) twice.
+    Odd: h150 (0,0) 16.2656, new XY_SHIFT run (0.5,0.5), new X_SHIFT run (0.5,0) twice.
+S3  Gallery: the hand-started weekly sweep (run 51651834289, on main after the oscilloscope fix) shows no oscilloscope
+    failure in its 3 passes.
+Control: the rerun of h147 must reproduce 16.3854 (the solver is deterministic).
+drawer 160 25 5 43.75 ~~> MATCH h109-blind-160-gap-43.75  steps 7800  (plain); MATCH h140-blind-160-gap-43.75-s25  steps 4600  (options: Z_SHIFT=?); MATCH h147-r25-160-gap-43.75-fresh  steps 4600  (plain); MATCH h149-r25-160-gap-43.75-nyq0  steps 4600  (options: NYQ0=1); MATCH h152-r25-160-gap-43.75-anacentre  steps 4600  (options: ANA_SHIFT=0.5); MATCH h152-r25-160-gap-43.75-oddgeom  steps 4600  (options: XY_SHIFT=0.5, ANA_SHIFT=0.5); MATCH h154-r25-160-gap-43.75-ringonly  steps 4600  (options: XY_SHIFT=0.5)
+drawer 161 25 5 43.75 ~~> MATCH h150-r25-161-gap-43.75  steps 4600  (plain); MATCH h154-r25-161-gap-43.75-anacentre  steps 4600  (options: ANA_SHIFT=0.5)
