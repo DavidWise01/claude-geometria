@@ -794,4 +794,14 @@ theorem analyser_halfway : 16295 < 16336 ∧ 16336 < 16385 := by decide
 /-- H151 · Q3 DEAD (four places): the 154-box step at gap 18.25, 169764 − 163206 = 6558, lies above 6250 + 300 -/
 theorem fork_1825_past_the_bar : 6250 + 300 < 169764 - 163206 := by decide
 
+/-! ## v0+70 — four corners; four places (H152–H153), readings in 1e-4 -/
+/-- H152 · R1 DEAD: the ring moved alone (16.2553) lies over 0.02 below 16.344 -/
+theorem ringonly_low : 162553 + 200 < 163440 := by decide
+/-- H152 · the four corners do not add: (as built − analyser) + (as built − ring) exceeds (as built − both) by over 0.02 -/
+theorem halves_do_not_add : (163854 - 163355) + (163854 - 162553) > (163854 - 162945) + 200 := by decide
+/-- H152 · R2 and R2′ DEAD: the odd box with the analyser on the axis (16.4051) lies above 16.315 + 0.02, and so above 16.221 + 0.02 -/
+theorem odd_analyser_climbs : 163150 + 200 < 164051 ∧ 162210 + 200 < 164051 := by decide
+/-- H152 · six placements of one ring span over 0.14 -/
+theorem placement_spread : 164051 - 162553 > 1400 := by decide
+
 end Torus

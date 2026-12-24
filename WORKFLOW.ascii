@@ -1157,3 +1157,25 @@ SCOREBOARD v0+69  caught by a control: Q1 LIT, Q2 and Q3 DEAD by their rules; th
                   and knotwork by the sweep (a control built this turn, before CI)
                   caught by a person (me): that 0.655 sat on the bar's edge and needed the fourth place
 CANNOT SEE        whether the ring's half and the analyser's half add (the fourth corner, ring shifted alone, not run)
+
+==== v0+70 · 2026-12-24 · four corners; four places (H152-H153) ===============================================
+TRACK predictions R1, R2 pushed before the runs (135cf8c); drawer: 160 matched six runs (options now shown), 161 h150
+TRACK drawer      [nobody asked] runs record the options they ran under (out['options']); the drawer prints them and,
+                  for earlier runs, reads them from the name. Before this the v0+69 shifted runs showed as plain matches
+TRACK corners     even 160, ring alone off node ~~> 16.2553 (no-cut 16.2462) ~~> R1 DEAD [x]: the halves miss adding by
+                  0.089. Addendum v0+70b (7452d16, pushed at R2 step 1000, R2 unread): a two-term fit to the four corners
+                  predicts R2 drops to 16.221
+TRACK odd         odd 161, analyser alone onto the axis ~~> 16.4051 (no-cut 16.4009), a climb of 0.140 where the same move
+                  dropped the even box 0.050 ~~> R2 DEAD [x] and R2' DEAD [x]: both directions bet, both wrong
+TRACK spread      six placements of one ring read 16.255 to 16.405 (0.15), wider than every sealed bar since v0+66.
+                  AMBER: the analyser's lattice radial bins against the ring's core. Not additive, not parity alone
+TRACK four places [recommendation 3] v66_rulers.fit gains places= (default 3: earlier scripts unchanged); v70_rejudge.py
+                  re-reads 14 sealed bets (v0+66..69) on four places: only Q3 within 0.002 of its edge, only Q3's stamp
+                  depends on it; the next nearest is J2 at 0.007. Before v0+66 (v57_fit, basin detector): not covered
+TRACK ledger      weekly flake sweep (.github/workflows/sweep.yml: 6 shards x 3 passes, Sundays and on demand);
+                  tools/sweep_summary.py names FLAKE / BROKEN with two known-bads (a one-pass failure; a killed job with
+                  no summary line), self-test on every push. Picture 128 Delft tiles (reader, test, known-bad)
+SCOREBOARD v0+70  caught by a control: R1, R2, R2' DEAD by their rules; Q3 as the only edge case by the re-reading
+                  caught by a person (me): that the drawer listed shifted runs as plain matches; that the R1 result
+                  called for a dated forecast before R2 was read
+CANNOT SEE        how much of the 0.15 spread is the analyser alone: every run so far used one analyser centre

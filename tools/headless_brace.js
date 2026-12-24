@@ -2,7 +2,7 @@
 // identity as expected) and its planted bad value must break at least one claim.
 const {JSDOM,VirtualConsole}=require(require('path').join(process.cwd(),'node_modules','jsdom')),fs=require('fs'),path=require('path');
 let fails=0;const ok=(c,m)=>{console.log((c?'  PASS ':'  FAIL ')+m);if(!c)fails++;};
-const files=fs.readdirSync('docs').filter(f=>/^h\d\d\d-.*\.html$/.test(f)).sort();ok(files.length===151,'one hundred and fifty-one instruments (H001–H151): '+files.length);
+const files=fs.readdirSync('docs').filter(f=>/^h\d\d\d-.*\.html$/.test(f)).sort();ok(files.length===153,'one hundred and fifty-three instruments (H001–H153): '+files.length);
 // v0+63: each page is checked inside its own try, so a page whose script does not parse (no runAll, no plantBad) is
 // reported by name with its first script error, and the remaining pages are still checked. Before, one broken page
 // (H137's escaped quote, v0+62) stopped the whole run with a stack trace.

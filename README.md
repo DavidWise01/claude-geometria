@@ -724,3 +724,12 @@ An even box given an odd box's geometry (ring axis and analyser both shifted hal
 options, default off) reads 16.295, the odd level (Q1 LIT). Moving only the analyser onto the ring's axis reads
 16.336, halfway (Q2 DEAD, sealed to stay at 16.385): the analyser's placement carries part of the parity shift. At gap
 18.25 the wider box puts the step at 0.6558, 0.0008 outside 0.625 ± 0.03 (Q3 DEAD), and lowers both cores: the fork's box effect has begun, small. Gallery: a 3-pass flake sweep; riso's reader withdrawn, knotwork's known-bad spread out.
+
+## v0+70 — four corners; four places (H152–H153)
+
+[H152](docs/h152-four-corners.html) · [H153](docs/h153-four-places.html).
+The even 160 box with only the ring moved half a cell reads 16.255, not the 16.344 that adding the two halves gives
+(R1 DEAD). The odd 161 box with only the analyser moved onto the axis climbs to 16.405, above every even box (R2 DEAD;
+an addendum pushed mid-run that predicted a drop, R2', DEAD too). Six placements of one ring read 16.255 to 16.405.
+Re-reading every sealed bet since v0+66 on four places: only v0+69's Q3 sat on its edge. Runs now record their options;
+the drawer shows them. Gallery: a weekly 3-pass flake sweep in CI.
