@@ -1,0 +1,16 @@
+v0+67 · 2026-12-23/24 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586). Radii in radius-20 (128^3) cells (radius R scaled by 20/R). Launches through
+tools/launch.py --wait. Today's code: rings_run.py as of v0+66 (records Rc_w2 / shape_w2). Drawer lookups below.
+
+K1  h109's setup rerun fresh (160^3, radius 25, core 5, gap 43.75, sampled every 25 like h109; no maps; 4600 steps,
+    past onset): fitted onset within 0.02 of h109's 16.385.
+K2  h135's setup rerun fresh (154^3, radius 24, core 4.8, gap 42, every 50, 3800 steps): within 0.02 of 16.386
+    (19.663 / 1.2).
+    (If both come back low, near 16.276, the high level is something in how the old runs were made, not the flow.)
+N1  The no-cut ruler (Rc_w2, shape_w2, same fit) on the four wide runs that record it (h145 x2, the two reruns) agrees
+    within 0.02 across all four: max minus min <= 0.02. (If the switch is in the half-peak cut, it vanishes here.)
+F1  Gap 18.5 (d0 37) in the 154 box: core 5 minus core 4 within 0.03 of the 128 box's 0.527 (16.448, 16.975).
+drawer 160 25 5 43.75 ~~> MATCH h109-blind-160-gap-43.75  steps 7800; MATCH h140-blind-160-gap-43.75-s25  steps 4600  (moved: Z_SHIFT)
+drawer 154 24 4.8 42 ~~> MATCH h135-r24s-154-gap-42  steps 3800
+drawer 154 20 4 37 ~~> drawer: empty
+drawer 154 20 5 37 ~~> drawer: empty
