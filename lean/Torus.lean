@@ -814,4 +814,14 @@ theorem control_off_by_three : 163854 - 163851 = 3 := by decide
 /-- H155 · P2 stays DEAD under the ±0.075 band: its miss, less 0.075, still exceeds the 0.03 bar -/
 theorem p2_survives_band : 1091 > 750 + 300 := by decide
 
+/-! ## v0+72 — centring; the steps move too (H156–H157), readings in 1e-4 -/
+/-- H156 · T1 DEAD: centred alone, odd (16.4051) lies over 0.03 above even (16.3355) -/
+theorem centred_alone_apart : 163355 + 300 < 164051 := by decide
+/-- H156 · T2 DEAD: fractional bins, four fixed centres on the even run, span 0.02 or more -/
+theorem frac_span_even : 163147 - 162791 ≥ 200 := by decide
+/-- H156 · not sealed: centred and fractional, even (16.3147) and odd (16.3018) within 0.03 -/
+theorem centred_frac_close : 163147 - 163018 ≤ 300 := by decide
+/-- H157 · T3 DEAD: the step from four fixed rounded centres spans 0.02 or more -/
+theorem steps_move : 6180 - 5268 ≥ 200 := by decide
+
 end Torus

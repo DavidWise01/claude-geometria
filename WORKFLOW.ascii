@@ -1204,3 +1204,27 @@ SCOREBOARD v0+71  caught by a control: S1 LIT, S2 DEAD, the h147 control DEAD by
                   caught by a person (me): why the control missed (sampling cadence); that ring placement and analyser
                   offset are tied, so S2's average was not the clean test it looked like
 CANNOT SEE        a reading with the analyser on the ring's measured axis and radius binned by fraction; none exists yet
+
+==== v0+72 · 2026-12-24 · centring; the steps move too (H156-H157) ============================================
+TRACK predictions T1, T2, T3 pushed before the runs (25dfa93); drawer: 160, 161, 128 core 4 and core 5 all on file
+TRACK options     analyser 'auto' (centred each step on the vorticity-magnitude centroid in x, y) and 'cic' (radius split
+                  between floor r and floor r+1); smoke test: a ring placed at (24,24) found there; KNOWN-BAD: one placed
+                  at (24.75,24.5) found at (24.75,24.5). Extra analysers only; the main analyser is unchanged
+TRACK centring    centred, rounded: even 16.3355, odd 16.4051 ~~> T1 DEAD [x]. The measured axis is exactly the placed
+                  one, so this IS v0+69/70's ANA_SHIFT=0.5 and repeats h152/h154 to the digit: knowable at sealing from
+                  the drawer's own lines. My miss, recorded on H156
+TRACK bins        fractional bins, four fixed centres: even span 0.0356 (rounded 0.078) ~~> T2 DEAD [x]; odd 0.0495
+                  (rounded 0.1395). Centred AND fractional (not sealed): even 16.3147, odd 16.3018, 0.0129 apart
+                  ~~> AMBER lead: the first reading of this ring with even and odd inside 0.03
+TRACK steps       128 box gap 18.5, four fixed rounded centres: 0.5268 0.5608 0.5608 0.6180, span 0.0912 ~~> T3 DEAD [x];
+                  core 4 moves 0.0985, core 5 0.0154: the thin core carries the error. Fractional: span 0.0266.
+                  v0+67's sealed F1 step (0.527) is the lowest of the ten readings
+TRACK band notes  [recommendation 4] brace/tools/bandnote.py: a dated "v0+72 appended: the placement band" block before
+                  the nav on h144, h146, h148, h150, h152 (from h155-v71-widen.json); declared in docs/APPENDED.txt; each
+                  page checked to equal main with the note removed; the frozen-page guard passes
+TRACK controls    all four runs reproduce h155, h150, h124 (core 4 and 5) bit for bit; extra default centre = main
+TRACK note        the session worker restarted twice during the runs; the queue carried on
+SCOREBOARD v0+72  caught by a control: T1, T2, T3 DEAD by their rules; the auto known-bad; four bitwise reproductions
+                  caught by a person (me): that T1 was already answered by runs on file (late: after the runs); that
+                  the v0+71 band wrongly assumed the steps cancel
+CANNOT SEE        whether centred + fractional holds at another ring size or gap: one ring, found after the runs

@@ -92,5 +92,6 @@ for idx,p in enumerate(P):
 <div class="orn">Ornament, declared: background numeral, gold rules, tube thickness and colours of drawn tori, bar shading. Every count, position and curve is measured.</div>
 <div class="nav"><a href="{prev}">← previous</a><a href="index.html">index</a><a href="{nxt}">next →</a></div>
 </div><script>{js}</script></body></html>'''
+    import sys; sys.path.insert(0,HERE); import bandnote; html=html.replace('<div class="nav">',bandnote.note(p['n'])+'<div class="nav">',1)   # v0+72: appended band note (declared in docs/APPENDED.txt)
     open(os.path.join(ROOT,'docs',slug(p)),'w').write(html); start+=len(p['ids'])
 print('built H152-H153; identities I578-I%03d'%(start-1))
