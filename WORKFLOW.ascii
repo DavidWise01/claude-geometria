@@ -1136,3 +1136,24 @@ SCOREBOARD v0+68  caught by a control: P1a, P1b, P3 LIT and P2 DEAD by their rul
                   check before any run; the picture's colour misread by its own test
                   caught by a person (me): the parity hypothesis that P1 tested (from v0+67's table)
 CANNOT SEE        which lattice placement (the ring's axis or the analyser's centre) the parity acts through
+
+==== v0+69 · 2026-12-24 · half a pane; where the fork starts (H150-H151) =======================================
+TRACK predictions Q1, Q2, Q3 pushed before the runs (5d5d6bc); drawer: 160 matched h109/h140/h147/h149 (all high),
+                  154 gap 18.25 empty
+TRACK option      XY_SHIFT (both rings' axis off N/2 in x and y) and ANA_SHIFT (analyser centre), default off; first
+                  analyze.py edit left a dangling "s.X,s.Y=" [x], caught by the selftest before any run
+TRACK placement   even 160, axis and analyser both shifted 0.5 (odd geometry) ~~> 16.295 (no-cut 16.221, odd boxes
+                  16.218-16.222) ~~> Q1 LIT. Analyser alone onto the axis ~~> 16.336 (no-cut 16.262) ~~> Q2 DEAD [x]:
+                  the analyser's placement carries about half the shift (fitted), 72% (no-cut). Not only the ring
+TRACK fork        gap 18.25, 154 box ~~> 16.3206 / 16.9764, step 0.6558 vs 0.625 ~~> Q3 DEAD by 0.0008. The ruler's
+                  0.001 rounding gave 0.655, exactly on the edge, so v69.py judges this step on four places (recorded
+                  on H151). Both cores sit 0.07-0.10 below the 128 box; the box effect has begun at 18.25, small
+TRACK ledger      [nobody asked: the sweep was cut] flake sweep: every gallery test 3 times locally (a pass is ~44 min,
+                  10 would be ~7.4 h). Pass 1 clean; pass 2: riso read a car 6.8 px off ~~> four reworkings failed 3-7
+                  of 25 loads ~~> READER WITHDRAWN [x], reason in readers.json (shapes on the car's drum merge with
+                  it); pass 3: knotwork's known-bad passed once (0.958) ~~> spread to every other under pass, 40 loads
+                  0.469-0.500. Picture 127 stained glass (reader, test, known-bad)
+SCOREBOARD v0+69  caught by a control: Q1 LIT, Q2 and Q3 DEAD by their rules; the analyze.py slip by the selftest; riso
+                  and knotwork by the sweep (a control built this turn, before CI)
+                  caught by a person (me): that 0.655 sat on the bar's edge and needed the fourth place
+CANNOT SEE        whether the ring's half and the analyser's half add (the fourth corner, ring shifted alone, not run)

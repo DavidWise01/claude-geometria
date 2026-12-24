@@ -716,3 +716,11 @@ unless an appended block is declared.
 and 526 (64³ time scale) for gaps 8.5, 10 and 12, agreeing within the interpolation's 2.5-step error, measured by
 every-step runs. 64³ runs late by about 6 steps. The 96³ pass/merge line is between gaps 5.5 and 6 (64³: 7 and 8).
 Penetration is now read as the aftermath (appended to H050 and H070). Tombstones 137–138.
+
+## v0+69 — half a pane; where the fork starts (H150–H151)
+
+[H150](docs/h150-half-a-pane.html) · [H151](docs/h151-where-the-fork-starts.html).
+An even box given an odd box's geometry (ring axis and analyser both shifted half a cell; new XY_SHIFT and ANA_SHIFT
+options, default off) reads 16.295, the odd level (Q1 LIT). Moving only the analyser onto the ring's axis reads
+16.336, halfway (Q2 DEAD, sealed to stay at 16.385): the analyser's placement carries part of the parity shift. At gap
+18.25 the wider box puts the step at 0.6558, 0.0008 outside 0.625 ± 0.03 (Q3 DEAD), and lowers both cores: the fork's box effect has begun, small. Gallery: a 3-pass flake sweep; riso's reader withdrawn, knotwork's known-bad spread out.
