@@ -1,0 +1,13 @@
+v0+70b · 2026-12-24 · an addendum, written and pushed after R1 finished and before R2 finished (R2 was already
+running; nothing of R2 had been read). R2's sealed bet in PREDICTIONS-v0+70.txt stands and is judged as sealed.
+
+R1 read 16.2553 (fitted, four places; no-cut 16.2462): DEAD against 16.344 +- 0.02. The halves do not add (off by 0.089).
+Even 160 box, four corners (fitted): as built 16.3854 | analyser onto axis 16.3355 | ring off node 16.2553 | both 16.2945.
+A two-term reading of the four (AMBER, fitted to the four, so it predicts nothing about them):
+  reading = 16.385 - 0.090 x [ring axis between nodes] - 0.045 x [analyser centre an INTEGER number of cells from the
+  ring's axis (0 or 1), not half a cell].
+  Check: as built (node, half) 16.385; analyser onto axis (node, integer) 16.340 vs 16.336; ring off node (between,
+  integer: 1 cell) 16.250 vs 16.255; both (between, half) 16.295 vs 16.295.
+R2' Under that reading, the odd 161 box with the analyser moved onto the axis (between nodes, integer offset 0) DROPS by
+    about 0.045 from its 16.266, to within 0.02 of 16.221. This contradicts the sealed R2 (a climb to 16.315); at most
+    one of them can hold.

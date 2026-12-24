@@ -325,3 +325,7 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 ## v0+69 · half a pane; where the fork starts (H150–H151)
 - [H150 — Half a Pane](../docs/h150-half-a-pane.html) · Q1 LIT; Q2 DEAD
 - [H151 — Gap 18.25 in the Wide Box](../docs/h151-where-the-fork-starts.html) · Q3 DEAD
+
+## v0+70 · four corners; four places (H152–H153)
+- [H152 — Four Corners](../docs/h152-four-corners.html) · R1, R2, R2' DEAD
+- [H153 — Four Places](../docs/h153-four-places.html) · re-reading, no runs

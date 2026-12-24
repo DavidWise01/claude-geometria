@@ -1,0 +1,16 @@
+v0+70 · 2026-12-24 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586), read through v66_rulers.fit; these two are judged on four places (new places= argument,
+default 3 so every earlier script reads as before). Radii in radius-20 cells. Launches through tools/launch.py --wait.
+Geometry (both box parities): the analyser's centre sits half a cell below the ring's axis in x and y. Even box: axis
+on a node. Odd box: axis between nodes. v0+69: even 160 as built 16.385; ring and analyser both shifted 0.5: 16.295;
+analyser alone onto the axis: 16.336. Odd 161 as built: 16.266.
+New this turn: a run records the options it ran under (out['options']); the drawer prints them, and for runs before
+v0+70 reads them from the run's name.
+
+R1  The fourth corner: the even 160 box with XY_SHIFT=0.5 only (the ring's axis between nodes, the analyser left at
+    N/2-0.5, now exactly on the axis). If the ring's half and the analyser's half add: 16.385 - (16.385-16.295) +
+    (16.385-16.336) = 16.344, and it reads within 0.02 of 16.344.
+R2  The odd box the other way: the odd 161 box with ANA_SHIFT=0.5 (the analyser moved onto the ring's axis, between
+    nodes). It climbs by the even box's analyser half (0.049) and reads within 0.02 of 16.315.
+drawer 160 25 5 43.75 ~~> MATCH h109-blind-160-gap-43.75  steps 7800  (plain); MATCH h140-blind-160-gap-43.75-s25  steps 4600  (options: Z_SHIFT=?); MATCH h147-r25-160-gap-43.75-fresh  steps 4600  (plain); MATCH h149-r25-160-gap-43.75-nyq0  steps 4600  (options: NYQ0=1); MATCH h152-r25-160-gap-43.75-anacentre  steps 4600  (options: ANA_SHIFT=0.5); MATCH h152-r25-160-gap-43.75-oddgeom  steps 4600  (options: XY_SHIFT=0.5, ANA_SHIFT=0.5)
+drawer 161 25 5 43.75 ~~> MATCH h150-r25-161-gap-43.75  steps 4600  (plain)

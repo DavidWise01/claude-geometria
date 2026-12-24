@@ -15,7 +15,14 @@ def find(N,R,a,d0,tau=0.515,G2=1.0):
         if not isinstance(d,dict) or 'N' not in d: continue
         try:
             if d['N']==N and abs(d['R']-R)<1e-9 and abs(d['a']-a)<1e-9 and abs(d['d0']-d0)<1e-9 and abs(d.get('tau',0)-tau)<1e-9 and abs(d.get('G2',1.0)-G2)<1e-9:
-                n=os.path.basename(f)[:-5]; out.append((n,d.get('steps'),'shift' in n or '-s1' in n or '-s2' in n or '-s5' in n))
+                n=os.path.basename(f)[:-5]; o=d.get('options') or {}
+                # v0+70: options recorded by the run (v0+70 on) or, for earlier runs, read from the name (v0+69's -oddgeom / -anacentre, Z_SHIFT's -s25 etc, -nyq0)
+                if not o:
+                    if n.endswith('-oddgeom'): o={'XY_SHIFT':'0.5','ANA_SHIFT':'0.5'}
+                    elif n.endswith('-anacentre'): o={'ANA_SHIFT':'0.5'}
+                    elif n.endswith('-nyq0'): o={'NYQ0':'1'}
+                    elif 'shift' in n or '-s1' in n or '-s2' in n or '-s5' in n: o={'Z_SHIFT':'?'}
+                out.append((n,d.get('steps'),o))
         except (KeyError,TypeError): continue
     return out
 if __name__=='__main__':
@@ -27,7 +34,7 @@ if __name__=='__main__':
     args=sys.argv[1:]; seal=None
     if '--seal' in args: i=args.index('--seal'); seal=args[i+1]; args=args[:i]+args[i+2:]
     a=[float(x) for x in args]; N=int(a[0]); hits=find(N,*a[1:])
-    lines=[f"MATCH {n}  steps {st}{'  (moved: Z_SHIFT)' if sh else ''}" for n,st,sh in hits] or ['drawer: empty']
+    lines=[f"MATCH {n}  steps {st}{('  (options: '+', '.join(f'{k}={v}' for k,v in sh.items())+')') if sh else '  (plain)'}" for n,st,sh in hits] or ['drawer: empty']
     for l in lines: print(l)
     if seal:
         with open(seal,'a') as fh: fh.write(f"drawer {' '.join(args)} ~~> "+'; '.join(lines)+'\n')
