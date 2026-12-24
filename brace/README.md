@@ -182,6 +182,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+66 · two levels; the step at twenty-one (H144–H145)
+- [H144 — The Jitter Has Two Levels](../docs/h144-two-levels.html) · J1, J2 DEAD; A1 AMBER
+- [H145 — Gap 21 in a Wider Box](../docs/h145-the-step-at-twenty-one.html) · G1 LIT
+
 ## v0+65 · the last suspect; the step at nineteen (H142–H143)
 - [H142 — The Last Suspect: Resolution Jitter](../docs/h142-the-last-suspect.html) · S1, S2 LIT
 - [H143 — Gap 19 in a Wider Box](../docs/h143-the-step-at-nineteen.html) · S3 LIT

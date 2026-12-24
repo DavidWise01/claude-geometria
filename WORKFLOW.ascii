@@ -1067,3 +1067,27 @@ SCOREBOARD v0+65  caught by a control: S1, S2, S3 LIT by their rules; the guard 
                   etched and atomic first versions by their own repeated loads
                   caught by a person (me): that the 0.20 vs 0.10 is a resolution jitter, read off the two series
 CANNOT SEE        how big the resolution jitter is at one resolution (no repeats), or what in the analysis makes it
+
+==== v0+66 · 2026-12-23/24 · two levels; the step at twenty-one (H144-H145) =====================================
+TRACK predictions J1, J2, G1, A1 pushed before the runs and before the re-read (fcdb80e); drawer: all empty
+TRACK analyser    rings_run now also records Rc_w2 and shape_w2 (no cut: swirl-squared weights over the whole half
+                  plane); existing outputs unchanged; tested on a 32^3 run before any launch
+TRACK rulers      A1: window 1.6-2.4 / 1.8-2.2 / crossing 1.8 ~~> jitter 0.103 / 0.103 / 0.132 (all >= 0.08);
+                  crossing 2.2 unreadable (three runs end first) ~~> A1 AMBER (3 of 4). Not the ruler's own choices
+TRACK half steps  157 (24.5 cells a radius) ~~> 16.279, J1 DEAD [x]; 163 (25.5) ~~> 16.273, J2 DEAD [x]. The five wide
+                  readings are TWO LEVELS: 16.385 (24, 25: h135, h109, the two oldest) and 16.276 (24.5, 25.5, 26)
+                  (AMBER). No-cut ruler: 16.215 / 16.222 at 24.5 / 25.5
+TRACK step        gap 21 in the 154 box ~~> 16.760 / 17.124, step 0.364 vs 0.365 ~~> G1 LIT; box-free at gaps 18,
+                  19, 21. No-cut ruler reads that step 0.524: the box leaves the step alone under both rulers, its
+                  SIZE is the ruler's
+TRACK guard       prints a refusal only when it changes (v0+65's 30-s spam); the container restarted once and the
+                  queue began again from its first run (~25 min lost); the session worker restarted twice
+TRACK ledger      readers for op-art (own equal-proper-distance grid; 83-98% of near-sheet squares match, a
+                  plain-radius grid 55-59%; first bound 90% failed good loads [x]), art deco finer (notch widths
+                  halve exactly; period version could not see the outer arch's period in its strip [x]), repousse
+                  (template-matched turns, read ~4 degrees low; last band widened 150 to 155); picture 124 mezzotint
+SCOREBOARD v0+66  caught by a control: J1, J2 DEAD and G1 LIT by their rules; A1 scored AMBER by its own rule (a
+                  variant unreadable); the op-art and art deco first versions by their own loads
+                  caught by a person (me): the two-level pattern in the five readings
+                  caught by a control BEFORE commit: a duplicate Lean name (a primed copy) refused by the hook [x]
+CANNOT SEE        what the two oldest runs share that puts them 0.11 higher

@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+66 — two levels; the step at twenty-one (H144–H145)
+
+[H144](docs/h144-two-levels.html) · [H145](docs/h145-the-step-at-twenty-one.html).
+Half-step resolutions in the wide box: 24.5 reads 16.279, 25.5 reads 16.273 (J1, J2 DEAD). The five wide readings sit on
+two levels, 16.385 (24, 25: the two oldest runs) and 16.276 (24.5, 25.5, 26): not scatter (AMBER). Varying the fitted
+ruler's window and crossing level leaves the jitter (A1 AMBER: 3 of 4 variants readable). The analyser now also records a
+no-cut radius and shape. Gap 21 in the 154 box: step 0.364 vs 0.365 (G1 LIT): the step is box-free at three gaps.
+
 ## v0+65 — the last suspect; the step at nineteen (H142–H143)
 
 [H142](docs/h142-the-last-suspect.html) · [H143](docs/h143-the-step-at-nineteen.html).
