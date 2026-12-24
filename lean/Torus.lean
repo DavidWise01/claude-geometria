@@ -784,4 +784,14 @@ theorem nyquist_not_it : 16276 + 30 < 16385 := by decide
 /-- H149 · P3 LIT: the nudged fork step, 16.988 − 16.360 = 628, lies in 612 ± 30 -/
 theorem fork_nudged : 582 ≤ 16988 - 16360 ∧ 16988 - 16360 ≤ 642 := by decide
 
+/-! ## v0+69 — half a pane; where the fork starts (H150–H151) -/
+/-- H150 · Q1 LIT: the even 160 box in odd geometry (16.295) lies within 0.03 of the odd level 16.276 -/
+theorem oddgeom_reads_odd : 16295 - 16276 ≤ 30 ∧ 16295 + 80 < 16385 := by decide
+/-- H150 · Q2 DEAD: the analyser on the axis (16.336) is over 0.03 below 16.385 -/
+theorem analyser_moves_it : 16336 + 30 < 16385 := by decide
+/-- H150 · the analyser alone lands strictly between the even level and the odd geometry -/
+theorem analyser_halfway : 16295 < 16336 ∧ 16336 < 16385 := by decide
+/-- H151 · Q3 DEAD (four places): the 154-box step at gap 18.25, 169764 − 163206 = 6558, lies above 6250 + 300 -/
+theorem fork_1825_past_the_bar : 6250 + 300 < 169764 - 163206 := by decide
+
 end Torus

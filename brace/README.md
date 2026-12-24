@@ -321,3 +321,7 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H076 — The 96³ Line](../docs/h076-96-line.html) · 96³ merges through 5.5, crosses from 6 (tombstone 138)
 - [H077 — Crossings to the Step](../docs/h077-every-step-crossing.html) · every-step brackets inside the old ones; interpolation good to 2.5 steps
 - H050 and H070 carry an appended v0+1 block: penetration is the aftermath; crossing time converges
+
+## v0+69 · half a pane; where the fork starts (H150–H151)
+- [H150 — Half a Pane](../docs/h150-half-a-pane.html) · Q1 LIT; Q2 DEAD
+- [H151 — Gap 18.25 in the Wide Box](../docs/h151-where-the-fork-starts.html) · Q3 DEAD

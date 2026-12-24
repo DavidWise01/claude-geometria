@@ -1,0 +1,17 @@
+v0+69 · 2026-12-24 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586). Radii in radius-20 (128^3) cells (radius R scaled by 20/R). Launches through
+tools/launch.py --wait. Drawer lookups below. Levels: even boxes 16.385-16.386, odd 16.266-16.279.
+Geometry: even box, ring axis at N/2 (on a node), analyser centre N/2-0.5 (between nodes); odd box the reverse; the
+two sit half a cell apart either way. New options (default off): XY_SHIFT moves both rings' axis; ANA_SHIFT moves the
+analyser's centre.
+
+Q1  Lattice placement: the even 160 box (h109's setup) with XY_SHIFT=0.5 and ANA_SHIFT=0.5 (ring axis between nodes,
+    analyser centre on a node, still half a cell apart: an odd box's geometry in an even box) drops to the odd level,
+    within 0.03 of 16.276.
+Q2  Analyser centre: the even 160 box with ANA_SHIFT=0.5 only (the analyser centred exactly on the ring's axis) stays
+    within 0.03 of 16.385. (If it moves, the analyser's centre is part of the switch.)
+Q3  Where the fork's box effect starts: gap 18.25 (d0 36.5) in the 154 box: core 5 minus core 4 within 0.03 of the 128
+    box's 0.625 (16.420, 17.045).
+drawer 160 25 5 43.75 ~~> MATCH h109-blind-160-gap-43.75  steps 7800; MATCH h140-blind-160-gap-43.75-s25  steps 4600  (moved: Z_SHIFT); MATCH h147-r25-160-gap-43.75-fresh  steps 4600; MATCH h149-r25-160-gap-43.75-nyq0  steps 4600
+drawer 154 20 4 36.5 ~~> drawer: empty
+drawer 154 20 5 36.5 ~~> drawer: empty
