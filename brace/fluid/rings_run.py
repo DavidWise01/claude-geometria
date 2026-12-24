@@ -40,4 +40,7 @@ out={'name':name,'N':N,'R':R,'a':A,'Gamma':G,'d0':D,'tau':TAU,'nu':NU,'Re':G/NU,
   'first_single':next((int(t) for t,v in zip(ts,two) if not v),None),'balance_ratio_mean':float(ratio.mean()),'balance_ratio_min':float(ratio.min()),'balance_ratio_max':float(ratio.max()),
   'transfer_closure_max':float(max(Tsum)),'transfer_closure_median':float(np.median(Tsum)),'Pi_max':[float(max(r['Pi'])) for r in rows],'shell':[r['shell'] for r in rows][::PI_EVERY],'T':[r['T'] for r in rows][::PI_EVERY],'Pi':[r['Pi'] for r in rows][::PI_EVERY],'shell_t':ts[::PI_EVERY].tolist(),
   'energy':E.round(8).tolist(),'seconds':round(time.time()-t0,1)}
+# v0+70: a run records any non-default option it ran under, so the drawer can tell a shifted run from a plain one (runs before v0+70 carry none)
+opts={k:os.environ[k] for k in ('Z_SHIFT','XY_SHIFT','ANA_SHIFT','NYQ0') if os.environ.get(k,'0') not in ('','0')}
+if opts: out['options']=opts
 json.dump(out,open(os.path.join(EV,name+'.json'),'w')); print({k:v for k,v in out.items() if k in ('name','Re','umax','passes','two_fraction','first_single','balance_ratio_mean','transfer_closure_max','seconds')},flush=True)
