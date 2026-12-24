@@ -754,4 +754,14 @@ theorem jitter_over_shift : 5 * 10 < 16385 - 16275 := by decide
 /-- H143 · S3 LIT: the step at gap 19 in the 154 box, 16.977 − 16.436 = 541, lies in 528 ± 30 -/
 theorem step19_held : 498 ≤ 16977 - 16436 ∧ 16977 - 16436 ≤ 558 := by decide
 
+/-! ## v0+66 — two levels; the step at twenty-one (H144–H145) -/
+/-- H144 · J1 DEAD: 24.5 cells a radius (16.279) is over 0.05 from its neighbours' mean 16.3855 (in 0.5 thousandths) -/
+theorem half_step_245_low : 2 * 16279 + 100 < 32771 := by decide
+/-- H144 · J2 DEAD: 25.5 (16.273) is over 0.05 from 16.330 -/
+theorem half_step_255_low : 16273 + 50 < 16330 := by decide
+/-- H144 · two levels: 24 and 25 differ by 1; 24.5, 25.5 and 26 span 6; the levels sit over 100 apart -/
+theorem two_levels : 16386 - 16385 < 5 ∧ 16279 - 16273 < 10 ∧ 16385 - 16279 > 100 := by decide
+/-- H145 · G1 LIT: the gap-21 step in the 154 box, 17.124 − 16.760 = 364, lies in 365 ± 30 -/
+theorem step21_held : 335 ≤ 17124 - 16760 ∧ 17124 - 16760 ≤ 395 := by decide
+
 end Torus

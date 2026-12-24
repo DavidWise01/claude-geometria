@@ -36,8 +36,11 @@ def parse(line):
     return int(a[i[0]+2])
 def fits(N,others,lim=None):
     lim=lim or limit(); need=sum(est(n) for n in others)+est(N)+RESERVE; return need<=lim,need,lim
+_last=[None]
 def report(N,others):
-    ok,need,lim=fits(N,others); print(f"launch guard: new {N}^3 ~{est(N)/1e9:.2f} GB, running {others or 'none'} ~{sum(est(n) for n in others)/1e9:.2f} GB, reserve 1.00 GB: {need/1e9:.2f} of {lim/1e9:.2f} GB ~~> {'FITS' if ok else 'REFUSED'}"); return ok
+    ok,need,lim=fits(N,others); msg=f"launch guard: new {N}^3 ~{est(N)/1e9:.2f} GB, running {others or 'none'} ~{sum(est(n) for n in others)/1e9:.2f} GB, reserve 1.00 GB: {need/1e9:.2f} of {lim/1e9:.2f} GB ~~> {'FITS' if ok else 'REFUSED'}"
+    if msg!=_last[0]: print(msg,flush=True)   # v0+66: a waiting launch prints only when what it sees changes, not every 30 s
+    _last[0]=msg; return ok
 if __name__=='__main__':
     a=sys.argv[1:]
     if a[:1]==['--selftest']:
