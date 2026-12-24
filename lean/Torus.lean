@@ -774,4 +774,14 @@ theorem even_over_odd : 16279 + 80 < 16385 := by decide
 /-- H147 · F1 DEAD: the gap-18.5 step in the 154 box, 16.990 − 16.378 = 612, is over 0.03 from 527 -/
 theorem fork_moves : 527 + 30 < 16990 - 16378 := by decide
 
+/-! ## v0+68 — parity is the switch; the fork holds still (H148–H149) -/
+/-- H148 · P1a LIT: radius 24.5 in the even 158 box (16.386) within 0.03 of 16.385; it stood at 16.279 in the odd 157 -/
+theorem even158_high : 16386 - 16385 ≤ 30 ∧ 16279 + 80 < 16386 := by decide
+/-- H148 · P1b LIT: radius 25 in the odd 161 box (16.266) within 0.03 of 16.276; it stands at 16.385 in the even 160 -/
+theorem odd161_low : 16276 - 16266 ≤ 30 ∧ 16266 + 80 < 16385 := by decide
+/-- H148 · P2 DEAD: the Nyquist-zeroed even box (16.385) is over 0.03 above the odd level 16.276 -/
+theorem nyquist_not_it : 16276 + 30 < 16385 := by decide
+/-- H149 · P3 LIT: the nudged fork step, 16.988 − 16.360 = 628, lies in 612 ± 30 -/
+theorem fork_nudged : 582 ≤ 16988 - 16360 ∧ 16988 - 16360 ≤ 642 := by decide
+
 end Torus

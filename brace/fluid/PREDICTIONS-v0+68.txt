@@ -1,0 +1,17 @@
+v0+68 · 2026-12-24 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586). Radii in radius-20 (128^3) cells (radius R scaled by 20/R). Launches through
+tools/launch.py --wait. Drawer lookups below. The levels so far: even boxes 16.385-16.386, odd 16.273-16.279.
+
+P1  Parity swapped at nearly the same resolution: radius 24.5 (core 4.9, gap 42.875) in an EVEN 158 box (6.45 radii)
+    reads high, within 0.03 of 16.385; radius 25 (core 5, gap 43.75) in an ODD 161 box (6.44 radii) reads low, within
+    0.03 of 16.276. (P1a and P1b are scored separately.)
+P2  The Nyquist mechanism: the even 160 box (h109's setup) rerun with NYQ0=1 (the first derivative at the Nyquist
+    wavenumber zeroed in the velocity setup and in the analyser; the Laplacian keeps it) drops to the odd level, within
+    0.03 of 16.276. (If it stays near 16.385, Nyquist is not the cause.)
+P3  The fork: gap 18.5 in the 154 box with both rings moved 0.25 cells: core 5 minus core 4 within 0.03 of h148's 0.612.
+    (If it moves too, the fork is sensitive to everything, not to the box in particular.)
+drawer 158 24.5 4.9 42.875 ~~> drawer: empty
+drawer 161 25 5 43.75 ~~> drawer: empty
+drawer 160 25 5 43.75 ~~> MATCH h109-blind-160-gap-43.75  steps 7800; MATCH h140-blind-160-gap-43.75-s25  steps 4600  (moved: Z_SHIFT); MATCH h147-r25-160-gap-43.75-fresh  steps 4600
+drawer 154 20 4 37 ~~> MATCH h148-core4-154-gap-37  steps 3000
+drawer 154 20 5 37 ~~> MATCH h148-core5-154-gap-37  steps 3000

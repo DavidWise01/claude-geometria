@@ -39,7 +39,10 @@ def detect(M,mode='basin',share=0.05):
 class Analyzer:
     def __init__(s,N,detector='basin'):
         s.detector=detector
-        s.N=N; k=np.fft.fftfreq(N)*2*np.pi; s.K=np.stack(np.meshgrid(k,k,k,indexing='ij')); K2=(s.K**2).sum(0)
+        s.N=N; k=np.fft.fftfreq(N)*2*np.pi
+        s.K=np.stack(np.meshgrid(k,k,k,indexing='ij')); K2=(s.K**2).sum(0)
+        if __import__('os').environ.get('NYQ0') and N%2==0:   # v0+68 option (default off): derivatives taken with the Nyquist
+            kd=k.copy(); kd[N//2]=0.0; s.K=np.stack(np.meshgrid(kd,kd,kd,indexing='ij'))   # wavenumber zeroed; shells keep it
         s.SH=np.rint(np.sqrt(K2)/(2*np.pi/N)).astype(int).ravel(); s.nsh=N//2
         x=np.arange(N)-N/2+0.5; s.X,s.Y=np.meshgrid(x,x,indexing='ij'); s.RR=np.sqrt(s.X**2+s.Y**2); s.RB=np.clip(np.rint(s.RR).astype(int),0,N//2).ravel()
         s.RC=np.bincount(s.RB,minlength=N//2+1)
