@@ -182,6 +182,10 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 - [H073 — Before They Meet](../docs/h073-before-they-meet.html) · 128³ and 160³ agree until the crossing; crossing time converges 370, 364, 362, 360 (tombstone 136)
 - [H074 — Which Eyes Saw It](../docs/h074-evidence-manifest.html) · DETECTOR.json and evidence.load refuse old-detector data where new eyes are needed
 
+## v0+68 · parity is the switch; the fork holds still (H148–H149)
+- [H148 — Swap the Parity, Swap the Level](../docs/h148-parity-is-the-switch.html) · P1a, P1b LIT; P2 DEAD
+- [H149 — The Fork, Nudged](../docs/h149-the-fork-holds-still.html) · P3 LIT
+
 ## v0+67 · even and odd; the fork moves (H146–H147)
 - [H146 — The Two Levels Follow the Box](../docs/h146-even-and-odd.html) · K1, K2 LIT; N1 DEAD
 - [H147 — At the Fork, the Box Moves the Step](../docs/h147-the-fork-moves.html) · F1 DEAD

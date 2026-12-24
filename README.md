@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+68 — parity is the switch; the fork holds still (H148–H149)
+
+[H148](docs/h148-parity-is-the-switch.html) · [H149](docs/h149-the-fork-holds-still.html).
+Swapping box parity at the same resolution flips the level: radius 24.5 reads 16.279 odd / 16.386 even, radius 25 reads
+16.385 even / 16.266 odd (P1a, P1b LIT). Zeroing the Nyquist derivative (new NYQ0 option, default off) leaves the even
+box at 16.385 (P2 DEAD): not the mechanism. At the fork, a quarter-cell nudge leaves the wider box's step at 0.628
+(vs 0.612, P3 LIT): the box effect there is real. Gallery: a long-path gate.
+
 ## v0+67 — even and odd; the fork moves (H146–H147)
 
 [H146](docs/h146-even-and-odd.html) · [H147](docs/h147-the-fork-moves.html).

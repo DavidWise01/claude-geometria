@@ -1114,3 +1114,25 @@ TRACK ledger      readers for knotwork (over/under read from ink outlines at 35-
 SCOREBOARD v0+67  caught by a control: K1, K2 LIT; N1, F1 DEAD by their rules; the fumage reader by its own loads
                   caught by a person (me): the box-parity pattern; that the drawer's h140 match already said "not age"
 CANNOT SEE        whether parity itself, or something that comes with it, sets the level
+
+==== v0+68 · 2026-12-24 · parity is the switch; the fork holds still (H148-H149) ================================
+TRACK predictions P1 (a, b), P2, P3 pushed before the runs (3daf827); drawer: 158/161 empty, 160 matched h109/h140/h147,
+                  the fork matched h148
+TRACK option      NYQ0=1 (default off): first derivative at the Nyquist wavenumber zeroed in lbm.velocity_from_vorticity
+                  and analyze.Analyzer; first version zeroed the Laplacian too and divided by zero [x], fixed before any
+                  run. On a 32^3 ring it changes the start velocity ~1e-17 and the reading not at all
+TRACK parity      radius 24.5: 157 odd 16.279 / 158 even 16.386 ~~> P1a LIT; radius 25: 160 even 16.385 / 161 odd
+                  16.266 ~~> P1b LIT. No-cut ruler agrees (16.361 / 16.218). BOX PARITY IS THE SWITCH (one-cell swaps)
+TRACK nyquist     even 160 with NYQ0 ~~> 16.385 (no-cut 16.366), identical to without ~~> P2 DEAD [x]: not the cause.
+                  Left: the ring axis on a node (even) or between nodes (odd), and the analyser's centre the other way
+TRACK fork        gap 18.5, 154 box, Z_SHIFT 0.25 ~~> 16.360 / 16.988, step 0.628 vs 0.612 ~~> P3 LIT: the fork's box
+                  effect is real (0.10 against a 0.016 nudge); 128 and 154 are both even, so not parity
+TRACK ledger      long-path gate: tools/long_paths.py counts every 2D path on 150 pages; tests/long_paths_test.py fails a
+                  5000+ point path under blur/filter; one long plain path (spirograph, 6001, multiplied: left whole,
+                  pieces would darken its overlaps); known-bad: the pre-v0+67 oscilloscope (fixture, 10000 under blur).
+                  Picture 126 chess problem diagram (its first reader took white pieces' outlines for black [x])
+TRACK note        the session worker restarted once during the fork runs; the queue carried on (no container restart)
+SCOREBOARD v0+68  caught by a control: P1a, P1b, P3 LIT and P2 DEAD by their rules; the NYQ0 divide-by-zero by its own
+                  check before any run; the picture's colour misread by its own test
+                  caught by a person (me): the parity hypothesis that P1 tested (from v0+67's table)
+CANNOT SEE        which lattice placement (the ring's axis or the analyser's centre) the parity acts through
