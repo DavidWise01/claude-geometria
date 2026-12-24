@@ -58,6 +58,10 @@ if __name__=='__main__':
     # started run is visible to the next launcher's ps.
     import fcntl
     wait=a[:1]==['--wait']; a=a[1:] if wait else a; N=int(a[1])
+    # v0+67: a run whose evidence already exists is not run again. The container has restarted mid-queue in five turns
+    # running; each time the queue began again from its first line and redid finished runs. Now it resumes.
+    ev=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','brace','evidence',a[0]+'.json')
+    if os.path.exists(ev): print(f'launch guard: {a[0]} already has evidence; skipped',flush=True); sys.exit(0)
     while True:
         lk=open('/tmp/rings-launch.lock','w'); fcntl.flock(lk,fcntl.LOCK_EX)
         if report(N,running()): break

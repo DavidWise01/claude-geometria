@@ -17,14 +17,15 @@ def fit(name,tc,L,R,lo,hi,c,key_r='Rc',key_s='shape'):
 SIX={'tight':[('h125-r24s-128-gap-42',1300,2.0,24),('h137-r25-133-gap-43.75',1135.65,2.5,25),('h143-r26-139-gap-45.5',1135.65,2.6,26)],
      'wide':[('h135-r24s-154-gap-42',1300,2.0,24),('h109-blind-160-gap-43.75',1135.65,2.5,25),('h143-r26-167-gap-45.5',1135.65,2.6,26)]}
 VAR={'default 1.7-2.3 @2.0':(1.7,2.3,2.0),'window 1.6-2.4 @2.0':(1.6,2.4,2.0),'window 1.8-2.2 @2.0':(1.8,2.2,2.0),'level 1.8 (1.5-2.1)':(1.5,2.1,1.8),'level 2.2 (1.9-2.5)':(1.9,2.5,2.2)}
-out={}
-for v,(lo,hi,c) in VAR.items():
-    rd={b:[fit(n,tc,L,R,lo,hi,c) for n,tc,L,R in rows] for b,rows in SIX.items()}
-    if any(x is None for b in rd.values() for x in b):
-        out[v]={'tight':rd['tight'],'wide':rd['wide'],'unreadable':[n for b,rows in SIX.items() for (n,*_),x in zip(rows,rd[b]) if x is None]}; print(v,out[v]); continue
-    jit=max(abs(x[i+1]-x[i]) for x in rd.values() for i in range(2)); push=[round(rd['tight'][i]-rd['wide'][i],3) for i in range(3)]
-    out[v]={'tight':rd['tight'],'wide':rd['wide'],'push':push,'jitter':round(jit,3)}; print(v,out[v])
-rd_=[v for v in VAR if not v.startswith('default') and 'jitter' in out[v]]
-out['A1_readable']=len(rd_); out['A1_holds_where_readable']=all(out[v]['jitter']>=0.08 for v in rd_)
-out['A1']='LIT' if len(rd_)==4 and out['A1_holds_where_readable'] else ('DEAD' if not out['A1_holds_where_readable'] else 'AMBER: holds on %d of 4; the rest unreadable'%len(rd_))
-print('A1',out['A1']); json.dump(out,open(os.path.join(EV,'h145-a1.json'),'w'))
+if __name__=='__main__':   # v0+67: importable without re-running the re-read (v67.py imports fit)
+    out={}
+    for v,(lo,hi,c) in VAR.items():
+        rd={b:[fit(n,tc,L,R,lo,hi,c) for n,tc,L,R in rows] for b,rows in SIX.items()}
+        if any(x is None for b in rd.values() for x in b):
+            out[v]={'tight':rd['tight'],'wide':rd['wide'],'unreadable':[n for b,rows in SIX.items() for (n,*_),x in zip(rows,rd[b]) if x is None]}; print(v,out[v]); continue
+        jit=max(abs(x[i+1]-x[i]) for x in rd.values() for i in range(2)); push=[round(rd['tight'][i]-rd['wide'][i],3) for i in range(3)]
+        out[v]={'tight':rd['tight'],'wide':rd['wide'],'push':push,'jitter':round(jit,3)}; print(v,out[v])
+    rd_=[v for v in VAR if not v.startswith('default') and 'jitter' in out[v]]
+    out['A1_readable']=len(rd_); out['A1_holds_where_readable']=all(out[v]['jitter']>=0.08 for v in rd_)
+    out['A1']='LIT' if len(rd_)==4 and out['A1_holds_where_readable'] else ('DEAD' if not out['A1_holds_where_readable'] else 'AMBER: holds on %d of 4; the rest unreadable'%len(rd_))
+    print('A1',out['A1']); json.dump(out,open(os.path.join(EV,'h145-a1.json'),'w'))
