@@ -448,6 +448,14 @@ penetration windows are retired (132). Gap 10 is still not converged across grid
 converges across four grids (370, 364, 362, 360)**: the first quantity here to survive three scale-ups. The grids
 disagree only after the crossing (136). Every evidence file is now labelled with the detector that made it.
 
+## v0+67 — even and odd; the fork moves (H146–H147)
+
+[H146](docs/h146-even-and-odd.html) · [H147](docs/h147-the-fork-moves.html).
+The two high runs, rerun fresh, read 16.385 and 16.386 again (K1, K2 LIT): not their age. The no-cut ruler splits the
+four new wide runs the same way, 16.36 vs 16.22 (N1 DEAD): not the half-peak cut. All five wide readings follow box
+parity, even boxes high and odd low (AMBER; a Nyquist-mode mechanism is proposed, untested). At gap 18.5, the fork, the
+wider box moves the step 0.527 to 0.612 (F1 DEAD): the shape is box-free away from the fork, not at it.
+
 ## v0+66 — two levels; the step at twenty-one (H144–H145)
 
 [H144](docs/h144-two-levels.html) · [H145](docs/h145-the-step-at-twenty-one.html).

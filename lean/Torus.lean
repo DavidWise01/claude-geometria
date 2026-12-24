@@ -764,4 +764,14 @@ theorem two_levels : 16386 - 16385 < 5 ∧ 16279 - 16273 < 10 ∧ 16385 - 16279 
 /-- H145 · G1 LIT: the gap-21 step in the 154 box, 17.124 − 16.760 = 364, lies in 365 ± 30 -/
 theorem step21_held : 335 ≤ 17124 - 16760 ∧ 17124 - 16760 ≤ 395 := by decide
 
+/-! ## v0+67 — even and odd; the fork moves (H146–H147) -/
+/-- H146 · K1, K2 LIT: the fresh reruns read 16.385 and 16.386, each within 0.02 of the old (thousandths) -/
+theorem fresh_reproduce : 16385 - 16385 ≤ 20 ∧ 16386 - 16386 ≤ 20 := by decide
+/-- H146 · N1 DEAD: the no-cut readings span 16.366 − 16.215 = 151, over 20 -/
+theorem nocut_splits : 20 < 16366 - 16215 := by decide
+/-- H146 · even boxes (lowest 16.385) stand over 0.08 above odd boxes (highest 16.279) -/
+theorem even_over_odd : 16279 + 80 < 16385 := by decide
+/-- H147 · F1 DEAD: the gap-18.5 step in the 154 box, 16.990 − 16.378 = 612, is over 0.03 from 527 -/
+theorem fork_moves : 527 + 30 < 16990 - 16378 := by decide
+
 end Torus
