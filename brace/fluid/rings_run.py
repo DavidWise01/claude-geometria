@@ -12,7 +12,13 @@ MAPT=set(int(x) for x in os.environ.get('MAP_TIMES','').split(',') if x); MAPS={
 Z1=N*0.4+float(os.environ.get('Z_SHIFT','0')); XC=N/2+float(os.environ.get('XY_SHIFT','0')); XCX=XC+float(os.environ.get('X_SHIFT','0')); XCY=XC+float(os.environ.get('Y_SHIFT','0')); u0=lbm.velocity_from_vorticity(lbm.ring_vorticity(N,R,A,G,Z1,XCX,XCY)+lbm.ring_vorticity(N,R,A,G2,Z1-D,XCX,XCY)); an=Analyzer(N)
 # v0+71: X_SHIFT / Y_SHIFT move the rings' axis in x or y alone (default 0). ANA_MULTI='ax,ay;ax,ay' adds analysers at other centres
 # (same convention as ANA_SHIFT, per axis); they read the same vorticity field each step, so one run gives every centre.
-MULTI=[tuple(float(v) for v in c.split(',')) for c in os.environ.get('ANA_MULTI','').split(';') if c]; ANS=[Analyzer(N,ax=c[0],ay=c[1],rings_only=True) for c in MULTI]
+# v0+72: an entry may be 'ax,ay', 'ax,ay,cic', 'auto' or 'auto,cic' (auto: centred each step on the rings' measured axis;
+# cic: radius split between the two nearest bins instead of rounded)
+def _spec(c):
+    p=c.split(','); cic='cic' in p; p=[q for q in p if q!='cic']
+    return ('auto',cic) if p==['auto'] else ((float(p[0]),float(p[1])),cic)
+MULTI=[_spec(c) for c in os.environ.get('ANA_MULTI','').split(';') if c]
+ANS=[Analyzer(N,ax=(None if c=='auto' else c[0]),ay=(None if c=='auto' else c[1]),rings_only=True,auto=(c=='auto'),cic=k) for c,k in MULTI]
 # v0+69: XY_SHIFT moves both rings' axis in x and y by a fraction of a cell (default 0: the axis at N/2, every earlier run unchanged)
 # v0+56: Z_SHIFT moves both rings together by a fraction of a cell (default 0: every earlier run unchanged); the gap is untouched
 rows=[]; prev=None; t0=time.time()
@@ -50,7 +56,9 @@ out={'name':name,'N':N,'R':R,'a':A,'Gamma':G,'d0':D,'tau':TAU,'nu':NU,'Re':G/NU,
   'transfer_closure_max':float(max(Tsum)),'transfer_closure_median':float(np.median(Tsum)),'Pi_max':[float(max(r['Pi'])) for r in rows],'shell':[r['shell'] for r in rows][::PI_EVERY],'T':[r['T'] for r in rows][::PI_EVERY],'Pi':[r['Pi'] for r in rows][::PI_EVERY],'shell_t':ts[::PI_EVERY].tolist(),
   'energy':E.round(8).tolist(),'seconds':round(time.time()-t0,1)}
 if MULTI:   # v0+71: every extra centre's radii and core shapes, under the same keys as the main analyser with _c<i>
-    out['centres']=[list(c) for c in MULTI]
+    out['centres']=[(['auto'] if c=='auto' else list(c))+(['cic'] if k else []) for c,k in MULTI]
+    for i_,e_ in enumerate(ANS):
+        if e_.auto: out[f'axis_c{i_}']=[[round(a,4),round(b,4)] for a,b in e_.axis_log]
     for i_ in range(len(MULTI)):
         out[f'Rc_c{i_}']=[[round(float(r['multi'][i_]['rc'][j][0]),3) for j in (0,1)] for r in rows]
         out[f'Rc_w2_c{i_}']=[[round(float(r['multi'][i_]['w2'][j][0]),3) for j in (0,1)] for r in rows]

@@ -333,3 +333,7 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 ## v0+71 · four rulers; the band (H154–H155)
 - [H154 — Four Rulers on One Run](../docs/h154-four-rulers.html) · S1 LIT; S2 DEAD
 - [H155 — The Band](../docs/h155-the-band.html) · re-reading, no runs; S3 LIT
+
+## v0+72 · centring; the steps move too (H156–H157)
+- [H156 — Centring the Ruler](../docs/h156-centring.html) · T1, T2 DEAD; centred + fractional within 0.013 (not sealed)
+- [H157 — The Steps Move Too](../docs/h157-the-steps-too.html) · T3 DEAD

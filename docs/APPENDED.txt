@@ -2,3 +2,8 @@
 h032-where-it-went.html v0+27 flat cut at r = 16 (v0+2 block) and v0+26 zoom (v0+1 block)
 h050-the-band.html v0+37 penetration read as the aftermath
 h070-windows-retired.html v0+37 penetration read as the aftermath
+h144-two-levels.html v0+72 placement band note (J1, J2)
+h146-even-and-odd.html v0+72 placement band note (K1, K2, N1)
+h148-parity-is-the-switch.html v0+72 placement band note (P1a, P1b, P2)
+h150-half-a-pane.html v0+72 placement band note (Q1, Q2)
+h152-four-corners.html v0+72 placement band note (R1, R2, R2')

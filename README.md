@@ -742,3 +742,12 @@ same vorticity). Averaging the ring over four placements leaves even 16.321 and 
 DEAD). Sorted by the analyser's offset from the ring's axis, the offset carries most of the spread. With a ±0.075
 placement band, every LIT level verdict since v0+66 becomes can't tell; P2 and R2' stay DEAD. Gallery: the sweep
 clears the oscilloscope (S3 LIT) and caught etched, fixed with a reverse control.
+
+## v0+72 — centring; the steps move too (H156–H157)
+
+[H156](docs/h156-centring.html) · [H157](docs/h157-the-steps-too.html).
+Two analyser options (extra analysers only): auto, centred each step on the rings' measured axis; cic, radius split
+between the two nearest bins. Centred alone, even 16.335 and odd 16.405 (T1 DEAD; it repeats v0+69/70's analyser-on-axis
+runs, knowable before sealing). Fractional bins halve the four-centre span, 0.078 to 0.036 (T2 DEAD). Centred and
+fractional together, not sealed: even 16.315, odd 16.302, 0.013 apart. The steps carry the analyser's error
+too: core 5 minus core 4 spans 0.091 across four centres (T3 DEAD). Five level pages carry an appended band note.

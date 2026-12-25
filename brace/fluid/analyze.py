@@ -37,7 +37,7 @@ def detect(M,mode='basin',share=0.05):
     pk.append([pk[0][0],pk[0][1],0.0]); return pk     # no second basin: the second ring is absent (strength 0)
 
 class Analyzer:
-    def __init__(s,N,detector='basin',ax=None,ay=None,rings_only=False):   # v0+71: ax/ay (default ANA_SHIFT) centre x and y apart; rings_only skips the spectral set-up
+    def __init__(s,N,detector='basin',ax=None,ay=None,rings_only=False,auto=False,cic=False):   # v0+72: auto (re-centre each step on the rings' measured axis), cic (radius split between the two nearest bins)   # v0+71: ax/ay (default ANA_SHIFT) centre x and y apart; rings_only skips the spectral set-up
         s.detector=detector
         s.N=N
         if not rings_only:
@@ -50,6 +50,19 @@ class Analyzer:
         x=np.arange(N)-N/2+0.5-ax; y=np.arange(N)-N/2+0.5-ay   # v0+69: ANA_SHIFT moves the analyser's axis (default 0: at N/2-0.5, as always)
         s.X,s.Y=np.meshgrid(x,y,indexing='ij'); s.RR=np.sqrt(s.X**2+s.Y**2); s.RB=np.clip(np.rint(s.RR).astype(int),0,N//2).ravel()
         s.RC=np.bincount(s.RB,minlength=N//2+1)
+        s.auto=auto; s.cic=cic; s.N=N; s.axis_log=[]
+        if cic: s._bins()
+    def _bins(s):   # v0+72: radius bins from s.X, s.Y: rounded (as always) or split linearly between floor(r) and floor(r)+1
+        N=s.N; s.RR=np.sqrt(s.X**2+s.Y**2)
+        if s.cic:
+            r0=np.floor(s.RR); f=(s.RR-r0).ravel(); s.B0=np.clip(r0.astype(int),0,N//2).ravel(); s.B1=np.clip(r0.astype(int)+1,0,N//2).ravel(); s.W0=1-f; s.W1=f
+            s.RC=np.bincount(s.B0,weights=s.W0,minlength=N//2+1)+np.bincount(s.B1,weights=s.W1,minlength=N//2+1)
+        else:
+            s.RB=np.clip(np.rint(s.RR).astype(int),0,N//2).ravel(); s.RC=np.bincount(s.RB,minlength=N//2+1)
+    def recentre(s,w):   # v0+72: the rings' axis in x and y, from the vorticity-magnitude centroid (both rings share it); sub-cell
+        N=s.N; m=np.sqrt((w*w).sum(0)).sum(2); i=np.arange(N); W=m.sum()
+        cx=(m.sum(1)*i).sum()/W; cy=(m.sum(0)*i).sum()/W; s.axis_log.append((float(cx),float(cy)))
+        s.X,s.Y=np.meshgrid(i-cx,i-cy,indexing='ij'); s._bins()
     def __call__(s,u,want_rings=True,w=None):   # v0+71: given w (the vorticity another analyser computed), only the ring part runs
         N=s.N
         if w is None:
@@ -66,8 +79,11 @@ class Analyzer:
           out={'closure':float(abs(Tfull.sum())/max(np.abs(Tfull).sum(),1e-30)),'E':float(0.5*(u*u).sum()),'Omega':float((w*w).sum()),'shell':e,'T':T,'Pi':-np.cumsum(T),'umax':float(np.abs(u).max())}
         else: out={}
         if want_rings:
+            if s.auto: s.recentre(w)
             wt=(-s.Y[...,None]*w[0]+s.X[...,None]*w[1])/(s.RR[...,None]+1e-9); M=np.zeros((N//2+1,N))
-            for z in range(N): M[:,z]=np.bincount(s.RB,weights=wt[:,:,z].ravel(),minlength=N//2+1)
+            for z in range(N):
+                if s.cic: wz=wt[:,:,z].ravel(); M[:,z]=np.bincount(s.B0,weights=wz*s.W0,minlength=N//2+1)+np.bincount(s.B1,weights=wz*s.W1,minlength=N//2+1)
+                else: M[:,z]=np.bincount(s.RB,weights=wt[:,:,z].ravel(),minlength=N//2+1)
             M/=np.maximum(s.RC,1)[:,None]; Mp=np.pad(M,((1,1),(0,0)),constant_values=-np.inf)
             nb=np.max(np.stack([np.roll(Mp,(dr,dz),(0,1))[1:-1] for dr in (-1,0,1) for dz in (-1,0,1) if (dr,dz)!=(0,0)]),0)
             pk=detect(M,s.detector)
