@@ -1,0 +1,13 @@
+v0+75 · 2026-12-25 · written and pushed before any run below starts. Reading: reading.centred(), four places. Every run
+carries the centred analyser. Launches through tools/launch.py --wait. The drawer is empty for all three setups.
+New ring sizes are scaled from radius 25 as before: core 0.2R, gap 1.75R, box about 6.4R, ruler pass time 1135.65 and
+length R/10; steps scaled as R^2 with margin (radius 23: 4000, radius 27: 5600; radius 25 used 4600).
+On the centred reading (v0+74): radius 24 16.2755 (even-odd mean), 25 16.3083 (mean), 26 16.3067 (odd 167).
+
+W1  Radius 27 (core 5.4, gap 47.25, 173 box) reads within 0.01 of the 25-26 level, 16.3075.
+W2  Radius 23 (core 4.6, gap 40.25, 147 box) reads at least 0.02 below radius 24: 16.2555 or lower.
+    (W1 and W2 together: the reading climbs below radius 25 and is level from 25 up.)
+W3  Parity on the trusted reading: radius 26 in the even 166 box reads within 0.01 of the odd 167's 16.3067.
+drawer 147 23 4.6 40.25 ~~> drawer: empty
+drawer 173 27 5.4 47.25 ~~> drawer: empty
+drawer 166 26 5.2 45.5 ~~> drawer: empty
