@@ -1,0 +1,14 @@
+v0+73 · 2026-12-25 · written and pushed before any run below starts. Ruler: onset.onset (fitted, v57_fit.py sha256
+prefix 46c64b51a9b2c586) read through v66_rulers.fit on four places (tc 1300, L 2.0, R 24 for this ring).
+The lead (v0+72, found after its runs, AMBER): read centred on the measured axis with fractional radius bins
+('auto,cic'), the radius-25 ring read even 16.3147 / odd 16.3018 (0.013 apart) where the default analyser read 16.385 /
+16.266. Here it meets a ring it has not seen: radius 24, core 4.8, gap 42 (d0), 3800 steps, every 50; the even 154 box
+(h135/h147's setup, default analyser only on file) and the odd 155 box (not on file). Before sealing, checked that no
+run on file already answers these: neither box has any run with the 'auto' or 'cic' analysers (unlike v0+72's T1).
+Both runs carry ANA_MULTI='0,0,cic;0.5,0,cic;0,0.5,cic;0.5,0.5,cic;auto;auto,cic;0,0;0.5,0;0,0.5;0.5,0.5'.
+
+U1  Centred + fractional: the even 154 box and the odd 155 box read within 0.03 of each other.
+U2  The parity gap is there to close: with the default analyser (rounded, as built) they differ by 0.08 or more.
+Control: the 154 run reproduces h147-r24s-154-gap-42-fresh bit for bit (same sampling, every 50).
+drawer 154 24 4.8 42 ~~> MATCH h135-r24s-154-gap-42  steps 3800  (plain); MATCH h147-r24s-154-gap-42-fresh  steps 3800  (plain)
+drawer 155 24 4.8 42 ~~> drawer: empty

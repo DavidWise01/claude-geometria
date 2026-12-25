@@ -337,3 +337,7 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 ## v0+72 · centring; the steps move too (H156–H157)
 - [H156 — Centring the Ruler](../docs/h156-centring.html) · T1, T2 DEAD; centred + fractional within 0.013 (not sealed)
 - [H157 — The Steps Move Too](../docs/h157-the-steps-too.html) · T3 DEAD
+
+## v0+73 · a ring it had not seen; the step band (H158–H159)
+- [H158 — A Ring It Had Not Seen](../docs/h158-a-ring-it-had-not-seen.html) · U1, U2 LIT
+- [H159 — The Step Band](../docs/h159-the-step-band.html) · re-reading, no runs

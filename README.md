@@ -751,3 +751,11 @@ between the two nearest bins. Centred alone, even 16.335 and odd 16.405 (T1 DEAD
 runs, knowable before sealing). Fractional bins halve the four-centre span, 0.078 to 0.036 (T2 DEAD). Centred and
 fractional together, not sealed: even 16.315, odd 16.302, 0.013 apart. The steps carry the analyser's error
 too: core 5 minus core 4 spans 0.091 across four centres (T3 DEAD). Five level pages carry an appended band note.
+
+## v0+73 — a ring it had not seen; the step band (H158–H159)
+
+[H158](docs/h158-a-ring-it-had-not-seen.html) · [H159](docs/h159-the-step-band.html).
+Sealed first, on radius 24 in the even 154 and odd 155 boxes: the legacy reading puts them 0.150 apart (U2 LIT), the
+reading centred on the measured axis with fractional bins 0.0082 apart (U1 LIT). The even-odd split was the analyser.
+brace/fluid/reading.py gives both readings under fixed names (legacy, centred), with a pre-commit self-test. A ±0.045
+band on the four step bets: G1, P3 and Q3 become can't tell, F1 stays DEAD; notes appended to h145, h147, h149, h151.
