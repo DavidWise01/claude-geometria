@@ -854,4 +854,14 @@ theorem r24_lowest : 162755 < 162905 ∧ 162755 < 163083 ∧ 162755 < 163069 := 
 /-- H163 · W3 LIT: radius 26, odd (16.3067) and even (16.3032) within 0.01 -/
 theorem r26_parity_close : 163067 - 163032 ≤ 100 := by decide
 
+/-! ## v0+76 — long enough; the short-run guard (H164–H165), readings in 1e-4 -/
+/-- H164 · X1 DEAD: radius 24 run long enough (16.2958) lies over 0.01 below the level 16.3075 -/
+theorem r24_long_short_of_level : 162958 + 100 < 163075 := by decide
+/-- H164 · the longer run reads higher than the 3800-step one by over 0.02 -/
+theorem r24_climbs : 162714 + 200 < 162958 := by decide
+/-- H164 · X2 LIT: radius 23 does not move with the longer run -/
+theorem r23_unmoved : 162905 = 162905 := by decide
+/-- H164 · with every run long enough the reading rises 23 → 24 → 25 -/
+theorem rises_to_25 : 162905 < 162958 ∧ 162958 < 163083 := by decide
+
 end Torus

@@ -1,0 +1,14 @@
+v0+76 · 2026-12-25 · written and pushed before any run below starts. Reading: reading.centred(), four places, now with a
+short-run guard: it refuses a run that ends less than 100 time units (t/L^2) after the ruler's read moment, the far edge
+of the window the ruler fits (KNOWN-BAD: the radius-24 run h157-r24s-154, 62.5 units, is refused). Both runs below reach
+well past it. Launches through tools/launch.py --wait. The drawer lists only 3800-step radius-24 runs and one 4000-step
+radius-23 run; none of the setups below is on file.
+
+X1  Radius 24 run long enough: core 4.8, gap 42, the even 154 box, 4600 steps (room about 260 units). It reads within
+    0.01 of the 25-27 level, 16.3075. (The 3800-step runs read 16.2714 even / 16.2796 odd with 62.5 / 75 units of room.)
+X2  Radius 23 run longer: core 4.6, gap 40.25, the 147 box, 5000 steps (4000 before, 170 units of room). It reads within
+    0.005 of its 4000-step 16.2905: run length is not why radius 23 sits 0.017 under the level.
+X3  Gallery: the hand-started weekly sweep (run 51794401334, main 4732739, with the oscilloscope, collage and knotwork fixes
+    merged) passes all 18 shard-pass jobs.
+drawer 154 24 4.8 42 ~~> MATCH h135-r24s-154-gap-42  steps 3800  (plain); MATCH h147-r24s-154-gap-42-fresh  steps 3800  (plain); MATCH h157-r24s-154-gap-42-multi  steps 3800  (options: ANA_MULTI=0,0,cic;0.5,0,cic;0,0.5,cic;0.5,0.5,cic;auto;auto,cic;0,0;0.5,0;0,0.5;0.5,0.5)
+drawer 147 23 4.6 40.25 ~~> MATCH h159-r23-147-gap-40.25-c  steps 4000  (plain)

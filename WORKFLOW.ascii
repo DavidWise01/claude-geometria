@@ -1299,3 +1299,20 @@ SCOREBOARD v0+75  caught by a control: W1, W3 LIT and W2 DEAD by their rules; th
                   a seeded repeat; the double count by the model's own crossing count against m(p-1)
                   caught by a person (me): that radius 24's runs are the short ones (after W2 failed)
 CANNOT SEE        whether radius 24 rerun with enough steps comes back to the level: not run
+
+==== v0+76 · 2026-12-25 · long enough; the short-run guard (H164-H165) ========================================
+TRACK predictions X1, X2, X3 pushed before the runs (a732726); drawer: radius 24 only 3800-step runs, 23 only 4000
+TRACK guard       [recommendation 2] reading.py room(); legacy()/centred() raise ShortRun under 100 time units past the
+                  read moment; guard=False reads anyway. KNOWN-BAD in the self-test: h157-r24s-154 (62.5) refused, reads
+                  16.2714 when forced. Past runs behind sealed bets, each with its own turn's ruler settings: short are
+                  h147-r24s-154 (87.5: K2), h148-core4 (75: F1), h151-core4 (75: P3); and v0+72's 128-box cores (50, 37.5: T3)
+TRACK radius 24   4600 steps ~~> 16.2958 (room 262.5), up 0.024 from 16.2714 ~~> X1 DEAD [x] by 0.0017 past the bar
+TRACK radius 23   5000 steps ~~> 16.2905, identical (room 359; the window ends before 4000 steps) ~~> X2 LIT
+TRACK shape       long-enough centred reading by radius: 23 16.2905 | 24 16.2958 | 25 16.3083 | 26 16.3050 | 27 16.3069.
+                  Rises 0.017 to radius 25, then holds within 0.003 (AMBER: resolution). v0+75's W2 ordering (23 above
+                  24) was the short radius-24 runs
+TRACK ledger      [recommendation 4] sweep 51794401334 on main 4732739 ~~> 18 of 18 jobs pass, summary clean ~~> X3 LIT
+SCOREBOARD v0+76  caught by a control: X1 DEAD, X2 LIT, X3 LIT by their rules; the guard's known-bad; the sweep
+                  caught by a person (me): that three past bets and T3 stand on short runs (found by running the guard
+                  over every past run, not asked)
+CANNOT SEE        whether radius 24 settles fully at higher resolution; how far a partly cut window biases other readings

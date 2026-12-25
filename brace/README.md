@@ -349,3 +349,7 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 ## v0+75 · the short hour; parity on the trusted ruler (H162–H163)
 - [H162 — The Short Hour](../docs/h162-the-short-hour.html) · W1 LIT; W2 DEAD
 - [H163 — Parity on the Trusted Ruler](../docs/h163-parity-on-the-trusted-ruler.html) · W3 LIT
+
+## v0+76 · long enough; the short-run guard (H164–H165)
+- [H164 — Long Enough](../docs/h164-long-enough.html) · X1 DEAD; X2 LIT
+- [H165 — The Short-Run Guard](../docs/h165-the-short-run-guard.html) · a guard, no runs; X3 LIT
