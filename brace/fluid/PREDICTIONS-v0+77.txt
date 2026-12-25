@@ -1,0 +1,19 @@
+v0+77 · 2026-12-25 · written and pushed before any run below starts. Readings through reading.py (short-run guard on;
+the old short runs are read with guard=False, for comparison only). Launches through tools/launch.py --wait. Every run
+carries the centred analyser; the two 128-box runs also carry the four fixed rounded centres (as v0+72's).
+Radius 30 in a 192 box was asked for: 192^3 x 880 B = 6.23 GB plus the 1 GB reserve exceeds this machine's 6.44 GB, so the
+launch guard would refuse it. Radius 28 in a 179 box (5.05 GB) is the largest that fits, and is sealed instead.
+Drawer: every core run on file (128 and 154 boxes, gap 37) is 2600-3000 steps, all inside the ruler's window; radius 28
+is not on file.
+
+Y1  Resolution: radius 28 (core 5.6, gap 49, 179 box, 6000 steps) reads within 0.005 of the 25-27 level 16.3075 on the
+    centred reading.
+Y2  F1 on a long-enough run: the 154 box, gap 37, core 4 rerun to 3800 steps (was 3000, 75 units past the read moment).
+    The legacy step, h148 core 5 (137.5 units, long enough) minus the new core 4, lies within 0.02 of F1's 0.6115.
+Y3  P3 likewise: core 4 with Z_SHIFT=0.25 rerun to 3800 steps; h151 core 5 (s25) minus it lies within 0.02 of P3's 0.6278.
+Y4  T3 on long-enough runs: the 128 box, gap 37, cores 4 and 5 rerun to 3600 steps (were 2900 and 2600). Each of the four
+    fixed rounded centres' steps lies within 0.02 of v0+72's (0.5268, 0.5608, 0.5608, 0.6180).
+drawer 128 20 4 37 ~~> MATCH h124-core4-128-gap-37  steps 2900  (plain); MATCH h127-core4-128-gap-37-shift  steps 2900  (options: Z_SHIFT=?); MATCH h156-core4-128-gap-37-multi  steps 2900  (options: ANA_MULTI=0,0,cic;0.5,0,cic;0,0.5,cic;0.5,0.5,cic;auto;auto,cic;0,0;0.5,0;0,0.5;0.5,0.5)
+drawer 128 20 5 37 ~~> MATCH h124-core5-128-gap-37  steps 2600  (plain); MATCH h127-core5-128-gap-37-shift  steps 2600  (options: Z_SHIFT=?); MATCH h130-core5-128-gap-37-s12  steps 2600  (options: Z_SHIFT=?); MATCH h130-core5-128-gap-37-s25  steps 2600  (options: Z_SHIFT=?); MATCH h130-core5-128-gap-37-s50  steps 2600  (options: Z_SHIFT=?); MATCH h156-core5-128-gap-37-multi  steps 2600  (options: ANA_MULTI=0,0,cic;0.5,0,cic;0,0.5,cic;0.5,0.5,cic;auto;auto,cic;0,0;0.5,0;0,0.5;0.5,0.5)
+drawer 154 20 4 37 ~~> MATCH h148-core4-154-gap-37  steps 3000  (plain); MATCH h151-core4-154-gap-37-s25  steps 3000  (options: Z_SHIFT=?)
+drawer 179 28 5.6 49 ~~> drawer: empty

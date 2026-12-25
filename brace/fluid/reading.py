@@ -7,7 +7,7 @@
 import sys, os, json
 HERE=os.path.dirname(os.path.abspath(__file__)); EV=os.path.join(os.path.dirname(HERE),'evidence'); sys.path.insert(0,HERE)
 import v66_rulers
-RULERS={(25.0,43.75):(1135.65,2.5),(20.0,37.0):(1297,2.0),(24.0,42.0):(1300,2.0),(26.0,45.5):(1135.65,2.6),(23.0,40.25):(1135.65,2.3),(27.0,47.25):(1135.65,2.7)}   # v0+75: radius 23 and 27, scaled the same way   # v0+74: radius 26 as v66_rulers.SIX reads it
+RULERS={(25.0,43.75):(1135.65,2.5),(20.0,37.0):(1297,2.0),(24.0,42.0):(1300,2.0),(26.0,45.5):(1135.65,2.6),(23.0,40.25):(1135.65,2.3),(27.0,47.25):(1135.65,2.7),(28.0,49.0):(1135.65,2.8)}   # v0+77: radius 28   # v0+75: radius 23 and 27, scaled the same way   # v0+74: radius 26 as v66_rulers.SIX reads it
 def _d(name): return json.load(open(os.path.join(EV,name+'.json')))
 def _ruler(d): return RULERS[(float(d['R']),float(d['d0']))]
 class ShortRun(Exception): pass
@@ -30,6 +30,11 @@ def centred(name,guard=True):
     d=_d(name); c=d.get('centres',[])
     if ['auto','cic'] not in c: return None
     i=c.index(['auto','cic']); _guard(name,f'shape_c{i}',guard); tc,L=_ruler(d); return v66_rulers.fit(name,tc,L,d['R'],1.7,2.3,2.0,key_r=f'Rc_c{i}',key_s=f'shape_c{i}',places=4)
+def at(name,label,guard=True):   # v0+77: the extra analyser with this centres label, e.g. [0.5,0] (rounded bins) or [0.5,0,'cic']
+    d=_d(name); c=d.get('centres',[])
+    if label not in c: return None
+    i=c.index(label); _guard(name,f'shape_c{i}',guard); tc,L=_ruler(d)
+    return v66_rulers.fit(name,tc,L,d['R'],1.7,2.3,2.0,key_r=f'Rc_c{i}',key_s=f'shape_c{i}',places=4)
 def runs_with_centred():
     out=[]
     for f in sorted(os.listdir(EV)):
