@@ -768,3 +768,11 @@ same runs swings 0.130. Measured band for the centred reading: ±0.0027. Radius 
 radius 25 (16.3083), not on the 24-25 line (V2 DEAD). Every run now carries the centred analyser; every sealed bet
 reads through reading.centred() (tools/reading_lint.py). Gallery: the oscilloscope's fault was a lossy random-number
 multiply on nine pages, fixed, with tools/rng_audit.py.
+
+## v0+75 — the short hour; parity on the trusted ruler (H162–H163)
+
+[H162](docs/h162-the-short-hour.html) · [H163](docs/h163-parity-on-the-trusted-ruler.html).
+On the centred reading, radius 27 reads 16.3069, level with 25 and 26 (W1 LIT). Radius 23 reads 16.2905, above radius 24, not
+below it (W2 DEAD): radius 24 is the outlier, and its runs are the short ones (they end 62-75 time units after the moment
+the ruler reads, against 133-170 for the rest). Radius 26 in the even 166 box reads 16.3032 against the odd 167's 16.3067
+(W3 LIT). Gallery: the knotwork failure was a crossing counted twice; the rng audit now checks mulberry32 exactly.

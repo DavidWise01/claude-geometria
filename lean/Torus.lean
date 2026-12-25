@@ -844,4 +844,14 @@ theorem r25_r26_level : 163083 - 163067 ≤ 20 := by decide
 /-- H161 · the centred reading's spread over the placements is under a tenth of the legacy one's -/
 theorem centred_band_small : 10 * (163147 - 163093) < 163854 - 162553 := by decide
 
+/-! ## v0+75 — the short hour; parity on the trusted ruler (H162–H163), readings in 1e-4 -/
+/-- H162 · W1 LIT: radius 27 (16.3069) lies within 0.01 of the 25-26 level 16.3075 -/
+theorem r27_level : 163075 - 163069 ≤ 100 := by decide
+/-- H162 · W2 DEAD: radius 23 (16.2905) lies above radius 24 (16.2755), not 0.02 below it -/
+theorem r23_above_r24 : 162755 < 162905 := by decide
+/-- H162 · radius 24 is the lowest of the radii read -/
+theorem r24_lowest : 162755 < 162905 ∧ 162755 < 163083 ∧ 162755 < 163069 := by decide
+/-- H163 · W3 LIT: radius 26, odd (16.3067) and even (16.3032) within 0.01 -/
+theorem r26_parity_close : 163067 - 163032 ≤ 100 := by decide
+
 end Torus
