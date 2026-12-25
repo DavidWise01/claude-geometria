@@ -1,0 +1,15 @@
+v0+74 · 2026-12-25 · written and pushed before any run below starts. Reading: reading.centred() (centred each step on the
+rings' measured axis, radius split between the two nearest bins), four places. From this turn every run carries that
+analyser by default (rings_run.py), and every sealed bet uses reading.centred(). Launches through tools/launch.py --wait.
+Before sealing, checked that no run on file answers these: the shifted 160 runs (h154 ringonly, h155 x05) and the 167 run
+(h143) carry no centred analyser.
+
+V1  The new reading's own wobble: radius 25 in the even 160 box with the ring moved half a cell, X_SHIFT=0.5 and then
+    XY_SHIFT=0.5 (two runs), each reads within 0.03 of the unshifted 16.3147.
+V2  Radius in the new reading: radius 26 (core 5.2, gap 45.5, 4800 steps, the odd 167 box, h143's setup). Taking each
+    radius's even-odd mean (24: 16.2755, 25: 16.3083), the straight line through 24 and 25 puts 26 at 16.3411; the
+    radius-26 reading lies within 0.01 of 16.3411. (On the even boxes alone the line would give 16.3580; not sealed.)
+V3  Gallery: the hand-started weekly sweep (run 51710221335, main a175778, after the CPU-canvas change) shows no
+    oscilloscope failure in its 3 passes.
+drawer 160 25 5 43.75 ~~> MATCH h109-blind-160-gap-43.75  steps 7800  (plain); MATCH h140-blind-160-gap-43.75-s25  steps 4600  (options: Z_SHIFT=?); MATCH h147-r25-160-gap-43.75-fresh  steps 4600  (plain); MATCH h149-r25-160-gap-43.75-nyq0  steps 4600  (options: NYQ0=1); MATCH h152-r25-160-gap-43.75-anacentre  steps 4600  (options: ANA_SHIFT=0.5); MATCH h152-r25-160-gap-43.75-oddgeom  steps 4600  (options: XY_SHIFT=0.5, ANA_SHIFT=0.5); MATCH h154-r25-160-gap-43.75-ringonly  steps 4600  (options: XY_SHIFT=0.5); MATCH h155-r25-160-gap-43.75-multi  steps 4600  (options: ANA_MULTI=0,0;0.5,0;0,0.5;0.5,0.5); MATCH h155-r25-160-gap-43.75-x05  steps 4600  (options: X_SHIFT=0.5, ANA_MULTI=0,0;0.5,0;0,0.5;0.5,0.5); MATCH h156-r25-160-gap-43.75-multi  steps 4600  (options: ANA_MULTI=0,0,cic;0.5,0,cic;0,0.5,cic;0.5,0.5,cic;auto;auto,cic;0,0;0.5,0;0,0.5;0.5,0.5)
+drawer 167 26 5.2 45.5 ~~> MATCH h143-r26-167-gap-45.5  steps 4800  (plain)
