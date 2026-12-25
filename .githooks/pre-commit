@@ -13,3 +13,6 @@ python3 tools/lean_names.py | tail -1
 # v0+64: the run launcher's memory guard must still refuse the v0+63 launch (its known-bad) and fit its measured peaks
 g=$(python3 tools/launch.py --selftest 2>&1) || { echo "$g"; echo "pre-commit: launch guard self-test FAILED"; exit 1; }
 echo "launch guard: $(echo "$g" | grep -c "  LIT ") self-tests LIT"
+# v0+73: the fixed-name onset reading (legacy and centred) must read v0+72's run as v0+72 did
+r=$(python3 brace/fluid/reading.py --selftest 2>&1) || { echo "$r"; echo "pre-commit: reading.py self-test FAILED"; exit 1; }
+echo "$r"

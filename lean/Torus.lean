@@ -824,4 +824,14 @@ theorem centred_frac_close : 163147 - 163018 ≤ 300 := by decide
 /-- H157 · T3 DEAD: the step from four fixed rounded centres spans 0.02 or more -/
 theorem steps_move : 6180 - 5268 ≥ 200 := by decide
 
+/-! ## v0+73 — a ring it had not seen; the step band (H158–H159), readings in 1e-4 -/
+/-- H158 · U1 LIT: radius 24, centred with fractional bins, odd (16.2796) and even (16.2714) within 0.03 -/
+theorem new_ring_centred_close : 162796 - 162714 ≤ 300 := by decide
+/-- H158 · U2 LIT: the legacy reading puts them 0.08 or more apart -/
+theorem new_ring_legacy_apart : 163862 - 162362 ≥ 800 := by decide
+/-- H158 · the centred gap is under a fifth of the legacy gap -/
+theorem gap_shrinks_fivefold : 5 * (162796 - 162714) < 163862 - 162362 := by decide
+/-- H159 · F1 stays DEAD under the ±0.045 step band: its miss, less 0.045, still exceeds the 0.03 bar -/
+theorem f1_survives_step_band : 845 > 450 + 300 := by decide
+
 end Torus

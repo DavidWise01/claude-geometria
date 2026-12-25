@@ -1228,3 +1228,26 @@ SCOREBOARD v0+72  caught by a control: T1, T2, T3 DEAD by their rules; the auto 
                   caught by a person (me): that T1 was already answered by runs on file (late: after the runs); that
                   the v0+71 band wrongly assumed the steps cancel
 CANNOT SEE        whether centred + fractional holds at another ring size or gap: one ring, found after the runs
+
+==== v0+73 · 2026-12-25 · a ring it had not seen; the step band (H158-H159) ===================================
+TRACK predictions U1, U2 pushed before the runs (40c42a5); drawer: 154 h135/h147 (default analyser only), 155 empty;
+                  checked before sealing that no run on file carries the centred or fractional analysers for either box
+TRACK new ring    radius 24, gap 42: legacy 154 16.3862 / 155 16.2362, 0.150 apart ~~> U2 LIT; centred + fractional
+                  16.2714 / 16.2796, 0.0082 apart ~~> U1 LIT. Control: 154 reproduces h147 bit for bit.
+                  THE EVEN-ODD SPLIT (H148 "parity is the switch") WAS THE ANALYSER
+TRACK reading     [recommendation 2] brace/fluid/reading.py: legacy(name), centred(name), runs_with_centred(); self-test
+                  in the pre-commit hook. Six runs re-read both ways. Old bets are not re-judged on the new reading
+                  (they predicted legacy values; most of their runs have no centred analyser). Band: legacy parity
+                  +-0.075 (half of 0.150, again); centred +-0.0065 from its even-odd gaps, a lower bound (its spread over
+                  shifted placements is unmeasured). Radius 25 vs 24: same level legacy, 0.03 apart centred (AMBER)
+TRACK step band   [recommendation 3] v73_stepband.py, +-0.045: G1, P3 LIT ~~> can't tell; Q3 DEAD ~~> can't tell; F1 stays
+                  DEAD. Dated notes on h145, h147, h149, h151 (bandnote.py), declared; each equals main without its note
+TRACK ledger      [recommendation 4] tools/test_names.py in the hook and CI: a test on main changed to open only other
+                  pages fails; ci_steps names each test once. Known-bads: the v0+71 mosaic and v0+72 engraving near-misses
+                  (fixtures); reverse control: v0+71's real edit to old_readers23 passes; replaying the engraving near-miss
+                  in the tree reads DEAD. Ran in CI (6 LIT). Merged (#45). Picture 131 cyanotype
+TRACK note        the session worker restarted once during the odd run; the queue carried on
+SCOREBOARD v0+73  caught by a control: U1, U2 LIT by their rules; the 154 bitwise control; the test-name known-bads
+                  caught by a person (me): nothing new this turn; the pre-seal check that the bet was not already answered
+                  is the v0+72 lesson applied
+CANNOT SEE        the centred reading's own spread when the ring is moved off its node: no shifted run carries it yet
