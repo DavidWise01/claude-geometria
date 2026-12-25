@@ -776,3 +776,11 @@ On the centred reading, radius 27 reads 16.3069, level with 25 and 26 (W1 LIT). 
 below it (W2 DEAD): radius 24 is the outlier, and its runs are the short ones (they end 62-75 time units after the moment
 the ruler reads, against 133-170 for the rest). Radius 26 in the even 166 box reads 16.3032 against the odd 167's 16.3067
 (W3 LIT). Gallery: the knotwork failure was a crossing counted twice; the rng audit now checks mulberry32 exactly.
+
+## v0+76 — long enough; the short-run guard (H164–H165)
+
+[H164](docs/h164-long-enough.html) · [H165](docs/h165-the-short-run-guard.html).
+Radius 24 run to 4600 steps reads 16.2958 centred, up 0.024 from the 3800-step runs, 0.0117 short of the 25-27 level (X1
+DEAD). Radius 23 run longer does not move (16.2905; X2 LIT). With every run long enough the reading rises from 23 to 25 and
+then holds. reading.py now refuses a run that ends under 100 time units after its read moment (known-bad: the 3800-step
+radius-24 run); three past runs behind sealed bets fall short (K2, F1, P3). Gallery: the weekly sweep passed 18 of 18.
