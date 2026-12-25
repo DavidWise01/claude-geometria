@@ -345,3 +345,7 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 ## v0+74 · held still; the default ruler (H160–H161)
 - [H160 — Held Still](../docs/h160-held-still.html) · V1 LIT; V2 DEAD
 - [H161 — The Default Ruler](../docs/h161-the-default-ruler.html) · a rule, no runs; V3 LIT
+
+## v0+75 · the short hour; parity on the trusted ruler (H162–H163)
+- [H162 — The Short Hour](../docs/h162-the-short-hour.html) · W1 LIT; W2 DEAD
+- [H163 — Parity on the Trusted Ruler](../docs/h163-parity-on-the-trusted-ruler.html) · W3 LIT

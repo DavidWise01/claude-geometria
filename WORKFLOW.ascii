@@ -1277,3 +1277,25 @@ SCOREBOARD v0+74  caught by a control: V1 LIT, V2 DEAD, V3 LIT by their rules; t
                   oscilloscope by CI, then by a local 120-load repeat
                   caught by a person (me): the root cause (the walk, not the drawing), after three wrong fixes; the V2 slip
 CANNOT SEE        why radius 24 reads 0.03 low on the centred reading while 25 and 26 agree
+
+==== v0+75 · 2026-12-25 · the short hour; parity on the trusted ruler (H162-H163) =============================
+TRACK predictions W1, W2, W3 pushed before the runs (27ca382); drawer empty for all three setups
+TRACK radius      centred: 23 16.2905 | 24 16.2755 | 25 16.3083 | 26 16.3067 (odd) 16.3032 (even) | 27 16.3069.
+                  27 within 0.0006 of the 25-26 level ~~> W1 LIT; 23 sits 0.015 ABOVE 24 ~~> W2 DEAD [x]. Radius 24
+                  is the outlier. Checked after, unsealed: its runs (3800 steps) end 62-75 time units after the read
+                  moment against 133-170 for the others, so the ruler's +100 window loses its late points (23 vs 28)
+TRACK parity      radius 26, even 166 16.3032 vs odd 167 16.3067 ~~> W3 LIT (legacy on the same pair: 0.095 apart).
+                  Three radii now agree within 0.013 even-odd on the centred reading: parity retired as a cause
+TRACK ledger      [recommendation 3] knotwork: seed sweep found three failing seeds in 446, all p=3, m=59, all reading
+                  119 crossings for the 118 a (3, 59) cord has: a crossing exactly on a polyline vertex was found by two
+                  segment pairs and counted twice, shifting every later pass (80 crossings both-over). The MODEL, not
+                  the reader. Hits within 0.01 px kept once; 1143 more seeds clean with exactly m(p-1); seed 2574675 is
+                  a regression check (fails on main, passes now); thumbnail and measurement locks unchanged (#51)
+TRACK ledger      [recommendation 4] rng_audit.py now emulates mulberry32 exactly, anchored to the browser (seed 12345:
+                  0.5069 up in node and in Python); 100 seeds balanced (worst 0.0109); the lossy LCG as known-bad (worst
+                  0.0673); every page's rng() a known form (73 mulberry32, 1 exact LCG, 0 unknown)
+TRACK note        a 10-minute wait timed out once; the run had finished
+SCOREBOARD v0+75  caught by a control: W1, W3 LIT and W2 DEAD by their rules; the knotwork fault by the weekly sweep and
+                  a seeded repeat; the double count by the model's own crossing count against m(p-1)
+                  caught by a person (me): that radius 24's runs are the short ones (after W2 failed)
+CANNOT SEE        whether radius 24 rerun with enough steps comes back to the level: not run

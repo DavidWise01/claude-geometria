@@ -7,7 +7,7 @@
 import sys, os, json
 HERE=os.path.dirname(os.path.abspath(__file__)); EV=os.path.join(os.path.dirname(HERE),'evidence'); sys.path.insert(0,HERE)
 import v66_rulers
-RULERS={(25.0,43.75):(1135.65,2.5),(20.0,37.0):(1297,2.0),(24.0,42.0):(1300,2.0),(26.0,45.5):(1135.65,2.6)}   # v0+74: radius 26 as v66_rulers.SIX reads it
+RULERS={(25.0,43.75):(1135.65,2.5),(20.0,37.0):(1297,2.0),(24.0,42.0):(1300,2.0),(26.0,45.5):(1135.65,2.6),(23.0,40.25):(1135.65,2.3),(27.0,47.25):(1135.65,2.7)}   # v0+75: radius 23 and 27, scaled the same way   # v0+74: radius 26 as v66_rulers.SIX reads it
 def _d(name): return json.load(open(os.path.join(EV,name+'.json')))
 def _ruler(d): return RULERS[(float(d['R']),float(d['d0']))]
 def legacy(name):
