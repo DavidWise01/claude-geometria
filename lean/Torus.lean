@@ -834,4 +834,14 @@ theorem gap_shrinks_fivefold : 5 * (162796 - 162714) < 163862 - 162362 := by dec
 /-- H159 · F1 stays DEAD under the ±0.045 step band: its miss, less 0.045, still exceeds the 0.03 bar -/
 theorem f1_survives_step_band : 845 > 450 + 300 := by decide
 
+/-! ## v0+74 — held still; the default ruler (H160–H161), readings in 1e-4 -/
+/-- H160 · V1 LIT: moved half a cell in x (16.3131) and in x and y (16.3093), radius 25 stays within 0.03 of 16.3147 -/
+theorem held_still : 163147 - 163131 ≤ 300 ∧ 163147 - 163093 ≤ 300 := by decide
+/-- H160 · V2 DEAD: radius 26 (16.3067) lies over 0.01 below the sealed 16.3411 -/
+theorem r26_off_the_line : 163067 + 100 < 163411 := by decide
+/-- H160 · radius 25 (even-odd mean 16.3083) and radius 26 agree within 0.002 -/
+theorem r25_r26_level : 163083 - 163067 ≤ 20 := by decide
+/-- H161 · the centred reading's spread over the placements is under a tenth of the legacy one's -/
+theorem centred_band_small : 10 * (163147 - 163093) < 163854 - 162553 := by decide
+
 end Torus

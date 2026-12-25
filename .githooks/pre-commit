@@ -16,3 +16,5 @@ echo "launch guard: $(echo "$g" | grep -c "  LIT ") self-tests LIT"
 # v0+73: the fixed-name onset reading (legacy and centred) must read v0+72's run as v0+72 did
 r=$(python3 brace/fluid/reading.py --selftest 2>&1) || { echo "$r"; echo "pre-commit: reading.py self-test FAILED"; exit 1; }
 echo "$r"
+# v0+74: sealed bets from v0+74 on read through reading.py
+python3 tools/reading_lint.py || { echo "pre-commit: reading lint FAILED"; exit 1; }

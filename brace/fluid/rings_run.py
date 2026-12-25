@@ -18,6 +18,8 @@ def _spec(c):
     p=c.split(','); cic='cic' in p; p=[q for q in p if q!='cic']
     return ('auto',cic) if p==['auto'] else ((float(p[0]),float(p[1])),cic)
 MULTI=[_spec(c) for c in os.environ.get('ANA_MULTI','').split(';') if c]
+# v0+74: every run carries the centred analyser with fractional bins (reading.centred() reads it); added last if not listed
+if ('auto',True) not in MULTI: MULTI.append(('auto',True))
 ANS=[Analyzer(N,ax=(None if c=='auto' else c[0]),ay=(None if c=='auto' else c[1]),rings_only=True,auto=(c=='auto'),cic=k) for c,k in MULTI]
 # v0+69: XY_SHIFT moves both rings' axis in x and y by a fraction of a cell (default 0: the axis at N/2, every earlier run unchanged)
 # v0+56: Z_SHIFT moves both rings together by a fraction of a cell (default 0: every earlier run unchanged); the gap is untouched

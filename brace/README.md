@@ -341,3 +341,7 @@ A cellular automaton whose averages obey the Navier–Stokes equations: D3Q19 la
 ## v0+73 · a ring it had not seen; the step band (H158–H159)
 - [H158 — A Ring It Had Not Seen](../docs/h158-a-ring-it-had-not-seen.html) · U1, U2 LIT
 - [H159 — The Step Band](../docs/h159-the-step-band.html) · re-reading, no runs
+
+## v0+74 · held still; the default ruler (H160–H161)
+- [H160 — Held Still](../docs/h160-held-still.html) · V1 LIT; V2 DEAD
+- [H161 — The Default Ruler](../docs/h161-the-default-ruler.html) · a rule, no runs; V3 LIT

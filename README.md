@@ -759,3 +759,12 @@ Sealed first, on radius 24 in the even 154 and odd 155 boxes: the legacy reading
 reading centred on the measured axis with fractional bins 0.0082 apart (U1 LIT). The even-odd split was the analyser.
 brace/fluid/reading.py gives both readings under fixed names (legacy, centred), with a pre-commit self-test. A ±0.045
 band on the four step bets: G1, P3 and Q3 become can't tell, F1 stays DEAD; notes appended to h145, h147, h149, h151.
+
+## v0+74 — held still; the default ruler (H160–H161)
+
+[H160](docs/h160-held-still.html) · [H161](docs/h161-the-default-ruler.html).
+Moved half a cell, the centred reading of radius 25 moves -0.0016 and -0.0054 (V1 LIT); the legacy reading of the
+same runs swings 0.130. Measured band for the centred reading: ±0.0027. Radius 26 reads 16.3067, level with
+radius 25 (16.3083), not on the 24-25 line (V2 DEAD). Every run now carries the centred analyser; every sealed bet
+reads through reading.centred() (tools/reading_lint.py). Gallery: the oscilloscope's fault was a lossy random-number
+multiply on nine pages, fixed, with tools/rng_audit.py.

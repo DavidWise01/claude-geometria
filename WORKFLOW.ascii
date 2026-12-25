@@ -1251,3 +1251,29 @@ SCOREBOARD v0+73  caught by a control: U1, U2 LIT by their rules; the 154 bitwis
                   caught by a person (me): nothing new this turn; the pre-seal check that the bet was not already answered
                   is the v0+72 lesson applied
 CANNOT SEE        the centred reading's own spread when the ring is moved off its node: no shifted run carries it yet
+
+==== v0+74 · 2026-12-25 · held still; the default ruler (H160-H161) ===========================================
+TRACK predictions V1, V2, V3 pushed before the runs (7de0593); checked first that no run on file answers them
+TRACK default     rings_run.py: every run carries the centred, fractional analyser; tools/reading_lint.py (pre-commit):
+                  a v0+74+ analysis script must import reading and not fit with v66_rulers itself (known-bad caught)
+TRACK held still  radius 25, even 160, centred: node 16.3147, x-shift 16.3131, xy-shift 16.3093 ~~> V1 LIT. Axis found at
+                  the placed (80.5,80) and (80.5,80.5). Measured band +-0.0027 (legacy on the same runs: 0.130 spread)
+TRACK radius      radius 26 (odd 167) centred 16.3067; the sealed 24-25 line put it at 16.3411 ~~> V2 DEAD [x] (-0.034).
+                  25 and 26 level within 0.002; 24 sits 0.03 lower. Checked after, unsealed: 24 re-read with ruler
+                  settings scaled like 25/26 (1135.65, 2.4) is unchanged to four places, so not the ruler's setting.
+                  v74.py's V2 line first lost its assignment inside a trailing comment [x] (caught: V2 printed None)
+TRACK ledger      V3: sweep 51710221335 ~~> oscilloscope clean in 3 passes ~~> V3 LIT; it caught the collage known-bad
+                  passing on a tearing with every own mistake under 5 px ~~> the known-bad now waits for one over 5 (#48).
+                  THEN the collage PR's CI failed the oscilloscope again, reproduced LOCALLY (1 load in 120): CH1 ended
+                  4070 units out against sqrt(N)k = 320. ROOT CAUSE: s*1103515245 overflows a double; the low bits kept by
+                  &0x7fffffff are garbage; ~1 seed in 60 gives a kick stream 4+ sigma off even. Nine pages used it ~~>
+                  Math.imul on all nine (#49); tools/rng_audit.py in hook and CI (known-bads: seed 253227654 at 0.5623
+                  up-kicks under the lossy form, 0.5010 exact; the lossy pattern itself)
+RETRACTED         the v0+67 diagnosis (CI drew the oscilloscope's long path partway), the v0+70 fix rationale (blur), the
+                  v0+73 suspect (GPU canvas): all three misread a complete drawing of a biased walk. The page now says so
+                  in a v0+74 correction note; blur removal and CPU canvas stay, harmless
+TRACK open        knotwork read one-over 0.672 on one CI load (collage PR run); not yet chased
+SCOREBOARD v0+74  caught by a control: V1 LIT, V2 DEAD, V3 LIT by their rules; the collage flake by the weekly sweep; the
+                  oscilloscope by CI, then by a local 120-load repeat
+                  caught by a person (me): the root cause (the walk, not the drawing), after three wrong fixes; the V2 slip
+CANNOT SEE        why radius 24 reads 0.03 low on the centred reading while 25 and 26 agree
